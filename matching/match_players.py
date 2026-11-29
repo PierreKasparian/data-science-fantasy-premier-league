@@ -30,8 +30,8 @@ from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WY = os.path.join(ROOT, "premier-league-2017-18")
-FPL = os.path.join(ROOT, "fpl")
+WY = os.path.join(ROOT, "data", "raw", "premier-league-2017-18")
+FPL = os.path.join(ROOT, "data", "raw", "fpl")
 OUT = os.path.join(ROOT, "matching")
 
 
