@@ -131,7 +131,7 @@
                 </config>
             </config>
         </config>
-        <entry key="sourceId_Internals" type="xstring" value="/home/pierre/knime-workspace/project/premier-league-2017-18/tags.csv"/>
+        <entry key="sourceId_Internals" type="xstring" value="../../data/raw/premier-league-2017-18/tags.csv"/>
         <config key="transformationParameters">
             <config key="specs">
                 <entry key="is_null" type="xboolean" value="true"/>
