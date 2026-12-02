@@ -2,7 +2,7 @@
 <!--This file is auto-generated and is overwritten each time the workflow is saved.
     The metadata have moved to the `workflow-metadata.xml` file.-->
 <KNIMEMetaInfo nrOfElements="3" xmlns="http://www.knime.org/2.9/metainfo">
-    <element form="date" name="Creation Date" read-only="false">2/11/2026/19:14:59 +01:00</element>
+    <element form="date" name="Creation Date" read-only="false">2/11/2026/19:21:42 +01:00</element>
     <element form="multiline" name="Comments" read-only="false"/>
-    <element form="text" name="Last Edited" read-only="true">2026-12-02 19:14:59 +0100</element>
+    <element form="text" name="Last Edited" read-only="true">2026-12-02 19:21:42 +0100</element>
 </KNIMEMetaInfo>
