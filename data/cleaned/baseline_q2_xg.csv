@@ -1,0 +1,3 @@
+"split","baseline","baseline_p","actual_conversion","Brier","LogLoss","shots"
+"test","constant train conversion rate",0.11107752758047458,0.11174911660777385,0.09926170257697751,0.35015901365915275,2264
+"train","constant train conversion rate",0.11107752758047458,0.11107752758047458,0.09873931044708334,0.3487622551440478,6617

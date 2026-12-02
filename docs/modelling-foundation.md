@@ -2,7 +2,18 @@
 
 `workflows/foundation-modelling-table` prepares the shared modelling data. The four question workflows only **load** data: they contain no features, models or answers. That work belongs to issues #5–#8.
 
-**Run order:** `foundation-modelling-table` first, then any of Q1–Q4. The CSV outputs in `data/cleaned/` are not committed; re-run the foundation workflow to recreate them.
+**Run order:** the foundation outputs in `data/cleaned/` are committed, so you can open any Q workflow and start straight away. Re-run `foundation-modelling-table` only after the foundation itself changes.
+
+## How teams should work
+
+Four teams of two, one question each (Q1 → #5, Q2 → #6, Q3 → #7, Q4 → #8).
+
+1. **Treat the foundation as read-only.** Don't edit `foundation-modelling-table` or the CSVs in `data/cleaned/` on your team branch. KNIME workflows don't merge well, so two teams editing the same workflow will cause conflicts.
+2. **Need a change in the foundation?** Open an issue or a separate PR for it. Then re-run the workflow and commit the updated CSVs in the same PR. Tell the other teams, because their numbers may change.
+3. **Do all question work in your own workflow** (`q1-…` to `q4-…`): features, models, evaluation and charts. Start from the readers that are already there.
+4. **One branch per team, one PR per team.** Only edit files inside your own `workflows/qN-…` folder (and your own docs/outputs), so PRs never conflict.
+5. **Use the shared splits and baselines.** Train on `train`, report on `test` only, and compare against your baseline file. Results are then comparable across teams.
+6. **Save workflows without data** before committing (KNIME: right-click → *Reset* before saving, or delete `port_*` folders; they're git-ignored anyway).
 
 | Workflow | Contents |
 | --- | --- |
