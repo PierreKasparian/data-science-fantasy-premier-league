@@ -9,3 +9,6 @@ Example Workflows/
 # OS / Python
 .DS_Store
 __pycache__/
+
+**/port_*/
+**/internalTables/
