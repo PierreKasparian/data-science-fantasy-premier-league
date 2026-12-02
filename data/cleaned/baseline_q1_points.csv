@@ -1,0 +1,4 @@
+"split_fpl","split_wyscout","baseline","MAE","RMSE","rows"
+"test","not_used","average points over last 5 GWs",1.3438171501477256,2.420436453251309,19856
+"train","test","average points over last 5 GWs",1.2506340929573834,2.391494580932518,5178
+"train","train","average points over last 5 GWs",1.3250871004267903,2.3843550596765906,15308
