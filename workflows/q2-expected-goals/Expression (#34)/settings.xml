@@ -6,14 +6,75 @@
         <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
     </config>
     <config key="model">
-        <entry key="script" type="xstring" value="if(regex_match(join(&quot; &quot;, &quot; &quot;, strip($[&quot;tags&quot;] ?? &quot;&quot;), &quot; &quot;), &quot;.* 1901 .*&quot;), &quot;1&quot;, &quot;0&quot;)"/>
+        <entry key="script" type="xstring" value="if(regex_match(join(&quot; &quot;, &quot; &quot;, strip($[&quot;tags&quot;] ?? &quot;&quot;), &quot; &quot;), &quot;.* 1901 .*&quot;), 1, 0)"/>
         <entry key="columnOutputMode" type="xstring" value="APPEND"/>
         <entry key="createdColumn" type="xstring" value="is_counterattack"/>
         <entry key="replacedColumn" type="xstring" value=""/>
         <entry key="languageVersion" type="xint" value="1"/>
         <entry key="builtinFunctionsVersion" type="xint" value="1"/>
         <entry key="builtinAggregationsVersion" type="xint" value="1"/>
-        <config key="additionalExpressions"/>
+        <config key="additionalExpressions">
+            <config key="0">
+                <entry key="script" type="xstring" value="if(regex_match(join(&quot; &quot;, &quot; &quot;, strip($[&quot;tags&quot;] ?? &quot;&quot;), &quot; &quot;), &quot;.* 101 .*&quot;), 1, 0)"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="goal"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="1">
+                <entry key="script" type="xstring" value="if($[&quot;goal&quot;] = 1, &quot;1&quot;, &quot;0&quot;)"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="goal_label"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="2">
+                <entry key="script" type="xstring" value="if(regex_match(join(&quot; &quot;, &quot; &quot;, strip($[&quot;tags&quot;] ?? &quot;&quot;), &quot; &quot;), &quot;.* 403 .*&quot;), 1, 0)"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="is_head"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="3">
+                <entry key="script" type="xstring" value="if($[&quot;subEventName&quot;] = &quot;Penalty&quot;, 1, 0)"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="is_penalty"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="4">
+                <entry key="script" type="xstring" value="if($[&quot;subEventName&quot;] = &quot;Free kick shot&quot;, 1, 0)"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="is_free_kick"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="5">
+                <entry key="script" type="xstring" value="(100 - $[&quot;x_start&quot;]) * 1.05"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="x_m"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="6">
+                <entry key="script" type="xstring" value="($[&quot;y_start&quot;] - 50) * 0.68"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="y_m"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="7">
+                <entry key="script" type="xstring" value="sqrt($[&quot;x_m&quot;] ** 2 + $[&quot;y_m&quot;] ** 2)"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="dist"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="8">
+                <entry key="script" type="xstring" value="if(($[&quot;x_m&quot;] ** 2 + $[&quot;y_m&quot;] ** 2 - 13.3956) &gt; 0, atan(7.32 * $[&quot;x_m&quot;] / ($[&quot;x_m&quot;] ** 2 + $[&quot;y_m&quot;] ** 2 - 13.3956)), if(($[&quot;x_m&quot;] ** 2 + $[&quot;y_m&quot;] ** 2 - 13.3956) &lt; 0, PI + atan(7.32 * $[&quot;x_m&quot;] / ($[&quot;x_m&quot;] ** 2 + $[&quot;y_m&quot;] ** 2 - 13.3956)), PI / 2))"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="angle"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="9">
+                <entry key="script" type="xstring" value="if($[&quot;gameweek&quot;] &lt;= 28, &quot;train&quot;, &quot;test&quot;)"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="split"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+        </config>
     </config>
     <config key="variables"/>
     <config key="nodeAnnotation">
@@ -38,11 +99,11 @@
     <entry key="node-bundle-name" type="xstring" value="KNIME Base Expressions"/>
     <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base.expressions"/>
     <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091057"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.0.v202606171353"/>
     <entry key="node-feature-name" type="xstring" value="KNIME Expressions"/>
     <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.expressions.feature.group"/>
     <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091057"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.0.v202606171353"/>
     <config key="factory_settings"/>
     <entry key="name" type="xstring" value="Expression"/>
     <entry key="hasContent" type="xboolean" value="true"/>
@@ -52,12 +113,12 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 8881, Cols: 16"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 8881, Cols: 40"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="40cd993e-13bd-417a-aea4-eb3e9a055d70"/>
+        <entry key="file_store_id" type="xstring" value="76795ea8-7205-4a50-8419-a81545afc1d1"/>
     </config>
 </config>

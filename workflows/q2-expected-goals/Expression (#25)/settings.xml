@@ -6,15 +6,65 @@
         <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
     </config>
     <config key="model">
-        <entry key="script" type="xstring" value="# Write a row-wise expression, e.g.%%00010#   if($[&quot;sales&quot;] &gt; 1000, &quot;High&quot;, &quot;Low&quot;)%%00010# See node description for full syntax%%00010"/>
+        <entry key="script" type="xstring" value="$[&quot;P (goal_label=1)_full&quot;]"/>
         <entry key="columnOutputMode" type="xstring" value="APPEND"/>
-        <entry key="createdColumn" type="xstring" value="New Column"/>
+        <entry key="createdColumn" type="xstring" value="xg_full"/>
         <entry key="replacedColumn" type="xstring" value=""/>
         <entry key="languageVersion" type="xint" value="1"/>
         <entry key="builtinFunctionsVersion" type="xint" value="1"/>
         <entry key="builtinAggregationsVersion" type="xint" value="1"/>
-        <config key="additionalExpressions"/>
+        <config key="additionalExpressions">
+            <config key="0">
+                <entry key="script" type="xstring" value="$[&quot;P (goal_label=1)_dist&quot;]"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="xg_dist"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="1">
+                <entry key="script" type="xstring" value="$[&quot;baseline_p&quot;]"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="xg_const"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="2">
+                <entry key="script" type="xstring" value="($[&quot;xg_full&quot;] - $[&quot;goal&quot;]) ** 2"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="brier_full"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="3">
+                <entry key="script" type="xstring" value="($[&quot;xg_dist&quot;] - $[&quot;goal&quot;]) ** 2"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="brier_dist"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="4">
+                <entry key="script" type="xstring" value="($[&quot;xg_const&quot;] - $[&quot;goal&quot;]) ** 2"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="brier_const"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="5">
+                <entry key="script" type="xstring" value="-($[&quot;goal&quot;] * ln($[&quot;xg_full&quot;]) + (1 - $[&quot;goal&quot;]) * ln(1 - $[&quot;xg_full&quot;]))"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="ll_full"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="6">
+                <entry key="script" type="xstring" value="-($[&quot;goal&quot;] * ln($[&quot;xg_dist&quot;]) + (1 - $[&quot;goal&quot;]) * ln(1 - $[&quot;xg_dist&quot;]))"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="ll_dist"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+            <config key="7">
+                <entry key="script" type="xstring" value="-($[&quot;goal&quot;] * ln($[&quot;xg_const&quot;]) + (1 - $[&quot;goal&quot;]) * ln(1 - $[&quot;xg_const&quot;]))"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="ll_const"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
+        </config>
     </config>
+    <config key="variables"/>
     <config key="nodeAnnotation">
         <entry key="text" type="xstring" value="Stage 5: compute%%00010evaluation metrics%%00010per shot"/>
         <entry key="contentType" type="xstring" value="text/plain"/>
@@ -31,33 +81,32 @@
         <config key="styles"/>
     </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
-    <entry key="state" type="xstring" value="IDLE"/>
-    <config key="nodecontainer_message">
-        <entry key="type" type="xstring" value="WARNING"/>
-        <entry key="message" type="xstring" value="The expression node has not yet been configured. Enter an expression."/>
-    </config>
+    <entry key="state" type="xstring" value="EXECUTED"/>
     <entry key="factory" type="xstring" value="org.knime.base.expressions.node.row.mapper.ExpressionRowMapperNodeFactory"/>
     <entry key="node-name" type="xstring" value="Expression"/>
     <entry key="node-bundle-name" type="xstring" value="KNIME Base Expressions"/>
     <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base.expressions"/>
     <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091057"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.0.v202606171353"/>
     <entry key="node-feature-name" type="xstring" value="KNIME Expressions"/>
     <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.expressions.feature.group"/>
     <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091057"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.0.v202606171353"/>
     <config key="factory_settings"/>
     <entry key="name" type="xstring" value="Expression"/>
-    <entry key="hasContent" type="xboolean" value="false"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
     <entry key="isInactive" type="xboolean" value="false"/>
     <config key="ports">
         <config key="port_1">
             <entry key="index" type="xint" value="1"/>
-            <entry key="port_dir_location" type="xstring" isnull="true" value=""/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 2264, Cols: 133"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="78748a3d-bb08-4157-81f1-7bae3821b73d"/>
     </config>
 </config>

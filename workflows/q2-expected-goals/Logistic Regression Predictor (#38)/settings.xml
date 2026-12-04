@@ -8,8 +8,8 @@
     <config key="model">
         <entry key="has_custom_predicition_name" type="xboolean" value="false"/>
         <entry key="custom_prediction_name" type="xstring" isnull="true" value=""/>
-        <entry key="include_probabilites" type="xboolean" value="false"/>
-        <entry key="propability_columns_suffix" type="xstring" value=""/>
+        <entry key="include_probabilites" type="xboolean" value="true"/>
+        <entry key="propability_columns_suffix" type="xstring" value="_dist"/>
     </config>
     <config key="nodeAnnotation">
         <entry key="text" type="xstring" value="Stage 4: score shots%%00010with distance model"/>
@@ -27,29 +27,32 @@
         <config key="styles"/>
     </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
-    <entry key="state" type="xstring" value="CONFIGURED"/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
     <entry key="factory" type="xstring" value="org.knime.base.node.mine.regression.logistic.predictor.LogisticRegressionPredictorNodeFactory"/>
     <entry key="node-name" type="xstring" value="Logistic Regression Predictor"/>
     <entry key="node-bundle-name" type="xstring" value="KNIME Base Nodes"/>
     <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base"/>
     <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091056"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.0.v202606261225"/>
     <entry key="node-feature-name" type="xstring" value="KNIME Base nodes"/>
     <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.feature.group"/>
     <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091056"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.0.v202606261225"/>
     <config key="factory_settings"/>
     <entry key="name" type="xstring" value="Logistic Regression Predictor"/>
-    <entry key="hasContent" type="xboolean" value="false"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
     <entry key="isInactive" type="xboolean" value="false"/>
     <config key="ports">
         <config key="port_1">
             <entry key="index" type="xint" value="1"/>
-            <entry key="port_dir_location" type="xstring" isnull="true" value=""/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 2264, Cols: 62"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="3667793a-6b2e-4eab-b42c-e80d429d0e31"/>
     </config>
 </config>
