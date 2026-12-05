@@ -12,33 +12,33 @@
         <entry key="0" type="xdouble" value="0.14442940901005633"/>
         <entry key="1" type="xdouble" value="-0.47115169184244055"/>
         <entry key="2" type="xdouble" value="-0.42328968398702854"/>
-        <entry key="3" type="xdouble" value="0.028441907314131987"/>
-        <entry key="4" type="xdouble" value="0.9784928726469571"/>
-        <entry key="5" type="xdouble" value="1.4921233239658669"/>
-        <entry key="6" type="xdouble" value="-0.7436135630982811"/>
-        <entry key="7" type="xdouble" value="0.3579329854688525"/>
+        <entry key="3" type="xdouble" value="-0.7436135630982811"/>
+        <entry key="4" type="xdouble" value="0.028441907314131987"/>
+        <entry key="5" type="xdouble" value="0.3579329854688525"/>
+        <entry key="6" type="xdouble" value="0.9784928726469571"/>
+        <entry key="7" type="xdouble" value="1.4921233239658669"/>
     </config>
     <config key="kMeansCluster1">
         <entry key="array-size" type="xint" value="8"/>
         <entry key="0" type="xdouble" value="-0.045609287055807475"/>
         <entry key="1" type="xdouble" value="0.14878474479234954"/>
         <entry key="2" type="xdouble" value="0.1336704265222198"/>
-        <entry key="3" type="xdouble" value="-0.008981654941305026"/>
-        <entry key="4" type="xdouble" value="-0.30899774925693424"/>
-        <entry key="5" type="xdouble" value="-0.4711968391471164"/>
-        <entry key="6" type="xdouble" value="0.23482533571524852"/>
-        <entry key="7" type="xdouble" value="-0.11303146909542874"/>
+        <entry key="3" type="xdouble" value="0.23482533571524852"/>
+        <entry key="4" type="xdouble" value="-0.008981654941305026"/>
+        <entry key="5" type="xdouble" value="-0.11303146909542874"/>
+        <entry key="6" type="xdouble" value="-0.30899774925693424"/>
+        <entry key="7" type="xdouble" value="-0.4711968391471164"/>
     </config>
     <config key="FeatureNames">
         <entry key="array-size" type="xint" value="17"/>
         <entry key="0" type="xstring" value="shots_p90"/>
         <entry key="1" type="xstring" value="key_passes_p90"/>
         <entry key="2" type="xstring" value="passes_p90"/>
-        <entry key="3" type="xstring" value="duels_p90"/>
-        <entry key="4" type="xstring" value="interceptions_p90"/>
-        <entry key="5" type="xstring" value="clearances_p90"/>
-        <entry key="6" type="xstring" value="pass_accuracy"/>
-        <entry key="7" type="xstring" value="duels_won_pct"/>
+        <entry key="3" type="xstring" value="pass_accuracy"/>
+        <entry key="4" type="xstring" value="duels_p90"/>
+        <entry key="5" type="xstring" value="duels_won_pct"/>
+        <entry key="6" type="xstring" value="interceptions_p90"/>
+        <entry key="7" type="xstring" value="clearances_p90"/>
         <entry key="8" type="xstring" isnull="true" value=""/>
         <entry key="9" type="xstring" isnull="true" value=""/>
         <entry key="10" type="xstring" isnull="true" value=""/>
