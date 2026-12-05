@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="kMeans">
+    <entry key="dimensions" type="xint" value="17"/>
+    <entry key="ignoredColumns" type="xint" value="9"/>
+    <config key="clusterCoverage">
+        <entry key="array-size" type="xint" value="3"/>
+        <entry key="0" type="xint" value="16"/>
+        <entry key="1" type="xint" value="33"/>
+        <entry key="2" type="xint" value="35"/>
+    </config>
+    <config key="kMeansCluster0">
+        <entry key="array-size" type="xint" value="8"/>
+        <entry key="0" type="xdouble" value="0.14442077125012426"/>
+        <entry key="1" type="xdouble" value="-0.25342430615954264"/>
+        <entry key="2" type="xdouble" value="1.640698589603115"/>
+        <entry key="3" type="xdouble" value="-0.0866629142535082"/>
+        <entry key="4" type="xdouble" value="-0.7255766661657732"/>
+        <entry key="5" type="xdouble" value="-0.4328634295622895"/>
+        <entry key="6" type="xdouble" value="1.2398588347959347"/>
+        <entry key="7" type="xdouble" value="0.4496181184942182"/>
+    </config>
+    <config key="kMeansCluster1">
+        <entry key="array-size" type="xint" value="8"/>
+        <entry key="0" type="xdouble" value="0.005213295733461248"/>
+        <entry key="1" type="xdouble" value="-0.6540939674025181"/>
+        <entry key="2" type="xdouble" value="-0.49140740731030347"/>
+        <entry key="3" type="xdouble" value="-0.1964960594796997"/>
+        <entry key="4" type="xdouble" value="0.7315308659169614"/>
+        <entry key="5" type="xdouble" value="0.9655282187181621"/>
+        <entry key="6" type="xdouble" value="0.2903183260024674"/>
+        <entry key="7" type="xdouble" value="0.6661994329409636"/>
+    </config>
+    <config key="kMeansCluster2">
+        <entry key="array-size" type="xint" value="8"/>
+        <entry key="0" type="xdouble" value="-0.07093631712017667"/>
+        <entry key="1" type="xdouble" value="0.7325682806524509"/>
+        <entry key="2" type="xdouble" value="-0.28670665692599256"/>
+        <entry key="3" type="xdouble" value="0.22488504545389892"/>
+        <entry key="4" type="xdouble" value="-0.3580369119030644"/>
+        <entry key="5" type="xdouble" value="-0.712474752705792"/>
+        <entry key="6" type="xdouble" value="-0.840521317566182"/>
+        <entry key="7" type="xdouble" value="-0.8336706052274059"/>
+    </config>
+    <config key="FeatureNames">
+        <entry key="array-size" type="xint" value="17"/>
+        <entry key="0" type="xstring" value="shots_p90"/>
+        <entry key="1" type="xstring" value="key_passes_p90"/>
+        <entry key="2" type="xstring" value="passes_p90"/>
+        <entry key="3" type="xstring" value="duels_p90"/>
+        <entry key="4" type="xstring" value="interceptions_p90"/>
+        <entry key="5" type="xstring" value="clearances_p90"/>
+        <entry key="6" type="xstring" value="pass_accuracy"/>
+        <entry key="7" type="xstring" value="duels_won_pct"/>
+        <entry key="8" type="xstring" isnull="true" value=""/>
+        <entry key="9" type="xstring" isnull="true" value=""/>
+        <entry key="10" type="xstring" isnull="true" value=""/>
+        <entry key="11" type="xstring" isnull="true" value=""/>
+        <entry key="12" type="xstring" isnull="true" value=""/>
+        <entry key="13" type="xstring" isnull="true" value=""/>
+        <entry key="14" type="xstring" isnull="true" value=""/>
+        <entry key="15" type="xstring" isnull="true" value=""/>
+        <entry key="16" type="xstring" isnull="true" value=""/>
+    </config>
+</config>
