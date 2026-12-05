@@ -19,7 +19,7 @@
             <entry key="regularChoice" type="xstring" value="Cluster"/>
             <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
         </config>
-        <entry key="maxRows" type="xint" value="10000"/>
+        <entry key="maxRows" type="xint" value="2500"/>
         <entry key="title" type="xstring" value="FWD Player Clusters (PCA)"/>
         <entry key="axisExtentMethod" type="xstring" value="AUTO"/>
         <config key="manualAxisLimits">
