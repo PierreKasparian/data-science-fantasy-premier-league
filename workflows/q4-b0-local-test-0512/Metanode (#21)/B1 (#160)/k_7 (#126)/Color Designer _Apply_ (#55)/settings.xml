@@ -77,6 +77,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="3cecba31-da9b-48d3-b6f4-faa274e3824d"/>
+        <entry key="file_store_id" type="xstring" value="b304c211-51a9-4493-8cef-e9d119f25281"/>
     </config>
 </config>

@@ -15,26 +15,26 @@
             </config>
             <config key="manualFilter">
                 <config key="manuallySelected">
-                    <entry key="array-size" type="xint" value="14"/>
-                    <entry key="0" type="xstring" value="wyscout_playerId"/>
-                    <entry key="1" type="xstring" value="price_cutoff"/>
-                    <entry key="2" type="xstring" value="shots_p90"/>
-                    <entry key="3" type="xstring" value="key_passes_p90"/>
-                    <entry key="4" type="xstring" value="passes_p90"/>
-                    <entry key="5" type="xstring" value="duels_p90"/>
+                    <entry key="array-size" type="xint" value="8"/>
+                    <entry key="0" type="xstring" value="shots_p90"/>
+                    <entry key="1" type="xstring" value="key_passes_p90"/>
+                    <entry key="2" type="xstring" value="passes_p90"/>
+                    <entry key="3" type="xstring" value="pass_accuracy"/>
+                    <entry key="4" type="xstring" value="duels_p90"/>
+                    <entry key="5" type="xstring" value="duels_won_pct"/>
                     <entry key="6" type="xstring" value="interceptions_p90"/>
                     <entry key="7" type="xstring" value="clearances_p90"/>
-                    <entry key="8" type="xstring" value="goals_p90"/>
-                    <entry key="9" type="xstring" value="assists_p90"/>
-                    <entry key="10" type="xstring" value="shots_on_target_p90"/>
-                    <entry key="11" type="xstring" value="yellow_cards_p90"/>
-                    <entry key="12" type="xstring" value="pass_accuracy"/>
-                    <entry key="13" type="xstring" value="duels_won_pct"/>
                 </config>
                 <config key="manuallyDeselected">
-                    <entry key="array-size" type="xint" value="0"/>
+                    <entry key="array-size" type="xint" value="6"/>
+                    <entry key="0" type="xstring" value="wyscout_playerId"/>
+                    <entry key="1" type="xstring" value="price_cutoff"/>
+                    <entry key="2" type="xstring" value="goals_p90"/>
+                    <entry key="3" type="xstring" value="assists_p90"/>
+                    <entry key="4" type="xstring" value="shots_on_target_p90"/>
+                    <entry key="5" type="xstring" value="yellow_cards_p90"/>
                 </config>
-                <entry key="includeUnknownColumns" type="xboolean" value="true"/>
+                <entry key="includeUnknownColumns" type="xboolean" value="false"/>
             </config>
             <config key="typeFilter">
                 <config key="selectedTypes">
@@ -87,7 +87,7 @@
             <entry key="index" type="xint" value="2"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 2, Cols: 14"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 5, Cols: 8"/>
             <entry key="port_dir_location" type="xstring" value="port_2"/>
         </config>
         <config key="port_3">
@@ -102,6 +102,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="3dad8d6d-4686-447a-9ca8-8880b22a71ee"/>
+        <entry key="file_store_id" type="xstring" value="2ccc2f48-bb2b-4f9b-a3d3-4bed545aa6ba"/>
     </config>
 </config>

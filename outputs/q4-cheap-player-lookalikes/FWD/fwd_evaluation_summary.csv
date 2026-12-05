@@ -1,0 +1,4 @@
+"evaluation_group","Mean(points_per_90_after)","Median(points_per_90_after)","Max*(points_per_90_after)","Count*(wyscout_playerId)"
+"In-form baseline",3.8242491101914573,3.7868162692847123,4.7568710359408035,5
+"Model lookalikes",4.366938420855667,4.344827586206897,5.7700810611643325,5
+"Other cheap players",4.039533399070526,3.7868162692847123,4.7568710359408035,3

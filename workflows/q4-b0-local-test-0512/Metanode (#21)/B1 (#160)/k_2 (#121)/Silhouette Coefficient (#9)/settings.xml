@@ -12,42 +12,49 @@
             <entry key="type" type="xstring" value="variable"/>
             <entry key="name" type="xstring" value="Overall Mean Silhouette Coefficient"/>
             <entry key="class" type="xstring" value="DOUBLE"/>
-            <entry key="value" type="xdouble" value="-0.008603856323044166"/>
+            <entry key="value" type="xdouble" value="0.236169236707285"/>
         </config>
     </config>
     <config key="internal_node_subsettings">
         <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
     </config>
     <config key="model">
-        <config key="cluster_column_Internals">
-            <entry key="SettingsModelID" type="xstring" value="SMID_string"/>
-            <entry key="EnabledStatus" type="xboolean" value="true"/>
-        </config>
-        <entry key="cluster_column" type="xstring" value="Cluster"/>
-        <config key="data_columns_Internals">
-            <entry key="SettingsModelID" type="xstring" value="SMID_columnfilter"/>
-            <entry key="EnabledStatus" type="xboolean" value="true"/>
-        </config>
         <config key="data_columns">
             <entry key="filter-type" type="xstring" value="STANDARD"/>
             <config key="included_names">
-                <entry key="array-size" type="xint" value="0"/>
+                <entry key="array-size" type="xint" value="8"/>
+                <entry key="0" type="xstring" value="shots_p90"/>
+                <entry key="1" type="xstring" value="key_passes_p90"/>
+                <entry key="2" type="xstring" value="passes_p90"/>
+                <entry key="3" type="xstring" value="pass_accuracy"/>
+                <entry key="4" type="xstring" value="duels_p90"/>
+                <entry key="5" type="xstring" value="duels_won_pct"/>
+                <entry key="6" type="xstring" value="interceptions_p90"/>
+                <entry key="7" type="xstring" value="clearances_p90"/>
             </config>
             <config key="excluded_names">
-                <entry key="array-size" type="xint" value="0"/>
+                <entry key="array-size" type="xint" value="6"/>
+                <entry key="0" type="xstring" value="wyscout_playerId"/>
+                <entry key="1" type="xstring" value="price_cutoff"/>
+                <entry key="2" type="xstring" value="goals_p90"/>
+                <entry key="3" type="xstring" value="assists_p90"/>
+                <entry key="4" type="xstring" value="shots_on_target_p90"/>
+                <entry key="5" type="xstring" value="yellow_cards_p90"/>
             </config>
             <entry key="enforce_option" type="xstring" value="EnforceExclusion"/>
             <config key="name_pattern">
                 <entry key="pattern" type="xstring" value=""/>
-                <entry key="type" type="xstring" value="Wildcard"/>
                 <entry key="caseSensitive" type="xboolean" value="true"/>
                 <entry key="excludeMatching" type="xboolean" value="false"/>
+                <entry key="type" type="xstring" value="Wildcard"/>
             </config>
             <config key="datatype">
                 <config key="typelist"/>
             </config>
         </config>
+        <entry key="cluster_column" type="xstring" value="Cluster"/>
     </config>
+    <config key="variables"/>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
     <entry key="state" type="xstring" value="EXECUTED"/>
     <entry key="factory" type="xstring" value="org.knime.base.node.mine.cluster.eval.silhouette.SilhouetteCoefficientNodeFactory"/>
@@ -82,6 +89,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="7b3a92d5-4932-4706-94c6-23cd4afe739c"/>
+        <entry key="file_store_id" type="xstring" value="02379774-049e-4cf7-ab51-96b2f9baf1d7"/>
     </config>
 </config>
