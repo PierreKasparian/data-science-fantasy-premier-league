@@ -16,24 +16,32 @@
                 <entry key="0" type="xstring" value="Cluster"/>
             </config>
             <config key="ExclList">
-                <entry key="array-size" type="xint" value="17"/>
+                <entry key="array-size" type="xint" value="25"/>
                 <entry key="0" type="xstring" value="wyscout_playerId"/>
-                <entry key="1" type="xstring" value="name"/>
-                <entry key="2" type="xstring" value="team"/>
-                <entry key="3" type="xstring" value="position"/>
-                <entry key="4" type="xstring" value="price_cutoff"/>
-                <entry key="5" type="xstring" value="shots_p90"/>
-                <entry key="6" type="xstring" value="key_passes_p90"/>
-                <entry key="7" type="xstring" value="passes_p90"/>
-                <entry key="8" type="xstring" value="duels_p90"/>
-                <entry key="9" type="xstring" value="interceptions_p90"/>
-                <entry key="10" type="xstring" value="clearances_p90"/>
-                <entry key="11" type="xstring" value="goals_p90"/>
-                <entry key="12" type="xstring" value="assists_p90"/>
-                <entry key="13" type="xstring" value="shots_on_target_p90"/>
-                <entry key="14" type="xstring" value="yellow_cards_p90"/>
-                <entry key="15" type="xstring" value="pass_accuracy"/>
-                <entry key="16" type="xstring" value="duels_won_pct"/>
+                <entry key="1" type="xstring" value="shots_p90"/>
+                <entry key="2" type="xstring" value="key_passes_p90"/>
+                <entry key="3" type="xstring" value="passes_p90"/>
+                <entry key="4" type="xstring" value="pass_accuracy"/>
+                <entry key="5" type="xstring" value="duels_p90"/>
+                <entry key="6" type="xstring" value="duels_won_pct"/>
+                <entry key="7" type="xstring" value="interceptions_p90"/>
+                <entry key="8" type="xstring" value="clearances_p90"/>
+                <entry key="9" type="xstring" value="goals_p90"/>
+                <entry key="10" type="xstring" value="assists_p90"/>
+                <entry key="11" type="xstring" value="shots_on_target_p90"/>
+                <entry key="12" type="xstring" value="yellow_cards_p90"/>
+                <entry key="13" type="xstring" value="shots_p90 (Right)"/>
+                <entry key="14" type="xstring" value="key_passes_p90 (Right)"/>
+                <entry key="15" type="xstring" value="passes_p90 (Right)"/>
+                <entry key="16" type="xstring" value="pass_accuracy (Right)"/>
+                <entry key="17" type="xstring" value="duels_p90 (Right)"/>
+                <entry key="18" type="xstring" value="duels_won_pct (Right)"/>
+                <entry key="19" type="xstring" value="interceptions_p90 (Right)"/>
+                <entry key="20" type="xstring" value="clearances_p90 (Right)"/>
+                <entry key="21" type="xstring" value="goals_p90 (Right)"/>
+                <entry key="22" type="xstring" value="assists_p90 (Right)"/>
+                <entry key="23" type="xstring" value="shots_on_target_p90 (Right)"/>
+                <entry key="24" type="xstring" value="yellow_cards_p90 (Right)"/>
             </config>
             <entry key="keep_all_columns_selected" type="xboolean" value="false"/>
         </config>
@@ -65,18 +73,18 @@
         <config key="aggregationColumn">
             <config key="columnNames">
                 <entry key="array-size" type="xint" value="12"/>
-                <entry key="0" type="xstring" value="shots_p90"/>
-                <entry key="1" type="xstring" value="key_passes_p90"/>
-                <entry key="2" type="xstring" value="passes_p90"/>
-                <entry key="3" type="xstring" value="duels_p90"/>
-                <entry key="4" type="xstring" value="interceptions_p90"/>
-                <entry key="5" type="xstring" value="clearances_p90"/>
-                <entry key="6" type="xstring" value="goals_p90"/>
-                <entry key="7" type="xstring" value="assists_p90"/>
-                <entry key="8" type="xstring" value="shots_on_target_p90"/>
-                <entry key="9" type="xstring" value="yellow_cards_p90"/>
-                <entry key="10" type="xstring" value="pass_accuracy"/>
-                <entry key="11" type="xstring" value="duels_won_pct"/>
+                <entry key="0" type="xstring" value="shots_p90 (Right)"/>
+                <entry key="1" type="xstring" value="key_passes_p90 (Right)"/>
+                <entry key="2" type="xstring" value="passes_p90 (Right)"/>
+                <entry key="3" type="xstring" value="pass_accuracy (Right)"/>
+                <entry key="4" type="xstring" value="duels_p90 (Right)"/>
+                <entry key="5" type="xstring" value="duels_won_pct (Right)"/>
+                <entry key="6" type="xstring" value="interceptions_p90 (Right)"/>
+                <entry key="7" type="xstring" value="clearances_p90 (Right)"/>
+                <entry key="8" type="xstring" value="goals_p90 (Right)"/>
+                <entry key="9" type="xstring" value="assists_p90 (Right)"/>
+                <entry key="10" type="xstring" value="shots_on_target_p90 (Right)"/>
+                <entry key="11" type="xstring" value="yellow_cards_p90 (Right)"/>
             </config>
             <config key="columnTypes">
                 <entry key="array-size" type="xint" value="12"/>
@@ -179,21 +187,6 @@
         </config>
         <entry key="nodeVersion" type="xint" value="1"/>
         <entry key="typeMatch" type="xbyte" value="0"/>
-    </config>
-    <config key="nodeAnnotation">
-        <entry key="text" type="xstring" value="Group by Cluster and mean of 12 stats"/>
-        <entry key="contentType" type="xstring" value="text/plain"/>
-        <entry key="bgcolor" type="xint" value="16777215"/>
-        <entry key="x-coordinate" type="xint" value="0"/>
-        <entry key="y-coordinate" type="xint" value="0"/>
-        <entry key="width" type="xint" value="0"/>
-        <entry key="height" type="xint" value="0"/>
-        <entry key="alignment" type="xstring" value="CENTER"/>
-        <entry key="borderSize" type="xint" value="0"/>
-        <entry key="borderColor" type="xint" value="0"/>
-        <entry key="defFontSize" type="xint" value="-1"/>
-        <entry key="annotation-version" type="xint" value="20230412"/>
-        <config key="styles"/>
     </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
     <entry key="state" type="xstring" value="CONFIGURED"/>
