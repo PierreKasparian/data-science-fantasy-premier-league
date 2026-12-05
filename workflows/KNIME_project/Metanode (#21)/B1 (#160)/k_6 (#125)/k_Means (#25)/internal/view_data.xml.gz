@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="kMeans">
+    <entry key="dimensions" type="xint" value="17"/>
+    <entry key="ignoredColumns" type="xint" value="9"/>
+    <config key="clusterCoverage">
+        <entry key="array-size" type="xint" value="6"/>
+        <entry key="0" type="xint" value="13"/>
+        <entry key="1" type="xint" value="12"/>
+        <entry key="2" type="xint" value="9"/>
+        <entry key="3" type="xint" value="16"/>
+        <entry key="4" type="xint" value="19"/>
+        <entry key="5" type="xint" value="15"/>
+    </config>
+    <config key="kMeansCluster0">
+        <entry key="array-size" type="xint" value="8"/>
+        <entry key="0" type="xdouble" value="-0.49531921514604826"/>
+        <entry key="1" type="xdouble" value="0.5847152991788801"/>
+        <entry key="2" type="xdouble" value="-0.5840485753600089"/>
+        <entry key="3" type="xdouble" value="-1.0048196968427054"/>
+        <entry key="4" type="xdouble" value="-0.5025816074222575"/>
+        <entry key="5" type="xdouble" value="-0.6480725738931715"/>
+        <entry key="6" type="xdouble" value="-1.065398229186278"/>
+        <entry key="7" type="xdouble" value="-0.979977460842121"/>
+    </config>
+    <config key="kMeansCluster1">
+        <entry key="array-size" type="xint" value="8"/>
+        <entry key="0" type="xdouble" value="-0.5106424303586189"/>
+        <entry key="1" type="xdouble" value="0.4377353309355634"/>
+        <entry key="2" type="xdouble" value="-0.5124825005256101"/>
+        <entry key="3" type="xdouble" value="1.526311274900894"/>
+        <entry key="4" type="xdouble" value="0.1842947277054776"/>
+        <entry key="5" type="xdouble" value="-0.44987867579610485"/>
+        <entry key="6" type="xdouble" value="-1.028439393004355"/>
+        <entry key="7" type="xdouble" value="-0.6848665821601833"/>
+    </config>
+    <config key="kMeansCluster2">
+        <entry key="array-size" type="xint" value="8"/>
+        <entry key="0" type="xdouble" value="1.3391953779721657"/>
+        <entry key="1" type="xdouble" value="1.6892498757322458"/>
+        <entry key="2" type="xdouble" value="0.5382587951390809"/>
+        <entry key="3" type="xdouble" value="0.19190063482071273"/>
+        <entry key="4" type="xdouble" value="-1.0783474828734225"/>
+        <entry key="5" type="xdouble" value="-1.1197796126172315"/>
+        <entry key="6" type="xdouble" value="-0.239196330654114"/>
+        <entry key="7" type="xdouble" value="-0.6500920665100791"/>
+    </config>
+    <config key="kMeansCluster3">
+        <entry key="array-size" type="xint" value="8"/>
+        <entry key="0" type="xdouble" value="0.07940496048507589"/>
+        <entry key="1" type="xdouble" value="-0.3671479437659387"/>
+        <entry key="2" type="xdouble" value="1.6165246757905105"/>
+        <entry key="3" type="xdouble" value="-0.001580492918100751"/>
+        <entry key="4" type="xdouble" value="-0.7193112188463007"/>
+        <entry key="5" type="xdouble" value="-0.5023310484631037"/>
+        <entry key="6" type="xdouble" value="1.2283517942904896"/>
+        <entry key="7" type="xdouble" value="0.41556781432190276"/>
+    </config>
+    <config key="kMeansCluster4">
+        <entry key="array-size" type="xint" value="8"/>
+        <entry key="0" type="xdouble" value="-0.5893170431806252"/>
+        <entry key="1" type="xdouble" value="-0.7265562055449409"/>
+        <entry key="2" type="xdouble" value="-0.40778357246223934"/>
+        <entry key="3" type="xdouble" value="-0.43130560157013587"/>
+        <entry key="4" type="xdouble" value="0.6612062305058048"/>
+        <entry key="5" type="xdouble" value="0.7696274626342049"/>
+        <entry key="6" type="xdouble" value="0.2951692596301071"/>
+        <entry key="7" type="xdouble" value="0.07027969255573525"/>
+    </config>
+    <config key="kMeansCluster5">
+        <entry key="array-size" type="xint" value="8"/>
+        <entry key="0" type="xdouble" value="0.6960430008082171"/>
+        <entry key="1" type="xdouble" value="-0.5585624491022342"/>
+        <entry key="2" type="xdouble" value="-0.6145609737419885"/>
+        <entry key="3" type="xdouble" value="0.08266062421869762"/>
+        <entry key="4" type="xdouble" value="0.864880842121003"/>
+        <entry key="5" type="xdouble" value="1.154391937938623"/>
+        <entry key="6" type="xdouble" value="0.205491468649403"/>
+        <entry key="7" type="xdouble" value="1.2549690258500776"/>
+    </config>
+    <config key="FeatureNames">
+        <entry key="array-size" type="xint" value="17"/>
+        <entry key="0" type="xstring" value="shots_p90"/>
+        <entry key="1" type="xstring" value="key_passes_p90"/>
+        <entry key="2" type="xstring" value="passes_p90"/>
+        <entry key="3" type="xstring" value="duels_p90"/>
+        <entry key="4" type="xstring" value="interceptions_p90"/>
+        <entry key="5" type="xstring" value="clearances_p90"/>
+        <entry key="6" type="xstring" value="pass_accuracy"/>
+        <entry key="7" type="xstring" value="duels_won_pct"/>
+        <entry key="8" type="xstring" isnull="true" value=""/>
+        <entry key="9" type="xstring" isnull="true" value=""/>
+        <entry key="10" type="xstring" isnull="true" value=""/>
+        <entry key="11" type="xstring" isnull="true" value=""/>
+        <entry key="12" type="xstring" isnull="true" value=""/>
+        <entry key="13" type="xstring" isnull="true" value=""/>
+        <entry key="14" type="xstring" isnull="true" value=""/>
+        <entry key="15" type="xstring" isnull="true" value=""/>
+        <entry key="16" type="xstring" isnull="true" value=""/>
+    </config>
+</config>
