@@ -8,10 +8,10 @@
         <entry key="authored-by" type="xstring" value="Cihan"/>
         <entry key="authored-when" type="xstring" value="2026-12-03 11:55:17 +0100"/>
         <entry key="lastEdited-by" type="xstring" value="Cihan"/>
-        <entry key="lastEdited-when" type="xstring" value="2026-12-05 19:08:24 +0100"/>
+        <entry key="lastEdited-when" type="xstring" value="2026-12-05 22:01:46 +0100"/>
     </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
-    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="state" type="xstring" value="CONFIGURED"/>
     <config key="workflow_credentials"/>
     <config key="nodes">
         <config key="node_2">

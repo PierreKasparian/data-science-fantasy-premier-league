@@ -24,7 +24,7 @@
             <entry key="type" type="xstring" value="variable"/>
             <entry key="name" type="xstring" value="Count*(wyscout_playerId)"/>
             <entry key="class" type="xstring" value="INTEGER"/>
-            <entry key="value" type="xint" value="24"/>
+            <entry key="value" type="xint" value="15"/>
         </config>
     </config>
     <config key="internal_node_subsettings">
@@ -103,6 +103,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="e76a595c-a227-4e90-b36b-4f2f13c57e88"/>
+        <entry key="file_store_id" type="xstring" value="1df2f437-43b5-4f6c-be0d-4676a82dbb71"/>
     </config>
 </config>

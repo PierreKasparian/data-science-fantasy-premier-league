@@ -8,11 +8,11 @@
     <config key="model">
         <entry key="append_column" type="xboolean" value="false"/>
         <entry key="replaced_column" type="xstring" value="distance"/>
-        <entry key="expression" type="xstring" value="sqrt(%%00010    pow($shots_p90 (Right)$ - $shots_p90 (Right) (#1)$, 2) +%%00010    pow($key_passes_p90 (Right)$ - $key_passes_p90 (Right) (#1)$, 2) +%%00010    pow($passes_p90 (Right)$ - $passes_p90 (Right) (#1)$, 2) +%%00010    pow($pass_accuracy (Right)$ - $pass_accuracy (Right) (#1)$, 2) +%%00010    pow($duels_p90 (Right)$ - $duels_p90 (Right) (#1)$, 2) +%%00010    pow($duels_won_pct (Right)$ - $duels_won_pct (Right) (#1)$, 2) +%%00010    pow($interceptions_p90 (Right)$ - $interceptions_p90 (Right) (#1)$, 2) +%%00010    pow($clearances_p90 (Right)$ - $clearances_p90 (Right) (#1)$, 2)%%00010)"/>
+        <entry key="expression" type="xstring" value="sqrt(%%00010    pow($shots_p90$ - $shots_p90 (#1)$, 2) +%%00010    pow($key_passes_p90$ - $key_passes_p90 (#1)$, 2) +%%00010    pow($passes_p90$ - $passes_p90 (#1)$, 2) +%%00010    pow($pass_accuracy$ - $pass_accuracy (#1)$, 2) +%%00010    pow($duels_p90$ - $duels_p90 (#1)$, 2) +%%00010    pow($duels_won_pct$ - $duels_won_pct (#1)$, 2) +%%00010    pow($interceptions_p90$ - $interceptions_p90 (#1)$, 2) +%%00010    pow($clearances_p90$ - $clearances_p90 (#1)$, 2)%%00010)"/>
         <entry key="convert_to_int" type="xboolean" value="false"/>
     </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
-    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="state" type="xstring" value="CONFIGURED"/>
     <entry key="factory" type="xstring" value="org.knime.ext.jep.JEPNodeFactory"/>
     <entry key="node-name" type="xstring" value="Math Formula"/>
     <entry key="node-bundle-name" type="xstring" value="KNIME Math Expression Node"/>
@@ -25,19 +25,16 @@
     <entry key="node-feature-version" type="xstring" value="5.12.0.v202605041104"/>
     <config key="factory_settings"/>
     <entry key="name" type="xstring" value="Math Formula"/>
-    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="hasContent" type="xboolean" value="false"/>
     <entry key="isInactive" type="xboolean" value="false"/>
     <config key="ports">
         <config key="port_1">
             <entry key="index" type="xint" value="1"/>
-            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
-            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 1178, Cols: 79"/>
-            <entry key="port_dir_location" type="xstring" value="port_1"/>
+            <entry key="port_dir_location" type="xstring" isnull="true" value=""/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="584a474f-c427-4af1-9fbb-f82f52fbf2de"/>
+        <entry key="file_store_id" type="xstring" isnull="true" value=""/>
     </config>
 </config>
