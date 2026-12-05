@@ -18,13 +18,13 @@
             <entry key="type" type="xstring" value="variable"/>
             <entry key="name" type="xstring" value="RowID"/>
             <entry key="class" type="xstring" value="STRING"/>
-            <entry key="value" type="xstring" value="Row0"/>
+            <entry key="value" type="xstring" value="Row1"/>
         </config>
         <config key="Variable_3">
             <entry key="type" type="xstring" value="variable"/>
             <entry key="name" type="xstring" value="k"/>
             <entry key="class" type="xstring" value="INTEGER"/>
-            <entry key="value" type="xint" value="2"/>
+            <entry key="value" type="xint" value="3"/>
         </config>
     </config>
     <config key="internal_node_subsettings">
@@ -89,6 +89,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="54698cb0-f658-4bd3-925f-516f80905406"/>
+        <entry key="file_store_id" type="xstring" value="b12b03bf-2c82-40e0-9541-b509951bfabc"/>
     </config>
 </config>

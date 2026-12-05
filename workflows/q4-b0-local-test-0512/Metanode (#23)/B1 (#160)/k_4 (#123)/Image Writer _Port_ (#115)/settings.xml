@@ -52,6 +52,6 @@
     <config key="ports"/>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="2c7dae76-7c12-4d68-8ee3-d6f566784518"/>
+        <entry key="file_store_id" type="xstring" value="0f2f2c85-80bc-487b-9d80-e4cc331a5404"/>
     </config>
 </config>
