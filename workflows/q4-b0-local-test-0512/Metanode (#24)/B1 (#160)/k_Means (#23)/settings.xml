@@ -49,7 +49,16 @@
         <entry key="maxIterations" type="xint" value="500"/>
         <entry key="enableHilite" type="xboolean" value="false"/>
     </config>
-    <config key="variables"/>
+    <config key="variables">
+        <entry key="version" type="xstring" value="V_2019_09_13"/>
+        <config key="tree">
+            <config key="nrOfClusters">
+                <entry key="used_variable" type="xstring" value="k"/>
+                <entry key="used_variable_flawed" type="xboolean" value="false"/>
+                <entry key="exposed_variable" type="xstring" isnull="true" value=""/>
+            </config>
+        </config>
+    </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
     <entry key="state" type="xstring" value="CONFIGURED"/>
     <entry key="factory" type="xstring" value="org.knime.base.node.mine.cluster.kmeans.KMeansNodeFactory"/>
