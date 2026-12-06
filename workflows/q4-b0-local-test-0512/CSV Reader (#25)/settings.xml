@@ -12,9 +12,9 @@
                     <entry key="filterMode" type="xstring" value="FILE"/>
                     <config key="path">
                         <entry key="location_present" type="xboolean" value="true"/>
-                        <entry key="file_system_type" type="xstring" value="CUSTOM_URL"/>
-                        <entry key="file_system_specifier" type="xstring" value="10000"/>
-                        <entry key="path" type="xstring" value="knime://knime.mountpoint/data-science-fantasy-premier-league/workflows/q4-cheap-player-lookalikes/data/clustering_input_gw19.csv"/>
+                        <entry key="file_system_type" type="xstring" value="RELATIVE"/>
+                        <entry key="file_system_specifier" type="xstring" value="knime.workflow.data"/>
+                        <entry key="path" type="xstring" value="clustering_input_gw19.csv"/>
                     </config>
                     <entry key="includeSubfolders" type="xboolean" value="false"/>
                     <config key="filters">
@@ -131,11 +131,11 @@
                 </config>
             </config>
         </config>
-        <entry key="sourceId_Internals" type="xstring" value="knime://knime.mountpoint/data-science-fantasy-premier-league/workflows/q4-cheap-player-lookalikes/data/clustering_input_gw19.csv"/>
+        <entry key="sourceId_Internals" type="xstring" value="clustering_input_gw19.csv"/>
         <config key="transformationParameters">
             <config key="specs">
                 <config key="0">
-                    <entry key="sourceIdentifier" type="xstring" value="data-science-fantasy-premier-league/workflows/q4-cheap-player-lookalikes/data/clustering_input_gw19.csv"/>
+                    <entry key="sourceIdentifier" type="xstring" value="clustering_input_gw19.csv"/>
                     <config key="spec">
                         <config key="0">
                             <entry key="name" type="xstring" value="wyscout_playerId"/>
@@ -250,9 +250,9 @@
                     </config>
                     <config key="fsLocation">
                         <entry key="location_present" type="xboolean" value="true"/>
-                        <entry key="file_system_type" type="xstring" value="CUSTOM_URL"/>
-                        <entry key="file_system_specifier" type="xstring" value="10000"/>
-                        <entry key="path" type="xstring" value="knime://knime.mountpoint/data-science-fantasy-premier-league/workflows/q4-cheap-player-lookalikes/data/clustering_input_gw19.csv"/>
+                        <entry key="file_system_type" type="xstring" value="RELATIVE"/>
+                        <entry key="file_system_specifier" type="xstring" value="knime.workflow.data"/>
+                        <entry key="path" type="xstring" value="clustering_input_gw19.csv"/>
                     </config>
                 </config>
             </config>
