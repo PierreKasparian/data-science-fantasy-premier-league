@@ -45,8 +45,8 @@
         <entry key="nrOfClusters" type="xint" value="3"/>
         <entry key="centroidInitialization" type="xstring" value="RANDOM_INITIALIZATION"/>
         <entry key="useStaticRandomSeed" type="xboolean" value="true"/>
-        <entry key="seedValue" type="xstring" value="0"/>
-        <entry key="maxIterations" type="xint" value="99"/>
+        <entry key="seedValue" type="xstring" value="42"/>
+        <entry key="maxIterations" type="xint" value="500"/>
         <entry key="enableHilite" type="xboolean" value="false"/>
     </config>
     <config key="variables">
