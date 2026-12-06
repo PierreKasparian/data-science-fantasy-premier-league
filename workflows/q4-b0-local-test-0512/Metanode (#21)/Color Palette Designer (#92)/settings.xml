@@ -34,39 +34,23 @@
         <config key="assignedColors">
             <config key="0">
                 <entry key="color" type="xstring" value="#0040FF"/>
-                <entry key="matchingValue" type="xstring" value="cluster_0"/>
+                <entry key="matchingValue" type="xstring" value="Ball-Playing Possession Defender"/>
             </config>
             <config key="1">
                 <entry key="color" type="xstring" value="#FF0000"/>
-                <entry key="matchingValue" type="xstring" value="cluster_1"/>
+                <entry key="matchingValue" type="xstring" value="Duel-Heavy, Low-Success Defender"/>
             </config>
             <config key="2">
                 <entry key="color" type="xstring" value="#68FF00"/>
-                <entry key="matchingValue" type="xstring" value="cluster_2"/>
+                <entry key="matchingValue" type="xstring" value="Positional Low-Involvement Defender"/>
             </config>
             <config key="3">
                 <entry key="color" type="xstring" value="#00FDFF"/>
-                <entry key="matchingValue" type="xstring" value="cluster_3"/>
+                <entry key="matchingValue" type="xstring" value="Dominant Clearance-and-Duel-Winning Defender"/>
             </config>
             <config key="4">
                 <entry key="color" type="xstring" value="#0063FF"/>
-                <entry key="matchingValue" type="xstring" value="cluster_4"/>
-            </config>
-            <config key="5">
-                <entry key="color" type="xstring" value="#5900FF"/>
-                <entry key="matchingValue" type="xstring" value="cluster_5"/>
-            </config>
-            <config key="6">
-                <entry key="color" type="xstring" value="#AC0AFF"/>
-                <entry key="matchingValue" type="xstring" value="cluster_6"/>
-            </config>
-            <config key="7">
-                <entry key="color" type="xstring" value="#DF00FF"/>
-                <entry key="matchingValue" type="xstring" value="cluster_7"/>
-            </config>
-            <config key="8">
-                <entry key="color" type="xstring" value="#82E1FF"/>
-                <entry key="matchingValue" type="xstring" value="cluster_8"/>
+                <entry key="matchingValue" type="xstring" value="Attacking Chance-Creating Defender"/>
             </config>
         </config>
         <entry key="missingValueColor" type="xstring" value="#D30D52"/>
