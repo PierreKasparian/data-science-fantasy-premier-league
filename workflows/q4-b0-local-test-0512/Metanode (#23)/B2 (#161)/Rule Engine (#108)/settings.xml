@@ -13,7 +13,7 @@
             <entry key="2" type="xstring" value="TRUE =&gt; &quot;Unclassified&quot;"/>
         </config>
         <entry key="new-column-name" type="xstring" value="Cluster Name"/>
-        <entry key="replace-column-name" type="xstring" value="Mean(duels_won_pct)"/>
+        <entry key="replace-column-name" type="xstring" value="Mean(yellow_cards_p90 (Right))"/>
         <entry key="append-column" type="xboolean" value="true"/>
         <entry key="disallowLongOutputForCompatibility" type="xboolean" value="false"/>
     </config>

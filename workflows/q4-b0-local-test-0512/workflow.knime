@@ -8,7 +8,7 @@
         <entry key="authored-by" type="xstring" value="Cihan"/>
         <entry key="authored-when" type="xstring" value="2026-12-03 11:55:17 +0100"/>
         <entry key="lastEdited-by" type="xstring" value="Cihan"/>
-        <entry key="lastEdited-when" type="xstring" value="2026-12-06 14:48:15 +0100"/>
+        <entry key="lastEdited-when" type="xstring" value="2026-12-06 19:33:44 +0100"/>
     </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
     <entry key="state" type="xstring" value="CONFIGURED"/>
@@ -55,8 +55,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="510"/>
-                    <entry key="1" type="xint" value="69"/>
+                    <entry key="0" type="xint" value="420"/>
+                    <entry key="1" type="xint" value="219"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -71,8 +71,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="455"/>
-                    <entry key="1" type="xint" value="299"/>
+                    <entry key="0" type="xint" value="390"/>
+                    <entry key="1" type="xint" value="54"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -98,27 +98,27 @@
     <config key="connections">
         <config key="connection_0">
             <entry key="sourceID" type="xint" value="25"/>
-            <entry key="destID" type="xint" value="22"/>
-            <entry key="sourcePort" type="xint" value="1"/>
-            <entry key="destPort" type="xint" value="1"/>
-        </config>
-        <config key="connection_1">
-            <entry key="sourceID" type="xint" value="25"/>
-            <entry key="destID" type="xint" value="23"/>
+            <entry key="destID" type="xint" value="24"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="0"/>
         </config>
-        <config key="connection_2">
+        <config key="connection_1">
             <entry key="sourceID" type="xint" value="25"/>
             <entry key="destID" type="xint" value="21"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="0"/>
         </config>
-        <config key="connection_3">
+        <config key="connection_2">
             <entry key="sourceID" type="xint" value="25"/>
-            <entry key="destID" type="xint" value="24"/>
+            <entry key="destID" type="xint" value="23"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="0"/>
+        </config>
+        <config key="connection_3">
+            <entry key="sourceID" type="xint" value="25"/>
+            <entry key="destID" type="xint" value="22"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
         </config>
     </config>
     <config key="workflow_editor_settings">

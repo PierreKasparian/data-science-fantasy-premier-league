@@ -8,15 +8,15 @@
     <config key="model">
         <config key="rules">
             <entry key="array-size" type="xint" value="6"/>
-            <entry key="0" type="xstring" value="$Cluster$ = &quot;cluster_0&quot; =&gt; &quot;Ball-Playing Possession Defender&quot;"/>
+            <entry key="0" type="xstring" value="$Cluster$ = &quot;cluster_0&quot; =&gt; &quot;Low-Involvement, Low-Accuracy Defender&quot;"/>
             <entry key="1" type="xstring" value="$Cluster$ = &quot;cluster_1&quot; =&gt; &quot;Duel-Heavy, Low-Success Defender&quot;"/>
-            <entry key="2" type="xstring" value="$Cluster$ = &quot;cluster_2&quot; =&gt; &quot;Positional Low-Involvement Defender&quot;"/>
-            <entry key="3" type="xstring" value="$Cluster$ = &quot;cluster_3&quot; =&gt; &quot;Dominant Clearance-and-Duel-Winning Defender&quot;"/>
-            <entry key="4" type="xstring" value="$Cluster$ = &quot;cluster_4&quot; =&gt; &quot;Attacking Chance-Creating Defender&quot;"/>
+            <entry key="2" type="xstring" value="$Cluster$ = &quot;cluster_2&quot; =&gt; &quot;Attacking Chance-Creating Defender&quot;"/>
+            <entry key="3" type="xstring" value="$Cluster$ = &quot;cluster_3&quot; =&gt; &quot;Ball-Playing Possession Defender&quot;"/>
+            <entry key="4" type="xstring" value="$Cluster$ = &quot;cluster_4&quot; =&gt; &quot;Defensive Clearance-and-Interception Defender&quot;"/>
             <entry key="5" type="xstring" value="TRUE =&gt; &quot;Unclassified&quot;"/>
         </config>
         <entry key="new-column-name" type="xstring" value="Cluster Name"/>
-        <entry key="replace-column-name" type="xstring" value="Mean(duels_won_pct)"/>
+        <entry key="replace-column-name" type="xstring" value="Mean(yellow_cards_p90 (Right))"/>
         <entry key="append-column" type="xboolean" value="true"/>
         <entry key="disallowLongOutputForCompatibility" type="xboolean" value="false"/>
     </config>

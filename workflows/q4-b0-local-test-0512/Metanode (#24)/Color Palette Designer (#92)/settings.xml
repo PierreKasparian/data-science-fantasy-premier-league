@@ -34,11 +34,15 @@
         <config key="assignedColors">
             <config key="0">
                 <entry key="color" type="xstring" value="#0040FF"/>
-                <entry key="matchingValue" type="xstring" value="Low-Link-Up Finisher with High Defensive Actions"/>
+                <entry key="matchingValue" type="xstring" value="High-Volume Shooting Forward"/>
             </config>
             <config key="1">
                 <entry key="color" type="xstring" value="#FF0000"/>
-                <entry key="matchingValue" type="xstring" value="Balanced Link-Up Forward"/>
+                <entry key="matchingValue" type="xstring" value="Defensively Active, Low-Link-Up Forward"/>
+            </config>
+            <config key="2">
+                <entry key="color" type="xstring" value="#59E0BA"/>
+                <entry key="matchingValue" type="xstring" value="Duel-Heavy, Low-Link-Up Forward"/>
             </config>
         </config>
         <entry key="missingValueColor" type="xstring" value="#D30D52"/>
