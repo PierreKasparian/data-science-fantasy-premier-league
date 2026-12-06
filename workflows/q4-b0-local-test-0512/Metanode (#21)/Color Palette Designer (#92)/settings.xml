@@ -34,7 +34,7 @@
         <config key="assignedColors">
             <config key="0">
                 <entry key="color" type="xstring" value="#0040FF"/>
-                <entry key="matchingValue" type="xstring" value="Ball-Playing Possession Defender"/>
+                <entry key="matchingValue" type="xstring" value="Low-Involvement, Low-Accuracy Defender"/>
             </config>
             <config key="1">
                 <entry key="color" type="xstring" value="#FF0000"/>
@@ -42,15 +42,15 @@
             </config>
             <config key="2">
                 <entry key="color" type="xstring" value="#68FF00"/>
-                <entry key="matchingValue" type="xstring" value="Positional Low-Involvement Defender"/>
+                <entry key="matchingValue" type="xstring" value="Attacking Chance-Creating Defender"/>
             </config>
             <config key="3">
                 <entry key="color" type="xstring" value="#00FDFF"/>
-                <entry key="matchingValue" type="xstring" value="Dominant Clearance-and-Duel-Winning Defender"/>
+                <entry key="matchingValue" type="xstring" value="Ball-Playing Possession Defender"/>
             </config>
             <config key="4">
-                <entry key="color" type="xstring" value="#0063FF"/>
-                <entry key="matchingValue" type="xstring" value="Attacking Chance-Creating Defender"/>
+                <entry key="color" type="xstring" value="#FF00F3"/>
+                <entry key="matchingValue" type="xstring" value="Defensive Clearance-and-Interception Defender"/>
             </config>
         </config>
         <entry key="missingValueColor" type="xstring" value="#D30D52"/>
