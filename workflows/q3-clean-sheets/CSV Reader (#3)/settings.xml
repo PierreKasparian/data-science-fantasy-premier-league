@@ -14,7 +14,7 @@
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
                         <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
-                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/matches.csv"/>
+                        <entry key="path" type="xstring" value="../../data/cleaned/premier-league-2017-18/matches.csv"/>
                     </config>
                     <entry key="includeSubfolders" type="xboolean" value="false"/>
                     <config key="filters">
@@ -131,11 +131,11 @@
                 </config>
             </config>
         </config>
-        <entry key="sourceId_Internals" type="xstring" value=""/>
+        <entry key="sourceId_Internals" type="xstring" value="../../data/cleaned/premier-league-2017-18/matches.csv"/>
         <config key="transformationParameters">
             <config key="specs">
                 <config key="0">
-                    <entry key="sourceIdentifier" type="xstring" value="../../data/raw/premier-league-2017-18/matches.csv"/>
+                    <entry key="sourceIdentifier" type="xstring" value="../../data/cleaned/premier-league-2017-18/matches.csv"/>
                     <config key="spec">
                         <config key="0">
                             <entry key="name" type="xstring" value="matchId"/>
@@ -212,7 +212,7 @@
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
                         <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
-                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/matches.csv"/>
+                        <entry key="path" type="xstring" value="../../data/cleaned/premier-league-2017-18/matches.csv"/>
                     </config>
                 </config>
             </config>
@@ -648,6 +648,7 @@
             </config>
         </config>
     </config>
+    <config key="variables"/>
     <config key="nodeAnnotation">
         <entry key="text" type="xstring" value="Wyscout matches"/>
         <entry key="contentType" type="xstring" value="text/plain"/>
@@ -694,6 +695,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="2083984c-7f2a-46a9-a36b-e05d2fe69214"/>
+        <entry key="file_store_id" type="xstring" value="b167b3a4-d28d-4e0d-a5c5-2bac4b679ae7"/>
     </config>
 </config>

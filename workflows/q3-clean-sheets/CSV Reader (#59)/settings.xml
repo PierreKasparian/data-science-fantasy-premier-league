@@ -14,7 +14,7 @@
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
                         <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
-                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/players.csv"/>
+                        <entry key="path" type="xstring" value="../../data/cleaned/premier-league-2017-18/players.csv"/>
                     </config>
                     <entry key="includeSubfolders" type="xboolean" value="false"/>
                     <config key="filters">
@@ -131,11 +131,11 @@
                 </config>
             </config>
         </config>
-        <entry key="sourceId_Internals" type="xstring" value="knime://knime.workflow/../../data/raw/premier-league-2017-18/players.csv"/>
+        <entry key="sourceId_Internals" type="xstring" value="../../data/cleaned/premier-league-2017-18/players.csv"/>
         <config key="transformationParameters">
             <config key="specs">
                 <config key="0">
-                    <entry key="sourceIdentifier" type="xstring" value="../../data/raw/premier-league-2017-18/players.csv"/>
+                    <entry key="sourceIdentifier" type="xstring" value="../../data/cleaned/premier-league-2017-18/players.csv"/>
                     <config key="spec">
                         <config key="0">
                             <entry key="name" type="xstring" value="playerId"/>
@@ -202,7 +202,7 @@
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
                         <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
-                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/players.csv"/>
+                        <entry key="path" type="xstring" value="../../data/cleaned/premier-league-2017-18/players.csv"/>
                     </config>
                 </config>
             </config>
@@ -625,6 +625,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="93b92167-7410-488f-8a4c-22b450603971"/>
+        <entry key="file_store_id" type="xstring" value="1f1393e6-5488-4345-ac06-ed9ba6dad013"/>
     </config>
 </config>

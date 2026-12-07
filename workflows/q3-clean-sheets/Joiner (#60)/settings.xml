@@ -18,10 +18,20 @@
                     <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
                 </config>
             </config>
+            <config key="1">
+                <config key="leftTableColumnV2">
+                    <entry key="regularChoice" type="xstring" value="matchId"/>
+                    <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
+                </config>
+                <config key="rightTableColumnV2">
+                    <entry key="regularChoice" type="xstring" value="matchId"/>
+                    <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
+                </config>
+            </config>
         </config>
         <entry key="dataCellComparisonMode" type="xstring" value="STRICT"/>
         <entry key="includeMatchesInOutput" type="xboolean" value="true"/>
-        <entry key="includeLeftUnmatchedInOutput" type="xboolean" value="false"/>
+        <entry key="includeLeftUnmatchedInOutput" type="xboolean" value="true"/>
         <entry key="includeRightUnmatchedInOutput" type="xboolean" value="false"/>
         <config key="leftColumnSelectionConfigV2">
             <entry key="mode" type="xstring" value="MANUAL"/>
@@ -133,7 +143,7 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 437684, Cols: 22"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 16036, Cols: 27"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
         <config key="port_2">
@@ -157,6 +167,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="ae492f8c-3a87-4803-8d30-59d3ef6bebe4"/>
+        <entry key="file_store_id" type="xstring" value="8028b113-8e16-4fa8-938e-58374a0ad119"/>
     </config>
 </config>

@@ -14,7 +14,7 @@
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
                         <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
-                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/lineups.csv"/>
+                        <entry key="path" type="xstring" value="../../data/cleaned/premier-league-2017-18/lineups.csv"/>
                     </config>
                     <entry key="includeSubfolders" type="xboolean" value="false"/>
                     <config key="filters">
@@ -131,11 +131,11 @@
                 </config>
             </config>
         </config>
-        <entry key="sourceId_Internals" type="xstring" value="../../data/raw/premier-league-2017-18/lineups.csv"/>
+        <entry key="sourceId_Internals" type="xstring" value="../../data/cleaned/premier-league-2017-18/lineups.csv"/>
         <config key="transformationParameters">
             <config key="specs">
                 <config key="0">
-                    <entry key="sourceIdentifier" type="xstring" value="../../data/raw/premier-league-2017-18/lineups.csv"/>
+                    <entry key="sourceIdentifier" type="xstring" value="../../data/cleaned/premier-league-2017-18/lineups.csv"/>
                     <config key="spec">
                         <config key="0">
                             <entry key="name" type="xstring" value="matchId"/>
@@ -159,21 +159,21 @@
                         </config>
                         <config key="4">
                             <entry key="name" type="xstring" value="goals"/>
-                            <entry key="type" type="xstring" value="java.lang.String"/>
+                            <entry key="type" type="xstring" value="java.lang.Integer"/>
                             <entry key="hasType" type="xboolean" value="true"/>
                         </config>
                         <config key="5">
-                            <entry key="name" type="xstring" value="ownGoals"/>
+                            <entry key="name" type="xstring" value="yellowCardsTime"/>
                             <entry key="type" type="xstring" value="java.lang.Integer"/>
                             <entry key="hasType" type="xboolean" value="true"/>
                         </config>
                         <config key="6">
-                            <entry key="name" type="xstring" value="yellowCards"/>
+                            <entry key="name" type="xstring" value="redCardsTime"/>
                             <entry key="type" type="xstring" value="java.lang.Integer"/>
                             <entry key="hasType" type="xboolean" value="true"/>
                         </config>
                         <config key="7">
-                            <entry key="name" type="xstring" value="redCards"/>
+                            <entry key="name" type="xstring" value="ownGoals"/>
                             <entry key="type" type="xstring" value="java.lang.Integer"/>
                             <entry key="hasType" type="xboolean" value="true"/>
                         </config>
@@ -182,7 +182,7 @@
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
                         <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
-                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/lineups.csv"/>
+                        <entry key="path" type="xstring" value="../../data/cleaned/premier-league-2017-18/lineups.csv"/>
                     </config>
                 </config>
             </config>
@@ -311,34 +311,94 @@
                 <config key="4">
                     <entry key="columnName" type="xstring" value="goals"/>
                     <config key="originalProductionPath">
-                        <entry key="_producer" type="xstring" value="class java.lang.String-&gt;java.lang.String"/>
-                        <entry key="_converter_name" type="xstring" value="String"/>
+                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
+                        <entry key="_converter_name" type="xstring" value="Integer"/>
                         <config key="_converter_config"/>
-                        <entry key="_converter_src" type="xstring" value="java.lang.String"/>
-                        <entry key="_converter_dst" type="xstring" value="String"/>
-                        <entry key="_producer_src" type="xstring" value="java.lang.String"/>
-                        <entry key="_producer_name" type="xstring" value="java.lang.String"/>
-                        <entry key="_producer_dst" type="xstring" value="java.lang.String"/>
-                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.StringCell$StringCellFactory.createCell(class java.lang.String)"/>
+                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
+                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
                         <config key="_producer_config"/>
                     </config>
-                    <entry key="originalTypeLabel" type="xstring" value="String"/>
+                    <entry key="originalTypeLabel" type="xstring" value="Number (Integer)"/>
                     <entry key="includeInOutput" type="xboolean" value="true"/>
                     <entry key="columnRename" type="xstring" value="goals"/>
                     <config key="productionPath">
-                        <entry key="_producer" type="xstring" value="class java.lang.String-&gt;java.lang.String"/>
-                        <entry key="_converter_name" type="xstring" value="String"/>
+                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
+                        <entry key="_converter_name" type="xstring" value="Integer"/>
                         <config key="_converter_config"/>
-                        <entry key="_converter_src" type="xstring" value="java.lang.String"/>
-                        <entry key="_converter_dst" type="xstring" value="String"/>
-                        <entry key="_producer_src" type="xstring" value="java.lang.String"/>
-                        <entry key="_producer_name" type="xstring" value="java.lang.String"/>
-                        <entry key="_producer_dst" type="xstring" value="java.lang.String"/>
-                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.StringCell$StringCellFactory.createCell(class java.lang.String)"/>
+                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
+                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
                         <config key="_producer_config"/>
                     </config>
                 </config>
                 <config key="5">
+                    <entry key="columnName" type="xstring" value="yellowCardsTime"/>
+                    <config key="originalProductionPath">
+                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
+                        <entry key="_converter_name" type="xstring" value="Integer"/>
+                        <config key="_converter_config"/>
+                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
+                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
+                        <config key="_producer_config"/>
+                    </config>
+                    <entry key="originalTypeLabel" type="xstring" value="Number (Integer)"/>
+                    <entry key="includeInOutput" type="xboolean" value="true"/>
+                    <entry key="columnRename" type="xstring" value="yellowCardsTime"/>
+                    <config key="productionPath">
+                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
+                        <entry key="_converter_name" type="xstring" value="Integer"/>
+                        <config key="_converter_config"/>
+                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
+                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
+                        <config key="_producer_config"/>
+                    </config>
+                </config>
+                <config key="6">
+                    <entry key="columnName" type="xstring" value="redCardsTime"/>
+                    <config key="originalProductionPath">
+                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
+                        <entry key="_converter_name" type="xstring" value="Integer"/>
+                        <config key="_converter_config"/>
+                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
+                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
+                        <config key="_producer_config"/>
+                    </config>
+                    <entry key="originalTypeLabel" type="xstring" value="Number (Integer)"/>
+                    <entry key="includeInOutput" type="xboolean" value="true"/>
+                    <entry key="columnRename" type="xstring" value="redCardsTime"/>
+                    <config key="productionPath">
+                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
+                        <entry key="_converter_name" type="xstring" value="Integer"/>
+                        <config key="_converter_config"/>
+                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
+                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
+                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
+                        <config key="_producer_config"/>
+                    </config>
+                </config>
+                <config key="7">
                     <entry key="columnName" type="xstring" value="ownGoals"/>
                     <config key="originalProductionPath">
                         <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
@@ -355,66 +415,6 @@
                     <entry key="originalTypeLabel" type="xstring" value="Number (Integer)"/>
                     <entry key="includeInOutput" type="xboolean" value="true"/>
                     <entry key="columnRename" type="xstring" value="ownGoals"/>
-                    <config key="productionPath">
-                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
-                        <entry key="_converter_name" type="xstring" value="Integer"/>
-                        <config key="_converter_config"/>
-                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
-                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
-                        <config key="_producer_config"/>
-                    </config>
-                </config>
-                <config key="6">
-                    <entry key="columnName" type="xstring" value="yellowCards"/>
-                    <config key="originalProductionPath">
-                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
-                        <entry key="_converter_name" type="xstring" value="Integer"/>
-                        <config key="_converter_config"/>
-                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
-                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
-                        <config key="_producer_config"/>
-                    </config>
-                    <entry key="originalTypeLabel" type="xstring" value="Number (Integer)"/>
-                    <entry key="includeInOutput" type="xboolean" value="true"/>
-                    <entry key="columnRename" type="xstring" value="yellowCards"/>
-                    <config key="productionPath">
-                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
-                        <entry key="_converter_name" type="xstring" value="Integer"/>
-                        <config key="_converter_config"/>
-                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
-                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
-                        <config key="_producer_config"/>
-                    </config>
-                </config>
-                <config key="7">
-                    <entry key="columnName" type="xstring" value="redCards"/>
-                    <config key="originalProductionPath">
-                        <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
-                        <entry key="_converter_name" type="xstring" value="Integer"/>
-                        <config key="_converter_config"/>
-                        <entry key="_converter_src" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_converter_dst" type="xstring" value="Number (Integer)"/>
-                        <entry key="_producer_src" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_producer_name" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_producer_dst" type="xstring" value="java.lang.Integer"/>
-                        <entry key="_converter" type="xstring" value="org.knime.core.data.def.IntCell$IntCellFactory.create(class java.lang.Integer)"/>
-                        <config key="_producer_config"/>
-                    </config>
-                    <entry key="originalTypeLabel" type="xstring" value="Number (Integer)"/>
-                    <entry key="includeInOutput" type="xboolean" value="true"/>
-                    <entry key="columnRename" type="xstring" value="redCards"/>
                     <config key="productionPath">
                         <entry key="_producer" type="xstring" value="class java.lang.Integer-&gt;java.lang.Integer"/>
                         <entry key="_converter_name" type="xstring" value="Integer"/>
@@ -485,6 +485,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="6eb9d145-e570-4c80-9d37-5b175cfbd4f7"/>
+        <entry key="file_store_id" type="xstring" value="ec88e99f-e9a7-422c-8ef0-0458eec7df1b"/>
     </config>
 </config>

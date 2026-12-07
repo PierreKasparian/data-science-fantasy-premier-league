@@ -10,17 +10,7 @@
         <config key="matchingCriteria">
             <config key="0">
                 <config key="leftTableColumnV2">
-                    <entry key="regularChoice" type="xstring" value="homeTeamId"/>
-                    <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
-                </config>
-                <config key="rightTableColumnV2">
-                    <entry key="regularChoice" type="xstring" value="currentTeamId"/>
-                    <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
-                </config>
-            </config>
-            <config key="1">
-                <config key="leftTableColumnV2">
-                    <entry key="regularChoice" type="xstring" value="awayTeamId"/>
+                    <entry key="regularChoice" type="xstring" value="team"/>
                     <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
                 </config>
                 <config key="rightTableColumnV2">
@@ -29,7 +19,7 @@
                 </config>
             </config>
         </config>
-        <entry key="dataCellComparisonMode" type="xstring" value="STRING"/>
+        <entry key="dataCellComparisonMode" type="xstring" value="STRICT"/>
         <entry key="includeMatchesInOutput" type="xboolean" value="true"/>
         <entry key="includeLeftUnmatchedInOutput" type="xboolean" value="false"/>
         <entry key="includeRightUnmatchedInOutput" type="xboolean" value="false"/>
@@ -135,7 +125,7 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 16036, Cols: 21"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 16036, Cols: 26"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
         <config key="port_2">
@@ -159,6 +149,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="61de0be7-c825-4954-8b60-2a878f0f6238"/>
+        <entry key="file_store_id" type="xstring" value="eb2642f5-b45d-4883-8932-91729b065d81"/>
     </config>
 </config>
