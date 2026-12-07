@@ -1,0 +1,381 @@
+"matchId","gameweek","dateutc","venue","label","homeTeamId","awayTeamId","homeScore","awayScore","homeScoreHT","awayScoreHT","winner","homeCoachId","awayCoachId"
+2499719,1,"2017-08-11 18:45:00","Emirates Stadium","Arsenal - Leicester City, 4 - 3",1609,1631,4,3,2,2,1609,7845,333782
+2499727,1,"2017-08-12 11:30:00","Vicarage Road Stadium","Watford - Liverpool, 3 - 3",1644,1612,3,3,2,1,0,71037,14791
+2499721,1,"2017-08-12 14:00:00","Stamford Bridge","Chelsea - Burnley, 2 - 3",1610,1646,2,3,0,3,1646,272869,8880
+2499722,1,"2017-08-12 14:00:00","Selhurst Park","Crystal Palace - Huddersfield Town, 0 - 3",1628,1673,0,3,0,2,1673,268775,18572
+2499723,1,"2017-08-12 14:00:00","Goodison Park","Everton - Stoke City, 1 - 0",1623,1639,1,0,1,0,1623,268779,9054
+2499726,1,"2017-08-12 14:00:00","St. Mary's Stadium","Southampton - Swansea City, 0 - 0",1619,10531,0,0,0,0,0,254174,381291
+2499728,1,"2017-08-12 14:00:00","The Hawthorns","West Bromwich Albion - AFC Bournemouth, 1 - 0",1627,1659,1,0,1,0,1627,149026,8934
+2499720,1,"2017-08-12 16:30:00","The American Express Community Stadium","Brighton & Hove Albion - Manchester City, 0 - 2",1651,1625,0,2,0,0,1625,8093,267136
+2499725,1,"2017-08-13 12:30:00","St. James' Park","Newcastle United - Tottenham Hotspur, 0 - 2",1613,1624,0,2,0,0,1624,210700,292863
+2499724,1,"2017-08-13 15:00:00","Old Trafford","Manchester United - West Ham United, 4 - 0",1611,1633,4,0,1,0,1611,3295,269869
+2499736,2,"2017-08-19 11:30:00","Liberty Stadium","Swansea City - Manchester United, 0 - 4",10531,1611,0,4,0,1,1611,381291,3295
+2499729,2,"2017-08-19 14:00:00","Vitality Stadium","AFC Bournemouth - Watford, 0 - 2",1659,1644,0,2,0,0,1644,8934,71037
+2499730,2,"2017-08-19 14:00:00","Turf Moor","Burnley - West Bromwich Albion, 0 - 1",1646,1627,0,1,0,0,1627,8880,149026
+2499732,2,"2017-08-19 14:00:00","King Power Stadium","Leicester City - Brighton & Hove Albion, 2 - 0",1631,1651,2,0,1,0,1631,333782,8093
+2499733,2,"2017-08-19 14:00:00","Anfield","Liverpool - Crystal Palace, 1 - 0",1612,1628,1,0,0,0,1612,14791,268775
+2500036,2,"2017-08-19 14:00:00","St. Mary's Stadium","Southampton - West Ham United, 3 - 2",1619,1633,3,2,2,1,1619,254174,269869
+2499735,2,"2017-08-19 16:30:00","Bet365 Stadium","Stoke City - Arsenal, 1 - 0",1639,1609,1,0,0,0,1639,9054,7845
+2499731,2,"2017-08-20 12:30:00","The John Smith's Stadium","Huddersfield Town - Newcastle United, 1 - 0",1673,1613,1,0,0,0,1673,18572,210700
+2499737,2,"2017-08-20 15:00:00","Wembley Stadium","Tottenham Hotspur - Chelsea, 1 - 2",1624,1610,1,2,0,1,1610,292863,272869
+2499734,2,"2017-08-21 19:00:00","Etihad Stadium","Manchester City - Everton, 1 - 1",1625,1623,1,1,0,1,0,267136,268779
+2499739,3,"2017-08-26 11:30:00","Vitality Stadium","AFC Bournemouth - Manchester City, 1 - 2",1659,1625,1,2,1,1,1625,8934,267136
+2499741,3,"2017-08-26 14:00:00","Selhurst Park","Crystal Palace - Swansea City, 0 - 2",1628,10531,0,2,0,1,10531,268775,381291
+2499742,3,"2017-08-26 14:00:00","The John Smith's Stadium","Huddersfield Town - Southampton, 0 - 0",1673,1619,0,0,0,0,0,18572,254174
+2499745,3,"2017-08-26 14:00:00","St. James' Park","Newcastle United - West Ham United, 3 - 0",1613,1633,3,0,1,0,1613,210700,269869
+2499747,3,"2017-08-26 14:00:00","Vicarage Road Stadium","Watford - Brighton & Hove Albion, 0 - 0",1644,1651,0,0,0,0,0,71037,8093
+2499744,3,"2017-08-26 16:30:00","Old Trafford","Manchester United - Leicester City, 2 - 0",1611,1631,2,0,0,0,1611,3295,333782
+2499740,3,"2017-08-27 12:30:00","Stamford Bridge","Chelsea - Everton, 2 - 0",1610,1623,2,0,2,0,1610,272869,268779
+2499748,3,"2017-08-27 12:30:00","The Hawthorns","West Bromwich Albion - Stoke City, 1 - 1",1627,1639,1,1,0,0,0,149026,9054
+2499743,3,"2017-08-27 15:00:00","Anfield","Liverpool - Arsenal, 4 - 0",1612,1609,4,0,2,0,1612,14791,7845
+2499746,3,"2017-08-27 15:00:00","Wembley Stadium","Tottenham Hotspur - Burnley, 1 - 1",1624,1646,1,1,0,0,0,292863,8880
+2499754,4,"2017-09-09 11:30:00","Etihad Stadium","Manchester City - Liverpool, 5 - 0",1625,1612,5,0,2,0,1625,267136,14791
+2499749,4,"2017-09-09 14:00:00","Emirates Stadium","Arsenal - AFC Bournemouth, 3 - 0",1609,1659,3,0,2,0,1609,7845,8934
+2499750,4,"2017-09-09 14:00:00","The American Express Community Stadium","Brighton & Hove Albion - West Bromwich Albion, 3 - 1",1651,1627,3,1,1,0,1651,8093,149026
+2499752,4,"2017-09-09 14:00:00","Goodison Park","Everton - Tottenham Hotspur, 0 - 3",1623,1624,0,3,0,2,1624,268779,292863
+2499753,4,"2017-09-09 14:00:00","King Power Stadium","Leicester City - Chelsea, 1 - 2",1631,1610,1,2,0,1,1610,333782,272869
+2499755,4,"2017-09-09 14:00:00","St. Mary's Stadium","Southampton - Watford, 0 - 2",1619,1644,0,2,0,1,1644,254174,71037
+2499756,4,"2017-09-09 16:30:00","Bet365 Stadium","Stoke City - Manchester United, 2 - 2",1639,1611,2,2,1,1,0,9054,3295
+2499751,4,"2017-09-10 12:30:00","Turf Moor","Burnley - Crystal Palace, 1 - 0",1646,1628,1,0,1,0,1646,8880,268775
+2499757,4,"2017-09-10 15:00:00","Liberty Stadium","Swansea City - Newcastle United, 0 - 1",10531,1613,0,1,0,0,1613,381291,531745
+2499758,4,"2017-09-11 19:00:00","London Stadium","West Ham United - Huddersfield Town, 2 - 0",1633,1673,2,0,0,0,1633,269869,18572
+2499759,5,"2017-09-15 19:00:00","Vitality Stadium","AFC Bournemouth - Brighton & Hove Albion, 2 - 1",1659,1651,2,1,0,0,1659,8934,8093
+2499761,5,"2017-09-16 11:30:00","Selhurst Park","Crystal Palace - Southampton, 0 - 1",1628,1619,0,1,0,1,1619,8357,254174
+2499762,5,"2017-09-16 14:00:00","The John Smith's Stadium","Huddersfield Town - Leicester City, 1 - 1",1673,1631,1,1,0,0,0,18572,333782
+2499763,5,"2017-09-16 14:00:00","Anfield","Liverpool - Burnley, 1 - 1",1612,1646,1,1,1,1,0,14791,8880
+2499765,5,"2017-09-16 14:00:00","St. James' Park","Newcastle United - Stoke City, 2 - 1",1613,1639,2,1,1,0,1613,210700,9054
+2499767,5,"2017-09-16 14:00:00","Vicarage Road Stadium","Watford - Manchester City, 0 - 6",1644,1625,0,6,0,3,1625,71037,267136
+2499768,5,"2017-09-16 14:00:00","The Hawthorns","West Bromwich Albion - West Ham United, 0 - 0",1627,1633,0,0,0,0,0,149026,269869
+2499766,5,"2017-09-16 16:30:00","Wembley Stadium","Tottenham Hotspur - Swansea City, 0 - 0",1624,10531,0,0,0,0,0,292863,381291
+2499760,5,"2017-09-17 12:30:00","Stamford Bridge","Chelsea - Arsenal, 0 - 0",1610,1609,0,0,0,0,0,272869,7845
+2499764,5,"2017-09-17 15:00:00","Old Trafford","Manchester United - Everton, 4 - 0",1611,1623,4,0,1,0,1611,3295,268779
+2499778,6,"2017-09-23 11:30:00","London Stadium","West Ham United - Tottenham Hotspur, 2 - 3",1633,1624,2,3,0,2,1624,269869,292863
+2499771,6,"2017-09-23 14:00:00","Turf Moor","Burnley - Huddersfield Town, 0 - 0",1646,1673,0,0,0,0,0,8880,18572
+2499772,6,"2017-09-23 14:00:00","Goodison Park","Everton - AFC Bournemouth, 2 - 1",1623,1659,2,1,0,0,1623,268779,8934
+2499774,6,"2017-09-23 14:00:00","Etihad Stadium","Manchester City - Crystal Palace, 5 - 0",1625,1628,5,0,1,0,1625,267136,8357
+2499775,6,"2017-09-23 14:00:00","St. Mary's Stadium","Southampton - Manchester United, 0 - 1",1619,1611,0,1,0,1,1611,254174,3295
+2499776,6,"2017-09-23 14:00:00","Bet365 Stadium","Stoke City - Chelsea, 0 - 4",1639,1610,0,4,0,2,1610,9054,272869
+2499777,6,"2017-09-23 14:00:00","Liberty Stadium","Swansea City - Watford, 1 - 2",10531,1644,1,2,0,1,1644,381291,71037
+2499773,6,"2017-09-23 16:30:00","King Power Stadium","Leicester City - Liverpool, 2 - 3",1631,1612,2,3,1,2,1612,333782,14791
+2499770,6,"2017-09-24 15:00:00","The American Express Community Stadium","Brighton & Hove Albion - Newcastle United, 1 - 0",1651,1613,1,0,0,0,1651,8093,210700
+2499769,6,"2017-09-25 19:00:00","Emirates Stadium","Arsenal - West Bromwich Albion, 2 - 0",1609,1627,2,0,1,0,1609,7845,149026
+2499783,7,"2017-09-30 11:30:00","The John Smith's Stadium","Huddersfield Town - Tottenham Hotspur, 0 - 4",1673,1624,0,4,0,3,1624,18572,292863
+2499779,7,"2017-09-30 14:00:00","Vitality Stadium","AFC Bournemouth - Leicester City, 0 - 0",1659,1631,0,0,0,0,0,8934,333782
+2499784,7,"2017-09-30 14:00:00","Old Trafford","Manchester United - Crystal Palace, 4 - 0",1611,1628,4,0,2,0,1611,3295,8357
+2499786,7,"2017-09-30 14:00:00","Bet365 Stadium","Stoke City - Southampton, 2 - 1",1639,1619,2,1,1,0,1639,9054,254174
+2499787,7,"2017-09-30 14:00:00","The Hawthorns","West Bromwich Albion - Watford, 2 - 2",1627,1644,2,2,2,1,0,149026,71037
+2499788,7,"2017-09-30 14:00:00","London Stadium","West Ham United - Swansea City, 1 - 0",1633,10531,1,0,0,0,1633,269869,381291
+2499781,7,"2017-09-30 16:30:00","Stamford Bridge","Chelsea - Manchester City, 0 - 1",1610,1625,0,1,0,0,1625,272869,267136
+2499780,7,"2017-10-01 11:00:00","Emirates Stadium","Arsenal - Brighton & Hove Albion, 2 - 0",1609,1651,2,0,1,0,1609,7845,8093
+2499782,7,"2017-10-01 13:15:00","Goodison Park","Everton - Burnley, 0 - 1",1623,1646,0,1,0,1,1646,268779,8880
+2499785,7,"2017-10-01 15:30:00","St. James' Park","Newcastle United - Liverpool, 1 - 1",1613,1612,1,1,1,1,0,210700,14791
+2499793,8,"2017-10-14 11:30:00","Anfield","Liverpool - Manchester United, 0 - 0",1612,1611,0,0,0,0,0,14791,3295
+2499790,8,"2017-10-14 14:00:00","Turf Moor","Burnley - West Ham United, 1 - 1",1646,1633,1,1,0,1,0,8880,269869
+2499791,8,"2017-10-14 14:00:00","Selhurst Park","Crystal Palace - Chelsea, 2 - 1",1628,1610,2,1,2,1,1628,8357,272869
+2499794,8,"2017-10-14 14:00:00","Etihad Stadium","Manchester City - Stoke City, 7 - 2",1625,1639,7,2,3,1,1625,267136,9054
+2499796,8,"2017-10-14 14:00:00","Liberty Stadium","Swansea City - Huddersfield Town, 2 - 0",10531,1673,2,0,1,0,10531,381291,18572
+2499797,8,"2017-10-14 14:00:00","Wembley Stadium","Tottenham Hotspur - AFC Bournemouth, 1 - 0",1624,1659,1,0,0,0,1624,292863,8934
+2499798,8,"2017-10-14 16:30:00","Vicarage Road Stadium","Watford - Arsenal, 2 - 1",1644,1609,2,1,0,1,1644,71037,7845
+2499789,8,"2017-10-15 12:30:00","The American Express Community Stadium","Brighton & Hove Albion - Everton, 1 - 1",1651,1623,1,1,0,0,0,8093,268779
+2499795,8,"2017-10-15 15:00:00","St. Mary's Stadium","Southampton - Newcastle United, 2 - 2",1619,1613,2,2,0,1,0,254174,210700
+2499792,8,"2017-10-16 19:00:00","King Power Stadium","Leicester City - West Bromwich Albion, 1 - 1",1631,1627,1,1,0,0,0,333782,149026
+2499808,9,"2017-10-20 19:00:00","London Stadium","West Ham United - Brighton & Hove Albion, 0 - 3",1633,1651,0,3,0,2,1651,269869,8093
+2499799,9,"2017-10-21 11:30:00","Stamford Bridge","Chelsea - Watford, 4 - 2",1610,1644,4,2,1,1,1610,272869,71037
+2499801,9,"2017-10-21 14:00:00","The John Smith's Stadium","Huddersfield Town - Manchester United, 2 - 1",1673,1611,2,1,2,0,1673,18572,3295
+2499802,9,"2017-10-21 14:00:00","Etihad Stadium","Manchester City - Burnley, 3 - 0",1625,1646,3,0,1,0,1625,267136,8880
+2499803,9,"2017-10-21 14:00:00","St. James' Park","Newcastle United - Crystal Palace, 1 - 0",1613,1628,1,0,0,0,1613,210700,8357
+2499805,9,"2017-10-21 14:00:00","Bet365 Stadium","Stoke City - AFC Bournemouth, 1 - 2",1639,1659,1,2,0,2,1659,9054,8934
+2499806,9,"2017-10-21 14:00:00","Liberty Stadium","Swansea City - Leicester City, 1 - 2",10531,1631,1,2,0,1,1631,381291,8214
+2499804,9,"2017-10-21 16:30:00","St. Mary's Stadium","Southampton - West Bromwich Albion, 1 - 0",1619,1627,1,0,0,0,1619,254174,149026
+2499800,9,"2017-10-22 12:30:00","Goodison Park","Everton - Arsenal, 2 - 5",1623,1609,2,5,1,1,1609,268779,7845
+2499807,9,"2017-10-22 15:00:00","Wembley Stadium","Tottenham Hotspur - Liverpool, 4 - 1",1624,1612,4,1,3,1,1624,292863,14791
+2499816,10,"2017-10-28 11:30:00","Old Trafford","Manchester United - Tottenham Hotspur, 1 - 0",1611,1624,1,0,0,0,1611,3295,292863
+2499810,10,"2017-10-28 14:00:00","Emirates Stadium","Arsenal - Swansea City, 2 - 1",1609,10531,2,1,0,1,1609,7845,381291
+2499813,10,"2017-10-28 14:00:00","Selhurst Park","Crystal Palace - West Ham United, 2 - 2",1628,1633,2,2,0,2,0,8357,269869
+2499815,10,"2017-10-28 14:00:00","Anfield","Liverpool - Huddersfield Town, 3 - 0",1612,1673,3,0,0,0,1612,14791,18572
+2499817,10,"2017-10-28 14:00:00","Vicarage Road Stadium","Watford - Stoke City, 0 - 1",1644,1639,0,1,0,1,1639,71037,9054
+2499818,10,"2017-10-28 14:00:00","The Hawthorns","West Bromwich Albion - Manchester City, 2 - 3",1627,1625,2,3,1,2,1625,149026,267136
+2499809,10,"2017-10-28 16:30:00","Vitality Stadium","AFC Bournemouth - Chelsea, 0 - 1",1659,1610,0,1,0,0,1610,8934,272869
+2499811,10,"2017-10-29 13:30:00","The American Express Community Stadium","Brighton & Hove Albion - Southampton, 1 - 1",1651,1619,1,1,0,1,0,8093,254174
+2499814,10,"2017-10-29 16:00:00","King Power Stadium","Leicester City - Everton, 2 - 0",1631,1623,2,0,2,0,1631,209010,434992
+2499812,10,"2017-10-30 20:00:00","Turf Moor","Burnley - Newcastle United, 1 - 0",1646,1613,1,0,0,0,1646,8880,210700
+2499825,11,"2017-11-04 12:30:00","Bet365 Stadium","Stoke City - Leicester City, 2 - 2",1639,1631,2,2,1,1,0,9054,209010
+2499821,11,"2017-11-04 15:00:00","The John Smith's Stadium","Huddersfield Town - West Bromwich Albion, 1 - 0",1673,1627,1,0,1,0,1673,18572,149026
+2499823,11,"2017-11-04 15:00:00","St. James' Park","Newcastle United - AFC Bournemouth, 0 - 1",1613,1659,0,1,0,0,1659,210700,8934
+2499824,11,"2017-11-04 15:00:00","St. Mary's Stadium","Southampton - Burnley, 0 - 1",1619,1646,0,1,0,0,1646,254174,8880
+2499826,11,"2017-11-04 15:00:00","Liberty Stadium","Swansea City - Brighton & Hove Albion, 0 - 1",10531,1651,0,1,0,1,1651,381291,8093
+2499828,11,"2017-11-04 17:30:00","London Stadium","West Ham United - Liverpool, 1 - 4",1633,1612,1,4,0,2,1612,269869,14791
+2499827,11,"2017-11-05 12:00:00","Wembley Stadium","Tottenham Hotspur - Crystal Palace, 1 - 0",1624,1628,1,0,0,0,1624,292863,8357
+2499822,11,"2017-11-05 14:15:00","Etihad Stadium","Manchester City - Arsenal, 3 - 1",1625,1609,3,1,1,0,1625,267136,7845
+2499819,11,"2017-11-05 16:30:00","Stamford Bridge","Chelsea - Manchester United, 1 - 0",1610,1611,1,0,0,0,1610,272869,3295
+2499820,11,"2017-11-05 16:30:00","Goodison Park","Everton - Watford, 3 - 2",1623,1644,3,2,0,0,1623,434992,71037
+2499830,12,"2017-11-18 12:30:00","Emirates Stadium","Arsenal - Tottenham Hotspur, 2 - 0",1609,1624,2,0,2,0,1609,7845,292863
+2499829,12,"2017-11-18 15:00:00","Vitality Stadium","AFC Bournemouth - Huddersfield Town, 4 - 0",1659,1673,4,0,2,0,1659,8934,18572
+2499832,12,"2017-11-18 15:00:00","Turf Moor","Burnley - Swansea City, 2 - 0",1646,10531,2,0,2,0,1646,8880,381291
+2499833,12,"2017-11-18 15:00:00","Selhurst Park","Crystal Palace - Everton, 2 - 2",1628,1623,2,2,2,2,0,8357,434992
+2499834,12,"2017-11-18 15:00:00","King Power Stadium","Leicester City - Manchester City, 0 - 2",1631,1625,0,2,0,1,1625,209010,267136
+2499835,12,"2017-11-18 15:00:00","Anfield","Liverpool - Southampton, 3 - 0",1612,1619,3,0,2,0,1612,14791,254174
+2499838,12,"2017-11-18 15:00:00","The Hawthorns","West Bromwich Albion - Chelsea, 0 - 4",1627,1610,0,4,0,3,1610,149026,272869
+2499836,12,"2017-11-18 17:30:00","Old Trafford","Manchester United - Newcastle United, 4 - 1",1611,1613,4,1,2,1,1611,3295,210700
+2499837,12,"2017-11-19 16:00:00","Vicarage Road Stadium","Watford - West Ham United, 2 - 0",1644,1633,2,0,1,0,1644,71037,8235
+2499831,12,"2017-11-20 20:00:00","The American Express Community Stadium","Brighton & Hove Albion - Stoke City, 2 - 2",1651,1639,2,2,1,2,0,8093,9054
+2499848,13,"2017-11-24 20:00:00","London Stadium","West Ham United - Leicester City, 1 - 1",1633,1631,1,1,1,1,0,8235,209010
+2499840,13,"2017-11-25 15:00:00","Selhurst Park","Crystal Palace - Stoke City, 2 - 1",1628,1639,2,1,0,0,1628,8357,9054
+2499843,13,"2017-11-25 15:00:00","Old Trafford","Manchester United - Brighton & Hove Albion, 1 - 0",1611,1651,1,0,0,0,1611,3295,8093
+2499844,13,"2017-11-25 15:00:00","St. James' Park","Newcastle United - Watford, 0 - 3",1613,1644,0,3,0,2,1644,210700,71037
+2499846,13,"2017-11-25 15:00:00","Liberty Stadium","Swansea City - AFC Bournemouth, 0 - 0",10531,1659,0,0,0,0,0,381291,8934
+2499847,13,"2017-11-25 15:00:00","Wembley Stadium","Tottenham Hotspur - West Bromwich Albion, 1 - 1",1624,1627,1,1,0,1,0,292863,9454
+2499842,13,"2017-11-25 17:30:00","Anfield","Liverpool - Chelsea, 1 - 1",1612,1610,1,1,0,0,0,14791,272869
+2499845,13,"2017-11-26 13:30:00","St. Mary's Stadium","Southampton - Everton, 4 - 1",1619,1623,4,1,1,1,1619,254174,434992
+2499839,13,"2017-11-26 14:00:00","Turf Moor","Burnley - Arsenal, 0 - 1",1646,1609,0,1,0,0,1609,8880,7845
+2499841,13,"2017-11-26 16:00:00","The John Smith's Stadium","Huddersfield Town - Manchester City, 1 - 2",1673,1625,1,2,1,0,1625,18572,267136
+2499851,14,"2017-11-28 19:45:00","The American Express Community Stadium","Brighton & Hove Albion - Crystal Palace, 0 - 0",1651,1628,0,0,0,0,0,8093,8357
+2499852,14,"2017-11-28 19:45:00","King Power Stadium","Leicester City - Tottenham Hotspur, 2 - 1",1631,1624,2,1,2,0,1631,209010,292863
+2499853,14,"2017-11-28 20:00:00","Vicarage Road Stadium","Watford - Manchester United, 2 - 4",1644,1611,2,4,0,3,1611,71037,3295
+2499854,14,"2017-11-28 20:00:00","The Hawthorns","West Bromwich Albion - Newcastle United, 2 - 2",1627,1613,2,2,1,0,0,9454,210700
+2499849,14,"2017-11-29 19:45:00","Vitality Stadium","AFC Bournemouth - Burnley, 1 - 2",1659,1646,1,2,0,1,1646,8934,8880
+2499850,14,"2017-11-29 19:45:00","Emirates Stadium","Arsenal - Huddersfield Town, 5 - 0",1609,1673,5,0,1,0,1609,7845,18572
+2499855,14,"2017-11-29 19:45:00","Stamford Bridge","Chelsea - Swansea City, 1 - 0",1610,10531,1,0,0,0,1610,272869,381291
+2499856,14,"2017-11-29 20:00:00","Goodison Park","Everton - West Ham United, 4 - 0",1623,1633,4,0,2,0,1623,434992,8235
+2499857,14,"2017-11-29 20:00:00","Etihad Stadium","Manchester City - Southampton, 2 - 1",1625,1619,2,1,0,0,1625,267136,254174
+2499858,14,"2017-11-29 20:00:00","Bet365 Stadium","Stoke City - Liverpool, 0 - 3",1639,1612,0,3,0,1,1612,9054,14791
+2499862,15,"2017-12-02 12:30:00","Stamford Bridge","Chelsea - Newcastle United, 3 - 1",1610,1613,3,1,2,1,1610,0,0
+2499861,15,"2017-12-02 15:00:00","The American Express Community Stadium","Brighton & Hove Albion - Liverpool, 1 - 5",1651,1612,1,5,0,2,1612,8093,14791
+2499863,15,"2017-12-02 15:00:00","Goodison Park","Everton - Huddersfield Town, 2 - 0",1623,1673,2,0,0,0,1623,8541,18572
+2499864,15,"2017-12-02 15:00:00","King Power Stadium","Leicester City - Burnley, 1 - 0",1631,1646,1,0,1,0,1631,209010,8880
+2499866,15,"2017-12-02 15:00:00","Bet365 Stadium","Stoke City - Swansea City, 2 - 1",1639,10531,2,1,2,1,1639,9054,381291
+2499867,15,"2017-12-02 15:00:00","Vicarage Road Stadium","Watford - Tottenham Hotspur, 1 - 1",1644,1624,1,1,1,1,0,0,0
+2499868,15,"2017-12-02 15:00:00","The Hawthorns","West Bromwich Albion - Crystal Palace, 0 - 0",1627,1628,0,0,0,0,0,7973,8357
+2499860,15,"2017-12-02 17:30:00","Emirates Stadium","Arsenal - Manchester United, 1 - 3",1609,1611,1,3,0,2,1611,0,0
+2499859,15,"2017-12-03 13:30:00","Vitality Stadium","AFC Bournemouth - Southampton, 1 - 1",1659,1619,1,1,1,0,0,8934,254174
+2499865,15,"2017-12-03 16:00:00","Etihad Stadium","Manchester City - West Ham United, 2 - 1",1625,1633,2,1,0,1,1625,267136,8235
+2499878,16,"2017-12-09 12:30:00","London Stadium","West Ham United - Chelsea, 1 - 0",1633,1610,1,0,1,0,1633,8235,272869
+2499869,16,"2017-12-09 15:00:00","Turf Moor","Burnley - Watford, 1 - 0",1646,1644,1,0,1,0,1646,8880,71037
+2499870,16,"2017-12-09 15:00:00","Selhurst Park","Crystal Palace - AFC Bournemouth, 2 - 2",1628,1659,2,2,2,2,0,8357,8934
+2499871,16,"2017-12-09 15:00:00","The John Smith's Stadium","Huddersfield Town - Brighton & Hove Albion, 2 - 0",1673,1651,2,0,2,0,1673,18572,8093
+2499876,16,"2017-12-09 15:00:00","Liberty Stadium","Swansea City - West Bromwich Albion, 1 - 0",10531,1627,1,0,0,0,10531,381291,7973
+2499877,16,"2017-12-09 15:00:00","Wembley Stadium","Tottenham Hotspur - Stoke City, 5 - 1",1624,1639,5,1,1,0,1624,3782,9054
+2499874,16,"2017-12-09 17:30:00","St. James' Park","Newcastle United - Leicester City, 2 - 3",1613,1631,2,3,1,1,1631,210700,209010
+2499875,16,"2017-12-10 12:00:00","St. Mary's Stadium","Southampton - Arsenal, 1 - 1",1619,1609,1,1,1,0,0,254174,7845
+2499872,16,"2017-12-10 14:15:00","Anfield","Liverpool - Everton, 1 - 1",1612,1623,1,1,1,0,0,14791,8541
+2499873,16,"2017-12-10 16:30:00","Old Trafford","Manchester United - Manchester City, 1 - 2",1611,1625,1,2,1,1,1625,3295,267136
+2499879,17,"2017-12-12 19:45:00","Turf Moor","Burnley - Stoke City, 1 - 0",1646,1639,1,0,0,0,1646,8880,9054
+2499880,17,"2017-12-12 20:00:00","The John Smith's Stadium","Huddersfield Town - Chelsea, 1 - 3",1673,1610,1,3,0,2,1610,18572,272869
+2499883,17,"2017-12-12 20:00:00","Selhurst Park","Crystal Palace - Watford, 2 - 1",1628,1644,2,1,0,1,1628,8357,71037
+2499881,17,"2017-12-13 19:45:00","Liberty Stadium","Swansea City - Manchester City, 0 - 4",10531,1625,0,4,0,2,1625,381291,267136
+2499885,17,"2017-12-13 19:45:00","St. James' Park","Newcastle United - Everton, 0 - 1",1613,1623,0,1,0,1,1623,0,8541
+2499886,17,"2017-12-13 19:45:00","St. Mary's Stadium","Southampton - Leicester City, 1 - 4",1619,1631,1,4,0,3,1631,0,0
+2499882,17,"2017-12-13 20:00:00","London Stadium","West Ham United - Arsenal, 0 - 0",1633,1609,0,0,0,0,0,0,0
+2499884,17,"2017-12-13 20:00:00","Old Trafford","Manchester United - AFC Bournemouth, 1 - 0",1611,1659,1,0,1,0,1611,3295,8934
+2499887,17,"2017-12-13 20:00:00","Anfield","Liverpool - West Bromwich Albion, 0 - 0",1612,1627,0,0,0,0,0,14791,7973
+2499888,17,"2017-12-13 20:00:00","Wembley Stadium","Tottenham Hotspur - Brighton & Hove Albion, 2 - 0",1624,1651,2,0,1,0,1624,292863,8093
+2499894,18,"2017-12-16 12:30:00","King Power Stadium","Leicester City - Crystal Palace, 0 - 3",1631,1628,0,3,0,2,1628,209010,8357
+2499890,18,"2017-12-16 15:00:00","Emirates Stadium","Arsenal - Newcastle United, 1 - 0",1609,1613,1,0,1,0,1609,7845,210700
+2499891,18,"2017-12-16 15:00:00","The American Express Community Stadium","Brighton & Hove Albion - Burnley, 0 - 0",1651,1646,0,0,0,0,0,8093,8880
+2499892,18,"2017-12-16 15:00:00","Stamford Bridge","Chelsea - Southampton, 1 - 0",1610,1619,1,0,1,0,1610,272869,254174
+2499897,18,"2017-12-16 15:00:00","Vicarage Road Stadium","Watford - Huddersfield Town, 1 - 4",1644,1673,1,4,0,2,1673,71037,18572
+2499896,18,"2017-12-16 16:00:00","Bet365 Stadium","Stoke City - West Ham United, 0 - 3",1639,1633,0,3,0,1,1633,0,0
+2499895,18,"2017-12-16 17:30:00","Etihad Stadium","Manchester City - Tottenham Hotspur, 4 - 1",1625,1624,4,1,1,0,1625,267136,292863
+2499898,18,"2017-12-17 14:15:00","The Hawthorns","West Bromwich Albion - Manchester United, 1 - 2",1627,1611,1,2,0,2,1611,7973,3295
+2499889,18,"2017-12-17 16:30:00","Vitality Stadium","AFC Bournemouth - Liverpool, 0 - 4",1659,1612,0,4,0,3,1612,8934,14791
+2499893,18,"2017-12-18 20:00:00","Goodison Park","Everton - Swansea City, 3 - 1",1623,10531,3,1,1,1,1623,8541,381291
+2499899,19,"2017-12-22 19:45:00","Emirates Stadium","Arsenal - Liverpool, 3 - 3",1609,1612,3,3,0,1,0,7845,14791
+2499902,19,"2017-12-23 12:30:00","Goodison Park","Everton - Chelsea, 0 - 0",1623,1610,0,0,0,0,0,8541,272869
+2499900,19,"2017-12-23 15:00:00","The American Express Community Stadium","Brighton & Hove Albion - Watford, 1 - 0",1651,1644,1,0,0,0,1651,8093,71037
+2499904,19,"2017-12-23 15:00:00","Etihad Stadium","Manchester City - AFC Bournemouth, 4 - 0",1625,1659,4,0,1,0,1625,267136,8934
+2499905,19,"2017-12-23 15:00:00","St. Mary's Stadium","Southampton - Huddersfield Town, 1 - 1",1619,1673,1,1,1,0,0,254174,18572
+2499906,19,"2017-12-23 15:00:00","Bet365 Stadium","Stoke City - West Bromwich Albion, 3 - 1",1639,1627,3,1,2,0,1639,9054,7973
+2499907,19,"2017-12-23 15:00:00","Liberty Stadium","Swansea City - Crystal Palace, 1 - 1",10531,1628,1,1,0,0,0,0,8357
+2499908,19,"2017-12-23 15:00:00","London Stadium","West Ham United - Newcastle United, 2 - 3",1633,1613,2,3,1,1,1613,8235,210700
+2499901,19,"2017-12-23 17:30:00","Turf Moor","Burnley - Tottenham Hotspur, 0 - 3",1646,1624,0,3,0,1,1624,8880,292863
+2499903,19,"2017-12-23 19:45:00","King Power Stadium","Leicester City - Manchester United, 2 - 2",1631,1611,2,2,1,1,0,209010,3295
+2499916,20,"2017-12-26 12:30:00","Wembley Stadium","Tottenham Hotspur - Southampton, 5 - 2",1624,1619,5,2,2,0,1624,292863,254174
+2499909,20,"2017-12-26 15:00:00","Vitality Stadium","AFC Bournemouth - West Ham United, 3 - 3",1659,1633,3,3,1,1,0,8934,8235
+2499910,20,"2017-12-26 15:00:00","Stamford Bridge","Chelsea - Brighton & Hove Albion, 2 - 0",1610,1651,2,0,0,0,1610,272869,8093
+2499912,20,"2017-12-26 15:00:00","The John Smith's Stadium","Huddersfield Town - Stoke City, 1 - 1",1673,1639,1,1,1,0,0,18572,9054
+2499914,20,"2017-12-26 15:00:00","Old Trafford","Manchester United - Burnley, 2 - 2",1611,1646,2,2,0,2,0,0,0
+2499917,20,"2017-12-26 15:00:00","Vicarage Road Stadium","Watford - Leicester City, 2 - 1",1644,1631,2,1,1,1,1644,71037,209010
+2499918,20,"2017-12-26 15:00:00","The Hawthorns","West Bromwich Albion - Everton, 0 - 0",1627,1623,0,0,0,0,0,0,0
+2499913,20,"2017-12-26 17:30:00","Anfield","Liverpool - Swansea City, 5 - 0",1612,10531,5,0,1,0,1612,0,0
+2499915,20,"2017-12-27 19:45:00","St. James' Park","Newcastle United - Manchester City, 0 - 1",1613,1625,0,1,0,1,1625,210700,267136
+2499911,20,"2017-12-28 20:00:00","Selhurst Park","Crystal Palace - Arsenal, 2 - 3",1628,1609,2,3,0,1,1609,8357,7845
+2499919,21,"2017-12-30 15:00:00","Vitality Stadium","AFC Bournemouth - Everton, 2 - 1",1659,1623,2,1,1,0,1659,8934,8541
+2499920,21,"2017-12-30 15:00:00","Stamford Bridge","Chelsea - Stoke City, 5 - 0",1610,1639,5,0,3,0,1610,272869,9054
+2499922,21,"2017-12-30 15:00:00","The John Smith's Stadium","Huddersfield Town - Burnley, 0 - 0",1673,1646,0,0,0,0,0,18572,8880
+2499923,21,"2017-12-30 15:00:00","Anfield","Liverpool - Leicester City, 2 - 1",1612,1631,2,1,0,1,1612,14791,209010
+2499925,21,"2017-12-30 15:00:00","St. James' Park","Newcastle United - Brighton & Hove Albion, 0 - 0",1613,1651,0,0,0,0,0,210700,8093
+2499927,21,"2017-12-30 15:00:00","Vicarage Road Stadium","Watford - Swansea City, 1 - 2",1644,10531,1,2,1,0,10531,71037,32573
+2499924,21,"2017-12-30 17:30:00","Old Trafford","Manchester United - Southampton, 0 - 0",1611,1619,0,0,0,0,0,3295,254174
+2499921,21,"2017-12-31 12:00:00","Selhurst Park","Crystal Palace - Manchester City, 0 - 0",1628,1625,0,0,0,0,0,8357,267136
+2499928,21,"2017-12-31 16:30:00","The Hawthorns","West Bromwich Albion - Arsenal, 1 - 1",1627,1609,1,1,0,0,0,7973,7845
+2499930,22,"2018-01-01 12:30:00","The American Express Community Stadium","Brighton & Hove Albion - AFC Bournemouth, 2 - 2",1651,1659,2,2,1,1,0,0,0
+2499931,22,"2018-01-01 15:00:00","Turf Moor","Burnley - Liverpool, 1 - 2",1646,1612,1,2,0,0,1612,8880,14791
+2499933,22,"2018-01-01 15:00:00","King Power Stadium","Leicester City - Huddersfield Town, 3 - 0",1631,1673,3,0,0,0,1631,209010,18572
+2499936,22,"2018-01-01 15:00:00","Bet365 Stadium","Stoke City - Newcastle United, 0 - 1",1639,1613,0,1,0,0,1613,9054,210700
+2499932,22,"2018-01-01 17:30:00","Goodison Park","Everton - Manchester United, 0 - 2",1623,1611,0,2,0,0,1611,8541,3295
+2499935,22,"2018-01-02 19:45:00","St. Mary's Stadium","Southampton - Crystal Palace, 1 - 2",1619,1628,1,2,1,0,1628,254174,8357
+2499937,22,"2018-01-02 19:45:00","Liberty Stadium","Swansea City - Tottenham Hotspur, 0 - 2",10531,1624,0,2,0,1,1624,32573,292863
+2499938,22,"2018-01-02 19:45:00","London Stadium","West Ham United - West Bromwich Albion, 2 - 1",1633,1627,2,1,0,1,1633,8235,7973
+2499934,22,"2018-01-02 20:00:00","Etihad Stadium","Manchester City - Watford, 3 - 1",1625,1644,3,1,2,0,1625,267136,71037
+2499929,22,"2018-01-03 19:45:00","Emirates Stadium","Arsenal - Chelsea, 2 - 2",1609,1610,2,2,0,0,0,7845,272869
+2499926,21,"2018-01-04 20:00:00","Wembley Stadium","Tottenham Hotspur - West Ham United, 1 - 1",1624,1633,1,1,0,0,0,292863,8235
+2499940,23,"2018-01-13 15:00:00","Stamford Bridge","Chelsea - Leicester City, 0 - 0",1610,1631,0,0,0,0,0,272869,209010
+2499941,23,"2018-01-13 15:00:00","Selhurst Park","Crystal Palace - Burnley, 1 - 0",1628,1646,1,0,1,0,1628,8357,8880
+2499942,23,"2018-01-13 15:00:00","The John Smith's Stadium","Huddersfield Town - West Ham United, 1 - 4",1673,1633,1,4,1,1,1633,18572,8235
+2499945,23,"2018-01-13 15:00:00","St. James' Park","Newcastle United - Swansea City, 1 - 1",1613,10531,1,1,0,0,0,0,32573
+2499947,23,"2018-01-13 15:00:00","Vicarage Road Stadium","Watford - Southampton, 2 - 2",1644,1619,2,2,0,2,0,71037,254174
+2499948,23,"2018-01-13 15:00:00","The Hawthorns","West Bromwich Albion - Brighton & Hove Albion, 2 - 0",1627,1651,2,0,1,0,1627,7973,8093
+2499946,23,"2018-01-13 17:30:00","Wembley Stadium","Tottenham Hotspur - Everton, 4 - 0",1624,1623,4,0,1,0,1624,292863,8541
+2499939,23,"2018-01-14 13:30:00","Vitality Stadium","AFC Bournemouth - Arsenal, 2 - 1",1659,1609,2,1,0,0,1659,8934,7845
+2499943,23,"2018-01-14 16:00:00","Anfield","Liverpool - Manchester City, 4 - 3",1612,1625,4,3,1,1,1612,14791,267136
+2499944,23,"2018-01-15 20:00:00","Old Trafford","Manchester United - Stoke City, 3 - 0",1611,1639,3,0,2,0,1611,3295,0
+2499950,24,"2018-01-20 12:30:00","The American Express Community Stadium","Brighton & Hove Albion - Chelsea, 0 - 4",1651,1610,0,4,0,2,1610,8093,20454
+2499949,24,"2018-01-20 15:00:00","Emirates Stadium","Arsenal - Crystal Palace, 4 - 1",1609,1628,4,1,4,0,1609,7845,8357
+2499951,24,"2018-01-20 15:00:00","Turf Moor","Burnley - Manchester United, 0 - 1",1646,1611,0,1,0,0,1611,8880,3295
+2499952,24,"2018-01-20 15:00:00","Goodison Park","Everton - West Bromwich Albion, 1 - 1",1623,1627,1,1,0,1,0,8541,7973
+2499953,24,"2018-01-20 15:00:00","King Power Stadium","Leicester City - Watford, 2 - 0",1631,1644,2,0,1,0,1631,209010,71037
+2499956,24,"2018-01-20 15:00:00","Bet365 Stadium","Stoke City - Huddersfield Town, 2 - 0",1639,1673,2,0,0,0,1639,8329,18572
+2499958,24,"2018-01-20 15:00:00","London Stadium","West Ham United - AFC Bournemouth, 1 - 1",1633,1659,1,1,0,0,0,8235,8934
+2499954,24,"2018-01-20 17:30:00","Etihad Stadium","Manchester City - Newcastle United, 3 - 1",1625,1613,3,1,1,0,1625,267136,0
+2499955,24,"2018-01-21 16:00:00","St. Mary's Stadium","Southampton - Tottenham Hotspur, 1 - 1",1619,1624,1,1,1,1,0,254174,3782
+2499957,24,"2018-01-22 20:00:00","Liberty Stadium","Swansea City - Liverpool, 1 - 0",10531,1612,1,0,1,0,10531,32573,14791
+2499960,25,"2018-01-30 19:45:00","Liberty Stadium","Swansea City - Arsenal, 3 - 1",10531,1609,3,1,1,1,10531,32573,7845
+2499961,25,"2018-01-30 19:45:00","London Stadium","West Ham United - Crystal Palace, 1 - 1",1633,1628,1,1,1,1,0,8235,8357
+2499959,25,"2018-01-30 20:00:00","The John Smith's Stadium","Huddersfield Town - Liverpool, 0 - 3",1673,1612,0,3,0,2,1612,18572,14791
+2499962,25,"2018-01-31 19:45:00","Stamford Bridge","Chelsea - AFC Bournemouth, 0 - 3",1610,1659,0,3,0,0,1659,272869,8934
+2499963,25,"2018-01-31 19:45:00","Goodison Park","Everton - Leicester City, 2 - 1",1623,1631,2,1,2,0,1623,8541,209010
+2499964,25,"2018-01-31 19:45:00","St. James' Park","Newcastle United - Burnley, 1 - 1",1613,1646,1,1,0,0,0,210700,8880
+2499965,25,"2018-01-31 19:45:00","St. Mary's Stadium","Southampton - Brighton & Hove Albion, 1 - 1",1619,1651,1,1,0,1,0,254174,8093
+2499966,25,"2018-01-31 20:00:00","Etihad Stadium","Manchester City - West Bromwich Albion, 3 - 0",1625,1627,3,0,1,0,1625,267136,7973
+2499967,25,"2018-01-31 20:00:00","Bet365 Stadium","Stoke City - Watford, 0 - 0",1639,1644,0,0,0,0,0,8329,93112
+2499968,25,"2018-01-31 20:00:00","Wembley Stadium","Tottenham Hotspur - Manchester United, 2 - 0",1624,1611,2,0,2,0,1624,292863,3295
+2499972,26,"2018-02-03 12:30:00","Turf Moor","Burnley - Manchester City, 1 - 1",1646,1625,1,1,0,1,0,8880,267136
+2499969,26,"2018-02-03 15:00:00","Vitality Stadium","AFC Bournemouth - Stoke City, 2 - 1",1659,1639,2,1,0,1,1659,8934,8329
+2499971,26,"2018-02-03 15:00:00","The American Express Community Stadium","Brighton & Hove Albion - West Ham United, 3 - 1",1651,1633,3,1,1,1,1651,8093,8235
+2499974,26,"2018-02-03 15:00:00","King Power Stadium","Leicester City - Swansea City, 1 - 1",1631,10531,1,1,1,0,0,209010,32573
+2499976,26,"2018-02-03 15:00:00","Old Trafford","Manchester United - Huddersfield Town, 2 - 0",1611,1673,2,0,0,0,1611,3295,18572
+2499978,26,"2018-02-03 15:00:00","The Hawthorns","West Bromwich Albion - Southampton, 2 - 3",1627,1619,2,3,1,2,1619,7973,254174
+2499970,26,"2018-02-03 17:30:00","Emirates Stadium","Arsenal - Everton, 5 - 1",1609,1623,5,1,4,0,1609,7845,8541
+2499973,26,"2018-02-04 14:15:00","Selhurst Park","Crystal Palace - Newcastle United, 1 - 1",1628,1613,1,1,0,1,0,8357,210700
+2499975,26,"2018-02-04 16:30:00","Anfield","Liverpool - Tottenham Hotspur, 2 - 2",1612,1624,2,2,1,0,0,0,0
+2499977,26,"2018-02-05 20:00:00","Vicarage Road Stadium","Watford - Chelsea, 4 - 1",1644,1610,4,1,1,0,1644,93112,272869
+2499987,27,"2018-02-10 12:30:00","Wembley Stadium","Tottenham Hotspur - Arsenal, 1 - 0",1624,1609,1,0,0,0,1624,3782,7845
+2499980,27,"2018-02-10 15:00:00","Goodison Park","Everton - Crystal Palace, 3 - 1",1623,1628,3,1,0,0,1623,8541,8357
+2499985,27,"2018-02-10 15:00:00","Bet365 Stadium","Stoke City - Brighton & Hove Albion, 1 - 1",1639,1651,1,1,0,1,0,0,0
+2499986,27,"2018-02-10 15:00:00","Liberty Stadium","Swansea City - Burnley, 1 - 0",10531,1646,1,0,0,0,10531,32573,8880
+2499988,27,"2018-02-10 15:00:00","London Stadium","West Ham United - Watford, 2 - 0",1633,1644,2,0,1,0,1633,8235,93112
+2499982,27,"2018-02-10 17:30:00","Etihad Stadium","Manchester City - Leicester City, 5 - 1",1625,1631,5,1,1,1,1625,267136,209010
+2499981,27,"2018-02-11 12:00:00","The John Smith's Stadium","Huddersfield Town - AFC Bournemouth, 4 - 1",1673,1659,4,1,2,1,1673,18572,8934
+2499983,27,"2018-02-11 14:15:00","St. James' Park","Newcastle United - Manchester United, 1 - 0",1613,1611,1,0,0,0,1613,210700,3295
+2499984,27,"2018-02-11 16:30:00","St. Mary's Stadium","Southampton - Liverpool, 0 - 2",1619,1612,0,2,0,2,1612,254174,14791
+2499979,27,"2018-02-12 20:00:00","Stamford Bridge","Chelsea - West Bromwich Albion, 3 - 0",1610,1627,3,0,1,0,1610,20454,7973
+2499994,28,"2018-02-24 12:30:00","King Power Stadium","Leicester City - Stoke City, 1 - 1",1631,1639,1,1,0,1,0,209010,8329
+2499989,28,"2018-02-24 15:00:00","Vitality Stadium","AFC Bournemouth - Newcastle United, 2 - 2",1659,1613,2,2,0,2,0,8934,210700
+2499991,28,"2018-02-24 15:00:00","The American Express Community Stadium","Brighton & Hove Albion - Swansea City, 4 - 1",1651,10531,4,1,1,0,1651,8093,32573
+2499992,28,"2018-02-24 15:00:00","Turf Moor","Burnley - Southampton, 1 - 1",1646,1619,1,1,0,0,0,8880,254174
+2499995,28,"2018-02-24 15:00:00","Anfield","Liverpool - West Ham United, 4 - 1",1612,1633,4,1,1,0,1612,14791,8235
+2499998,28,"2018-02-24 15:00:00","The Hawthorns","West Bromwich Albion - Huddersfield Town, 1 - 2",1627,1673,1,2,0,0,1673,7973,18572
+2499997,28,"2018-02-24 17:30:00","Vicarage Road Stadium","Watford - Everton, 1 - 0",1644,1623,1,0,0,0,1644,93112,8541
+2499993,28,"2018-02-25 12:00:00","Selhurst Park","Crystal Palace - Tottenham Hotspur, 0 - 1",1628,1624,0,1,0,0,1624,8357,292863
+2499996,28,"2018-02-25 14:05:00","Old Trafford","Manchester United - Chelsea, 2 - 1",1611,1610,2,1,1,1,1611,3295,272869
+2499990,28,"2018-03-01 19:45:00","Emirates Stadium","Arsenal - Manchester City, 0 - 3",1609,1625,0,3,0,3,1625,7845,267136
+2500000,29,"2018-03-03 12:30:00","Turf Moor","Burnley - Everton, 2 - 1",1646,1623,2,1,0,1,1646,8880,8541
+2500002,29,"2018-03-03 15:00:00","King Power Stadium","Leicester City - AFC Bournemouth, 1 - 1",1631,1659,1,1,0,1,0,209010,8934
+2500005,29,"2018-03-03 15:00:00","St. Mary's Stadium","Southampton - Stoke City, 0 - 0",1619,1639,0,0,0,0,0,254174,8329
+2500006,29,"2018-03-03 15:00:00","Liberty Stadium","Swansea City - West Ham United, 4 - 1",10531,1633,4,1,2,0,10531,32573,8235
+2500007,29,"2018-03-03 15:00:00","Wembley Stadium","Tottenham Hotspur - Huddersfield Town, 2 - 0",1624,1673,2,0,1,0,1624,292863,18572
+2500008,29,"2018-03-03 15:00:00","Vicarage Road Stadium","Watford - West Bromwich Albion, 1 - 0",1644,1627,1,0,0,0,1644,93112,7973
+2500003,29,"2018-03-03 17:30:00","Anfield","Liverpool - Newcastle United, 2 - 0",1612,1613,2,0,1,0,1612,14791,210700
+2499999,29,"2018-03-04 13:30:00","The American Express Community Stadium","Brighton & Hove Albion - Arsenal, 2 - 1",1651,1609,2,1,2,1,1651,8093,7845
+2500004,29,"2018-03-04 16:00:00","Etihad Stadium","Manchester City - Chelsea, 1 - 0",1625,1610,1,0,0,0,1625,267136,272869
+2500001,29,"2018-03-05 20:00:00","Selhurst Park","Crystal Palace - Manchester United, 2 - 3",1628,1611,2,3,0,0,1611,8357,3295
+2500014,30,"2018-03-10 12:30:00","Old Trafford","Manchester United - Liverpool, 2 - 1",1611,1612,2,1,2,0,1611,3295,14791
+2500012,30,"2018-03-10 15:00:00","Goodison Park","Everton - Brighton & Hove Albion, 2 - 0",1623,1651,2,0,0,0,1623,8541,8093
+2500013,30,"2018-03-10 15:00:00","The John Smith's Stadium","Huddersfield Town - Swansea City, 0 - 0",1673,10531,0,0,0,0,0,18572,32573
+2500015,30,"2018-03-10 15:00:00","St. James' Park","Newcastle United - Southampton, 3 - 0",1613,1619,3,0,2,0,1613,210700,254174
+2500017,30,"2018-03-10 15:00:00","The Hawthorns","West Bromwich Albion - Leicester City, 1 - 4",1627,1631,1,4,1,1,1631,7973,209010
+2500018,30,"2018-03-10 15:00:00","London Stadium","West Ham United - Burnley, 0 - 3",1633,1646,0,3,0,0,1646,8235,8880
+2500011,30,"2018-03-10 17:30:00","Stamford Bridge","Chelsea - Crystal Palace, 2 - 1",1610,1628,2,1,2,0,1610,272869,8357
+2500010,30,"2018-03-11 13:30:00","Emirates Stadium","Arsenal - Watford, 3 - 0",1609,1644,3,0,1,0,1609,7845,93112
+2500009,30,"2018-03-11 16:00:00","Vitality Stadium","AFC Bournemouth - Tottenham Hotspur, 1 - 4",1659,1624,1,4,1,1,1624,8934,292863
+2500016,30,"2018-03-12 20:00:00","Bet365 Stadium","Stoke City - Manchester City, 0 - 2",1639,1625,0,2,0,1,1625,8329,267136
+2500019,31,"2018-03-17 14:00:00","Vitality Stadium","AFC Bournemouth - West Bromwich Albion, 2 - 1",1659,1627,2,1,0,0,1659,8934,7973
+2500025,31,"2018-03-17 14:00:00","Bet365 Stadium","Stoke City - Everton, 1 - 2",1639,1623,1,2,0,0,1623,8329,8541
+2500021,31,"2018-03-17 15:00:00","The John Smith's Stadium","Huddersfield Town - Crystal Palace, 0 - 2",1673,1628,0,2,0,1,1628,0,8357
+2500023,31,"2018-03-17 17:30:00","Anfield","Liverpool - Watford, 5 - 0",1612,1644,5,0,2,0,1612,14791,93112
+2500032,32,"2018-03-31 11:30:00","Selhurst Park","Crystal Palace - Liverpool, 1 - 2",1628,1612,1,2,1,0,1612,8357,14791
+2499738,32,"2018-03-31 14:00:00","London Stadium","West Ham United - Southampton, 3 - 0",1633,1619,3,0,3,0,1633,0,0
+2500030,32,"2018-03-31 14:00:00","The American Express Community Stadium","Brighton & Hove Albion - Leicester City, 0 - 2",1651,1631,0,2,0,0,1631,8093,209010
+2500034,32,"2018-03-31 14:00:00","Old Trafford","Manchester United - Swansea City, 2 - 0",1611,10531,2,0,2,0,1611,3295,32573
+2500035,32,"2018-03-31 14:00:00","St. James' Park","Newcastle United - Huddersfield Town, 1 - 0",1613,1673,1,0,0,0,1613,210700,18572
+2500037,32,"2018-03-31 14:00:00","Vicarage Road Stadium","Watford - AFC Bournemouth, 2 - 2",1644,1659,2,2,1,1,0,93112,8934
+2500038,32,"2018-03-31 14:00:00","The Hawthorns","West Bromwich Albion - Burnley, 1 - 2",1627,1646,1,2,0,1,1646,7973,8880
+2500033,32,"2018-03-31 16:30:00","Goodison Park","Everton - Manchester City, 1 - 3",1623,1625,1,3,0,3,1625,8541,267136
+2500029,32,"2018-04-01 12:30:00","Emirates Stadium","Arsenal - Stoke City, 3 - 0",1609,1639,3,0,0,0,1609,0,0
+2500031,32,"2018-04-01 15:00:00","Stamford Bridge","Chelsea - Tottenham Hotspur, 1 - 3",1610,1624,1,3,1,1,1624,272869,3782
+2500043,33,"2018-04-07 11:30:00","Goodison Park","Everton - Liverpool, 0 - 0",1623,1612,0,0,0,0,0,8541,14791
+2500039,33,"2018-04-07 14:00:00","Vitality Stadium","AFC Bournemouth - Crystal Palace, 2 - 2",1659,1628,2,2,0,0,0,8934,8357
+2500041,33,"2018-04-07 14:00:00","The American Express Community Stadium","Brighton & Hove Albion - Huddersfield Town, 1 - 1",1651,1673,1,1,1,1,0,8093,18572
+2500044,33,"2018-04-07 14:00:00","King Power Stadium","Leicester City - Newcastle United, 1 - 2",1631,1613,1,2,0,1,1613,209010,210700
+2500046,33,"2018-04-07 14:00:00","Bet365 Stadium","Stoke City - Tottenham Hotspur, 1 - 2",1639,1624,1,2,0,0,1624,8329,3782
+2500047,33,"2018-04-07 14:00:00","Vicarage Road Stadium","Watford - Burnley, 1 - 2",1644,1646,1,2,0,0,1646,93112,8880
+2500048,33,"2018-04-07 14:00:00","The Hawthorns","West Bromwich Albion - Swansea City, 1 - 1",1627,10531,1,1,0,0,0,0,32573
+2500045,33,"2018-04-07 16:30:00","Etihad Stadium","Manchester City - Manchester United, 2 - 3",1625,1611,2,3,2,0,1611,267136,3295
+2500040,33,"2018-04-08 13:15:00","Emirates Stadium","Arsenal - Southampton, 3 - 2",1609,1619,3,2,2,1,1609,7845,9054
+2500042,33,"2018-04-08 15:30:00","Stamford Bridge","Chelsea - West Ham United, 1 - 1",1610,1633,1,1,1,0,0,272869,8235
+2500055,34,"2018-04-14 11:30:00","St. Mary's Stadium","Southampton - Chelsea, 2 - 3",1619,1610,2,3,1,0,1610,0,0
+2500049,34,"2018-04-14 14:00:00","Turf Moor","Burnley - Leicester City, 2 - 1",1646,1631,2,1,2,0,1646,8880,209010
+2500050,34,"2018-04-14 14:00:00","Selhurst Park","Crystal Palace - Brighton & Hove Albion, 3 - 2",1628,1651,3,2,3,2,1628,8357,8093
+2500051,34,"2018-04-14 14:00:00","The John Smith's Stadium","Huddersfield Town - Watford, 1 - 0",1673,1644,1,0,0,0,1673,18572,93112
+2500056,34,"2018-04-14 14:00:00","Liberty Stadium","Swansea City - Everton, 1 - 1",10531,1623,1,1,0,1,0,32573,8541
+2500052,34,"2018-04-14 16:30:00","Anfield","Liverpool - AFC Bournemouth, 3 - 0",1612,1659,3,0,1,0,1612,14791,8934
+2500057,34,"2018-04-14 18:45:00","Wembley Stadium","Tottenham Hotspur - Manchester City, 1 - 3",1624,1625,1,3,1,2,1625,3782,267136
+2500054,34,"2018-04-15 12:30:00","St. James' Park","Newcastle United - Arsenal, 2 - 1",1613,1609,2,1,1,1,1613,210700,7845
+2500053,34,"2018-04-15 15:00:00","Old Trafford","Manchester United - West Bromwich Albion, 0 - 1",1611,1627,0,1,0,0,1627,3295,0
+2500058,34,"2018-04-16 19:00:00","London Stadium","West Ham United - Stoke City, 1 - 1",1633,1639,1,1,0,0,0,8235,8329
+2500061,35,"2018-04-17 18:45:00","The American Express Community Stadium","Brighton & Hove Albion - Tottenham Hotspur, 1 - 1",1651,1624,1,1,0,0,0,8093,292863
+2500059,35,"2018-04-18 18:45:00","Vitality Stadium","AFC Bournemouth - Manchester United, 0 - 2",1659,1611,0,2,0,1,1611,8934,3295
+2500020,31,"2018-04-19 18:45:00","Turf Moor","Burnley - Chelsea, 1 - 2",1646,1610,1,2,0,1,1610,8880,272869
+2500064,35,"2018-04-19 18:45:00","King Power Stadium","Leicester City - Southampton, 0 - 0",1631,1619,0,0,0,0,0,209010,9054
+2500068,35,"2018-04-21 11:30:00","The Hawthorns","West Bromwich Albion - Liverpool, 2 - 2",1627,1612,2,2,0,1,0,0,14791
+2500067,35,"2018-04-21 14:00:00","Vicarage Road Stadium","Watford - Crystal Palace, 0 - 0",1644,1628,0,0,0,0,0,93112,8357
+2500060,35,"2018-04-22 12:30:00","Emirates Stadium","Arsenal - West Ham United, 4 - 1",1609,1633,4,1,0,0,1609,7845,8235
+2500066,35,"2018-04-22 12:30:00","Bet365 Stadium","Stoke City - Burnley, 1 - 1",1639,1646,1,1,1,0,0,8329,8880
+2500065,35,"2018-04-22 15:30:00","Etihad Stadium","Manchester City - Swansea City, 5 - 0",1625,10531,5,0,2,0,1625,267136,32573
+2500063,35,"2018-04-23 19:00:00","Goodison Park","Everton - Newcastle United, 1 - 0",1623,1613,1,0,0,0,1623,8541,210700
+2500072,36,"2018-04-28 11:30:00","Anfield","Liverpool - Stoke City, 0 - 0",1612,1639,0,0,0,0,0,0,0
+2500069,36,"2018-04-28 14:00:00","Turf Moor","Burnley - Brighton & Hove Albion, 0 - 0",1646,1651,0,0,0,0,0,8880,8093
+2500070,36,"2018-04-28 14:00:00","Selhurst Park","Crystal Palace - Leicester City, 5 - 0",1628,1631,5,0,2,0,1628,8357,209010
+2500071,36,"2018-04-28 14:00:00","The John Smith's Stadium","Huddersfield Town - Everton, 0 - 2",1673,1623,0,2,0,1,1623,18572,8541
+2500074,36,"2018-04-28 14:00:00","St. James' Park","Newcastle United - West Bromwich Albion, 0 - 1",1613,1627,0,1,0,1,1627,210700,0
+2500075,36,"2018-04-28 14:00:00","St. Mary's Stadium","Southampton - AFC Bournemouth, 2 - 1",1619,1659,2,1,1,1,1619,9054,8934
+2500076,36,"2018-04-28 16:30:00","Liberty Stadium","Swansea City - Chelsea, 0 - 1",10531,1610,0,1,0,1,1610,0,272869
+2500078,36,"2018-04-29 13:15:00","London Stadium","West Ham United - Manchester City, 1 - 4",1633,1625,1,4,1,2,1625,8235,267136
+2500073,36,"2018-04-29 15:30:00","Old Trafford","Manchester United - Arsenal, 2 - 1",1611,1609,2,1,1,0,1611,3295,7845
+2500077,36,"2018-04-30 19:00:00","Wembley Stadium","Tottenham Hotspur - Watford, 2 - 0",1624,1644,2,0,1,0,1624,3782,93112
+2500081,37,"2018-05-04 19:00:00","The American Express Community Stadium","Brighton & Hove Albion - Manchester United, 1 - 0",1651,1611,1,0,0,0,1651,8093,3295
+2500086,37,"2018-05-05 11:30:00","Bet365 Stadium","Stoke City - Crystal Palace, 1 - 2",1639,1628,1,2,1,0,1628,8329,8357
+2500079,37,"2018-05-05 14:00:00","Vitality Stadium","AFC Bournemouth - Swansea City, 1 - 0",1659,10531,1,0,1,0,1659,8934,32573
+2500084,37,"2018-05-05 14:00:00","King Power Stadium","Leicester City - West Ham United, 0 - 2",1631,1633,0,2,0,1,1633,209010,8235
+2500087,37,"2018-05-05 14:00:00","Vicarage Road Stadium","Watford - Newcastle United, 2 - 1",1644,1613,2,1,2,0,1644,93112,210700
+2500088,37,"2018-05-05 14:00:00","The Hawthorns","West Bromwich Albion - Tottenham Hotspur, 1 - 0",1627,1624,1,0,0,0,1627,0,3782
+2500083,37,"2018-05-05 16:30:00","Goodison Park","Everton - Southampton, 1 - 1",1623,1619,1,1,0,0,0,8541,9054
+2500085,37,"2018-05-06 12:30:00","Etihad Stadium","Manchester City - Huddersfield Town, 0 - 0",1625,1673,0,0,0,0,0,267136,18572
+2500080,37,"2018-05-06 15:30:00","Emirates Stadium","Arsenal - Burnley, 5 - 0",1609,1646,5,0,2,0,1609,7845,8880
+2500082,37,"2018-05-06 15:30:00","Stamford Bridge","Chelsea - Liverpool, 1 - 0",1610,1612,1,0,1,0,1610,20454,14791
+2500026,31,"2018-05-08 18:45:00","Liberty Stadium","Swansea City - Southampton, 0 - 1",10531,1619,0,1,0,0,1619,32573,9054
+2500022,31,"2018-05-09 18:45:00","King Power Stadium","Leicester City - Arsenal, 3 - 1",1631,1609,3,1,1,0,1631,209010,7845
+2500062,35,"2018-05-09 18:45:00","Stamford Bridge","Chelsea - Huddersfield Town, 1 - 1",1610,1673,1,1,0,0,0,272869,18572
+2500024,31,"2018-05-09 19:00:00","Etihad Stadium","Manchester City - Brighton & Hove Albion, 3 - 1",1625,1651,3,1,2,1,1625,267136,8093
+2500027,31,"2018-05-09 19:00:00","Wembley Stadium","Tottenham Hotspur - Newcastle United, 1 - 0",1624,1613,1,0,0,0,1624,292863,210700
+2500028,31,"2018-05-10 18:45:00","London Stadium","West Ham United - Manchester United, 0 - 0",1633,1611,0,0,0,0,0,8235,3295
+2500089,38,"2018-05-13 14:00:00","Turf Moor","Burnley - AFC Bournemouth, 1 - 2",1646,1659,1,2,1,0,1659,8880,8934
+2500090,38,"2018-05-13 14:00:00","Selhurst Park","Crystal Palace - West Bromwich Albion, 2 - 0",1628,1627,2,0,0,0,1628,8357,0
+2500091,38,"2018-05-13 14:00:00","The John Smith's Stadium","Huddersfield Town - Arsenal, 0 - 1",1673,1609,0,1,0,1,1609,18572,7845
+2500092,38,"2018-05-13 14:00:00","Anfield","Liverpool - Brighton & Hove Albion, 4 - 0",1612,1651,4,0,2,0,1612,14791,8093
+2500093,38,"2018-05-13 14:00:00","Old Trafford","Manchester United - Watford, 1 - 0",1611,1644,1,0,1,0,1611,3295,93112
+2500094,38,"2018-05-13 14:00:00","St. James' Park","Newcastle United - Chelsea, 3 - 0",1613,1610,3,0,1,0,1613,210700,272869
+2500095,38,"2018-05-13 14:00:00","St. Mary's Stadium","Southampton - Manchester City, 0 - 1",1619,1625,0,1,0,0,1625,9054,267136
+2500096,38,"2018-05-13 14:00:00","Liberty Stadium","Swansea City - Stoke City, 1 - 2",10531,1639,1,2,1,2,1639,32573,8329
+2500097,38,"2018-05-13 14:00:00","Wembley Stadium","Tottenham Hotspur - Leicester City, 5 - 4",1624,1631,5,4,1,2,1624,3782,209010
+2500098,38,"2018-05-13 14:00:00","London Stadium","West Ham United - Everton, 3 - 1",1633,1623,3,1,1,0,1633,8235,8541
