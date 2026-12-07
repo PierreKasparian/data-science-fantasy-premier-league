@@ -380,6 +380,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="b922df70-5bff-48c4-aa1f-3992dacca1c5"/>
+        <entry key="file_store_id" type="xstring" value="bebb1056-0fd3-4dc6-b3be-d961de2ce0f7"/>
     </config>
 </config>

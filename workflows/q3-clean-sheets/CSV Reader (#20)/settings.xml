@@ -13,8 +13,8 @@
                     <config key="path">
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
-                        <entry key="file_system_specifier" type="xstring" value="knime.space"/>
-                        <entry key="path" type="xstring" value="data/raw/premier-league-2017-18/lineups.csv"/>
+                        <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
+                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/lineups.csv"/>
                     </config>
                     <entry key="includeSubfolders" type="xboolean" value="false"/>
                     <config key="filters">
@@ -131,11 +131,11 @@
                 </config>
             </config>
         </config>
-        <entry key="sourceId_Internals" type="xstring" value="data/raw/premier-league-2017-18/lineups.csv"/>
+        <entry key="sourceId_Internals" type="xstring" value="../../data/raw/premier-league-2017-18/lineups.csv"/>
         <config key="transformationParameters">
             <config key="specs">
                 <config key="0">
-                    <entry key="sourceIdentifier" type="xstring" value="data/raw/premier-league-2017-18/lineups.csv"/>
+                    <entry key="sourceIdentifier" type="xstring" value="../../data/raw/premier-league-2017-18/lineups.csv"/>
                     <config key="spec">
                         <config key="0">
                             <entry key="name" type="xstring" value="matchId"/>
@@ -181,8 +181,8 @@
                     <config key="fsLocation">
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
-                        <entry key="file_system_specifier" type="xstring" value="knime.space"/>
-                        <entry key="path" type="xstring" value="data/raw/premier-league-2017-18/lineups.csv"/>
+                        <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
+                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/lineups.csv"/>
                     </config>
                 </config>
             </config>
@@ -485,6 +485,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="d5a91c0b-da11-4568-9023-037f015aa3b3"/>
+        <entry key="file_store_id" type="xstring" value="6eb9d145-e570-4c80-9d37-5b175cfbd4f7"/>
     </config>
 </config>
