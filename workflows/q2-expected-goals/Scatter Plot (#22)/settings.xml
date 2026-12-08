@@ -12,14 +12,14 @@
         <entry key="height" type="xint" value="600"/>
     </config>
     <config key="view">
-        <entry key="xAxisColumnV3" type="xstring" isnull="true" value=""/>
-        <entry key="yAxisColumnV3" type="xstring" isnull="true" value=""/>
+        <entry key="xAxisColumnV3" type="xstring" value="x_start"/>
+        <entry key="yAxisColumnV3" type="xstring" value="y_start"/>
         <config key="colorColumnV2">
-            <entry key="regularChoice" type="xstring" isnull="true" value=""/>
-            <entry key="specialChoice_Internals" type="xstring" value="NONE"/>
+            <entry key="regularChoice" type="xstring" value="outcome"/>
+            <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
         </config>
-        <entry key="maxRows" type="xint" value="2500"/>
-        <entry key="title" type="xstring" value="Scatter Plot"/>
+        <entry key="maxRows" type="xint" value="9000"/>
+        <entry key="title" type="xstring" value="Shot map: goals (red) vs misses (grey), 2017/18"/>
         <entry key="axisExtentMethod" type="xstring" value="AUTO"/>
         <config key="manualAxisLimits">
             <entry key="xAxisManualMin" type="xdouble" value="0.0"/>
@@ -27,11 +27,11 @@
             <entry key="yAxisManualMin" type="xdouble" value="0.0"/>
             <entry key="yAxisManualMax" type="xdouble" value="100.0"/>
         </config>
-        <entry key="customXAxisLabelV2" type="xstring" isnull="true" value=""/>
-        <entry key="customXAxisLabelV2_is_present" type="xboolean" value="false"/>
+        <entry key="customXAxisLabelV2" type="xstring" value="Pitch length (%)"/>
+        <entry key="customXAxisLabelV2_is_present" type="xboolean" value="true"/>
         <entry key="xAxisScale" type="xstring" value="VALUE"/>
-        <entry key="customYAxisLabelV2" type="xstring" isnull="true" value=""/>
-        <entry key="customYAxisLabelV2_is_present" type="xboolean" value="false"/>
+        <entry key="customYAxisLabelV2" type="xstring" value="Pitch width (%)"/>
+        <entry key="customYAxisLabelV2_is_present" type="xboolean" value="true"/>
         <entry key="yAxisScale" type="xstring" value="VALUE"/>
         <entry key="dataPointSize" type="xint" value="5"/>
         <entry key="showLegend" type="xboolean" value="true"/>
@@ -42,8 +42,9 @@
         <config key="referenceLines"/>
         <entry key="enableAnimation" type="xboolean" value="true"/>
     </config>
+    <config key="view_variables"/>
     <config key="nodeAnnotation">
-        <entry key="text" type="xstring" value="Stage 5: shot%%00010location view"/>
+        <entry key="text" type="xstring" value="Stage 5: shot map (goals%%00010vs misses)"/>
         <entry key="contentType" type="xstring" value="text/plain"/>
         <entry key="bgcolor" type="xint" value="16777215"/>
         <entry key="x-coordinate" type="xint" value="0"/>
@@ -90,6 +91,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="2c66d25c-228e-48c2-8070-500d9b8a0a7a"/>
+        <entry key="file_store_id" type="xstring" value="5ae43dcb-f7d7-471e-b6e4-85d9223867fb"/>
     </config>
 </config>

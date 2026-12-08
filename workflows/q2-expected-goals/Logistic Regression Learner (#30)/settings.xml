@@ -55,7 +55,7 @@
     </config>
     <config key="variables"/>
     <config key="nodeAnnotation">
-        <entry key="text" type="xstring" value="Stage 4: fit full%%00010logistic xG"/>
+        <entry key="text" type="xstring" value="Stage 4: fit full xG%%00010model"/>
         <entry key="contentType" type="xstring" value="text/plain"/>
         <entry key="bgcolor" type="xint" value="16777215"/>
         <entry key="x-coordinate" type="xint" value="0"/>
@@ -112,6 +112,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="56212d64-1c16-456a-bbf3-023ce39b1951"/>
+        <entry key="file_store_id" type="xstring" value="e50696ee-9730-4687-bbb5-f8c9a3d5ef4a"/>
     </config>
 </config>

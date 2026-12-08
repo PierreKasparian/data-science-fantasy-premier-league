@@ -15,7 +15,7 @@
         <entry key="selected_rowid_table_number" type="xint" value="1"/>
     </config>
     <config key="nodeAnnotation">
-        <entry key="text" type="xstring" value="Stage 4: combine%%00010model predictions"/>
+        <entry key="text" type="xstring" value="Stage 4: combine both%%00010models&#x27; predictions"/>
         <entry key="contentType" type="xstring" value="text/plain"/>
         <entry key="bgcolor" type="xint" value="16777215"/>
         <entry key="x-coordinate" type="xint" value="0"/>
@@ -54,12 +54,12 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 2264, Cols: 124"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 8881, Cols: 132"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="f6be4ae7-cbaa-4be7-8406-2fe8206600d0"/>
+        <entry key="file_store_id" type="xstring" value="02abdb8e-61e0-437e-bbfa-0d34d709d0dc"/>
     </config>
 </config>

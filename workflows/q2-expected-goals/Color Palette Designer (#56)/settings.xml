@@ -6,24 +6,46 @@
         <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
     </config>
     <config key="model">
-        <config key="newColumnSettings">
-            <config key="0">
-                <entry key="replaceOrAppend" type="xstring" value="APPEND"/>
-                <entry key="columnNameToAppend" type="xstring" value="New column"/>
-                <entry key="columnNameToReplace" type="xstring" isnull="true" value=""/>
-                <config key="type">
-                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.StringCell"/>
-                    <entry key="is_null" type="xboolean" value="false"/>
+        <entry key="applyTo" type="xstring" value="VALUES"/>
+        <config key="columnFilter">
+            <entry key="mode" type="xstring" value="MANUAL"/>
+            <config key="patternFilter">
+                <entry key="pattern" type="xstring" value=""/>
+                <entry key="isCaseSensitive" type="xboolean" value="false"/>
+                <entry key="isInverted" type="xboolean" value="false"/>
+            </config>
+            <config key="manualFilter">
+                <config key="manuallySelected">
+                    <entry key="array-size" type="xint" value="0"/>
                 </config>
-                <entry key="customOrMissingValue" type="xstring" value="MISSING"/>
-                <config key="customValueParameters">
-                    <entry key="@class" type="xstring" isnull="true" value=""/>
+                <config key="manuallyDeselected">
+                    <entry key="array-size" type="xint" value="0"/>
+                </config>
+                <entry key="includeUnknownColumns" type="xboolean" value="false"/>
+            </config>
+            <config key="typeFilter">
+                <config key="selectedTypes">
+                    <entry key="array-size" type="xint" value="0"/>
                 </config>
             </config>
         </config>
+        <entry key="basePalette" type="xstring" value="BREWER_SET1_COLORS9"/>
+        <config key="customPalette"/>
+        <config key="assignedColors">
+            <config key="0">
+                <entry key="color" type="xstring" value="#F50202"/>
+                <entry key="matchingValue" type="xstring" value="Goal"/>
+            </config>
+            <config key="1">
+                <entry key="color" type="xstring" value="#D8D8D8"/>
+                <entry key="matchingValue" type="xstring" value="Miss"/>
+            </config>
+        </config>
+        <entry key="missingValueColor" type="xstring" value="#D30D52"/>
     </config>
+    <config key="variables"/>
     <config key="nodeAnnotation">
-        <entry key="text" type="xstring" value="Stage 4: append%%00010train constant xG"/>
+        <entry key="text" type="xstring" value="Stage 5: goal / miss%%00010colours"/>
         <entry key="contentType" type="xstring" value="text/plain"/>
         <entry key="bgcolor" type="xint" value="16777215"/>
         <entry key="x-coordinate" type="xint" value="0"/>
@@ -39,8 +61,8 @@
     </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
     <entry key="state" type="xstring" value="EXECUTED"/>
-    <entry key="factory" type="xstring" value="org.knime.base.node.preproc.constantvalue.ConstantValueColumnNodeFactory2"/>
-    <entry key="node-name" type="xstring" value="Constant Value Column Appender"/>
+    <entry key="factory" type="xstring" value="org.knime.base.node.viz.property.color.ColorPaletteDesignerNodeFactory"/>
+    <entry key="node-name" type="xstring" value="Color Palette Designer"/>
     <entry key="node-bundle-name" type="xstring" value="KNIME Base Nodes"/>
     <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base"/>
     <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
@@ -50,20 +72,26 @@
     <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
     <entry key="node-feature-version" type="xstring" value="5.12.0.v202606261225"/>
     <config key="factory_settings"/>
-    <entry key="name" type="xstring" value="Constant Value Column Appender"/>
+    <config key="node_creation_config">
+        <config key="Table"/>
+        <config key="model"/>
+    </config>
+    <entry key="name" type="xstring" value="Color Palette Designer"/>
     <entry key="hasContent" type="xboolean" value="true"/>
     <entry key="isInactive" type="xboolean" value="false"/>
     <config key="ports">
         <config key="port_1">
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
-            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 6617, Cols: 60"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.port.viewproperty.ColorHandlerPortObject"/>
+            <entry key="port_object_summary" type="xstring" isnull="true" value=""/>
+            <entry key="port_spec_location" type="xstring" value="spec/spec.zip"/>
+            <entry key="port_object_location" type="xstring" value="object/portobject.zip"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="dcf9526c-011c-4147-84d4-671d0062a4e5"/>
+        <entry key="file_store_id" type="xstring" value="26220631-e4bb-46a9-8eec-c2824fae7176"/>
     </config>
 </config>

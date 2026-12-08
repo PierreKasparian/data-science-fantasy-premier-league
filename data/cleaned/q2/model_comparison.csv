@@ -1,0 +1,2 @@
+"Mean(brier_full)","Mean(brier_dist)","Mean(brier_const)","Mean(ll_full)","Mean(ll_dist)","Mean(ll_const)","Mean(goal)","Count*(goal)"
+0.08293470251186395,0.08816670700256099,0.09926170257697754,0.289407579193751,0.30514604899090303,0.35015901365915203,0.11174911660777412,2264

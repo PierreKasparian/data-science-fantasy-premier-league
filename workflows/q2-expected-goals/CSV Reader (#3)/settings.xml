@@ -14,7 +14,7 @@
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
                         <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
-                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/players.csv"/>
+                        <entry key="path" type="xstring" value="../../data/cleaned/premier-league-2017-18/players.csv"/>
                     </config>
                     <entry key="includeSubfolders" type="xboolean" value="false"/>
                     <config key="filters">
@@ -131,11 +131,11 @@
                 </config>
             </config>
         </config>
-        <entry key="sourceId_Internals" type="xstring" value=""/>
+        <entry key="sourceId_Internals" type="xstring" value="../../data/cleaned/premier-league-2017-18/players.csv"/>
         <config key="transformationParameters">
             <config key="specs">
                 <config key="0">
-                    <entry key="sourceIdentifier" type="xstring" value="../../data/raw/premier-league-2017-18/players.csv"/>
+                    <entry key="sourceIdentifier" type="xstring" value="../../data/cleaned/premier-league-2017-18/players.csv"/>
                     <config key="spec">
                         <config key="0">
                             <entry key="name" type="xstring" value="playerId"/>
@@ -202,7 +202,7 @@
                         <entry key="location_present" type="xboolean" value="true"/>
                         <entry key="file_system_type" type="xstring" value="RELATIVE"/>
                         <entry key="file_system_specifier" type="xstring" value="knime.workflow"/>
-                        <entry key="path" type="xstring" value="../../data/raw/premier-league-2017-18/players.csv"/>
+                        <entry key="path" type="xstring" value="../../data/cleaned/premier-league-2017-18/players.csv"/>
                     </config>
                 </config>
             </config>
@@ -578,6 +578,7 @@
             </config>
         </config>
     </config>
+    <config key="variables"/>
     <config key="nodeAnnotation">
         <entry key="text" type="xstring" value="Wyscout players"/>
         <entry key="contentType" type="xstring" value="text/plain"/>
@@ -600,11 +601,11 @@
     <entry key="node-bundle-name" type="xstring" value="KNIME Base Nodes"/>
     <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base"/>
     <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091056"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.0.v202606261225"/>
     <entry key="node-feature-name" type="xstring" value="KNIME Base nodes"/>
     <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.feature.group"/>
     <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091056"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.0.v202606261225"/>
     <config key="factory_settings"/>
     <config key="node_creation_config">
         <config key="File System Connection"/>
@@ -624,6 +625,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="e2a9a747-06dd-4013-8b86-64d896dac45b"/>
+        <entry key="file_store_id" type="xstring" value="e34f9eb8-e120-43ba-9a34-4dff8a3cb7bc"/>
     </config>
 </config>

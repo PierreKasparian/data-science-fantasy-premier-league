@@ -62,11 +62,17 @@
                 <entry key="createdColumn" type="xstring" value="ll_const"/>
                 <entry key="replacedColumn" type="xstring" value=""/>
             </config>
+            <config key="8">
+                <entry key="script" type="xstring" value="if($[&quot;goal&quot;] = 1, &quot;Goal&quot;, &quot;Miss&quot;)"/>
+                <entry key="columnOutputMode" type="xstring" value="APPEND"/>
+                <entry key="createdColumn" type="xstring" value="outcome"/>
+                <entry key="replacedColumn" type="xstring" value=""/>
+            </config>
         </config>
     </config>
     <config key="variables"/>
     <config key="nodeAnnotation">
-        <entry key="text" type="xstring" value="Stage 5: compute%%00010evaluation metrics%%00010per shot"/>
+        <entry key="text" type="xstring" value="Stage 5: xG columns +%%00010Brier and log loss per%%00010shot"/>
         <entry key="contentType" type="xstring" value="text/plain"/>
         <entry key="bgcolor" type="xint" value="16777215"/>
         <entry key="x-coordinate" type="xint" value="0"/>
@@ -101,12 +107,12 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 2264, Cols: 133"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 8881, Cols: 142"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="78748a3d-bb08-4157-81f1-7bae3821b73d"/>
+        <entry key="file_store_id" type="xstring" value="9fe99f22-50ae-4d11-ae65-09ba8ac11633"/>
     </config>
 </config>
