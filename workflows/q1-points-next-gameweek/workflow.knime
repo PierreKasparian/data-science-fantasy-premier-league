@@ -1,32 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="workflow.knime">
-    <entry key="created_by" type="xstring" value="5.12.0.v202606180846"/>
+    <entry key="created_by" type="xstring" value="5.12.1.v202611121756"/>
     <entry key="created_by_nightly" type="xboolean" value="false"/>
     <entry key="version" type="xstring" value="5.1.0"/>
     <entry key="name" type="xstring" isnull="true" value=""/>
     <config key="authorInformation">
         <entry key="authored-by" type="xstring" value="&lt;unknown&gt;"/>
         <entry key="authored-when" type="xstring" value="1970-01-01 00:00:00 +0000"/>
-        <entry key="lastEdited-by" type="xstring" value="ahmedhassanein"/>
-        <entry key="lastEdited-when" type="xstring" value="2026-12-02 19:21:43 +0100"/>
+        <entry key="lastEdited-by" type="xstring" value="Mooks"/>
+        <entry key="lastEdited-when" type="xstring" value="2026-12-09 22:39:52 +0100"/>
     </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
-    <entry key="state" type="xstring" value="CONFIGURED"/>
+    <entry key="state" type="xstring" value="IDLE"/>
     <config key="workflow_credentials"/>
     <config key="annotations">
         <config key="annotation_0">
-            <entry key="text" type="xstring" value="Q1 - Which players will score the most fantasy points next gameweek? (regression, issue #5)%%00010DATA LOADING ONLY. Run workflows/foundation-modelling-table first.%%00010Target: target_points_next. Splits: split_fpl / split_wyscout. Baseline to beat: baseline_q1_points.csv"/>
-            <entry key="contentType" type="xstring" value="text/plain"/>
-            <entry key="bgcolor" type="xint" value="16777164"/>
-            <entry key="x-coordinate" type="xint" value="30"/>
-            <entry key="y-coordinate" type="xint" value="0"/>
-            <entry key="width" type="xint" value="1100"/>
-            <entry key="height" type="xint" value="70"/>
+            <entry key="text" type="xstring" value="&lt;h3&gt;Prepare player weeks&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Read player_gameweek.csv and keep the 2017/18 season.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Repair missing event counts. Keep weeks with recorded events and recent box-shot data.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Attach the next opponent, its recent results and the venue.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;"/>
+            <entry key="contentType" type="xstring" value="text/html"/>
+            <entry key="bgcolor" type="xint" value="16777215"/>
+            <entry key="x-coordinate" type="xint" value="15"/>
+            <entry key="y-coordinate" type="xint" value="15"/>
+            <entry key="width" type="xint" value="1170"/>
+            <entry key="height" type="xint" value="355"/>
             <entry key="alignment" type="xstring" value="LEFT"/>
             <entry key="borderSize" type="xint" value="10"/>
-            <entry key="borderColor" type="xint" value="16777164"/>
-            <entry key="defFontSize" type="xint" value="11"/>
-            <entry key="annotation-version" type="xint" value="20151123"/>
+            <entry key="borderColor" type="xint" value="7442321"/>
+            <entry key="defFontSize" type="xint" value="-1"/>
+            <entry key="annotation-version" type="xint" value="20230412"/>
+            <config key="styles"/>
+        </config>
+        <config key="annotation_1">
+            <entry key="text" type="xstring" value="&lt;h3&gt;Validate two regressions&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Train both points models on target GW2–22. Predict the same players in GW23–28.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;FPL features used are: position, pts_last5, pts_season, minutes, minutes_last5, minutes_season, value, bonus_last5, opponent_goals_for_last5,&lt;br&gt;opponent_goals_against_last5 and next_home&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Use the FPL inputs from above for both models. Add recent shots inside the box for the second model, because we tested with the other wyscout features like key passes, total shots, recent wyscout goals and those combinations earned fewer starting-eleven points on validation. Some slightly lowered the average prediction error. Simpler was better in this case.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;"/>
+            <entry key="contentType" type="xstring" value="text/html"/>
+            <entry key="bgcolor" type="xint" value="16777215"/>
+            <entry key="x-coordinate" type="xint" value="1210"/>
+            <entry key="y-coordinate" type="xint" value="15"/>
+            <entry key="width" type="xint" value="830"/>
+            <entry key="height" type="xint" value="660"/>
+            <entry key="alignment" type="xstring" value="LEFT"/>
+            <entry key="borderSize" type="xint" value="10"/>
+            <entry key="borderColor" type="xint" value="7442321"/>
+            <entry key="defFontSize" type="xint" value="-1"/>
+            <entry key="annotation-version" type="xint" value="20230412"/>
+            <config key="styles"/>
+        </config>
+        <config key="annotation_2">
+            <entry key="text" type="xstring" value="&lt;h3&gt;Test the same regressions&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Train again through GW28 using the same inputs.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Predict GW29–38 with next-week points hidden. Then match each prediction to the result.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;"/>
+            <entry key="contentType" type="xstring" value="text/html"/>
+            <entry key="bgcolor" type="xint" value="16777215"/>
+            <entry key="x-coordinate" type="xint" value="660"/>
+            <entry key="y-coordinate" type="xint" value="700"/>
+            <entry key="width" type="xint" value="1360"/>
+            <entry key="height" type="xint" value="315"/>
+            <entry key="alignment" type="xstring" value="LEFT"/>
+            <entry key="borderSize" type="xint" value="10"/>
+            <entry key="borderColor" type="xint" value="7442321"/>
+            <entry key="defFontSize" type="xint" value="-1"/>
+            <entry key="annotation-version" type="xint" value="20230412"/>
+            <config key="styles"/>
+        </config>
+        <config key="annotation_3">
+            <entry key="text" type="xstring" value="&lt;h3&gt;4 · Compare three approaches&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Combine validation and test forecasts.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Open the dashboard for the eleven and captain. Use the scatter plot to inspect individual predictions.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;"/>
+            <entry key="contentType" type="xstring" value="text/html"/>
+            <entry key="bgcolor" type="xint" value="16777215"/>
+            <entry key="x-coordinate" type="xint" value="2065"/>
+            <entry key="y-coordinate" type="xint" value="60"/>
+            <entry key="width" type="xint" value="1010"/>
+            <entry key="height" type="xint" value="690"/>
+            <entry key="alignment" type="xstring" value="LEFT"/>
+            <entry key="borderSize" type="xint" value="10"/>
+            <entry key="borderColor" type="xint" value="7442321"/>
+            <entry key="defFontSize" type="xint" value="-1"/>
+            <entry key="annotation-version" type="xint" value="20230412"/>
+            <config key="styles"/>
+        </config>
+        <config key="annotation_4">
+            <entry key="text" type="xstring" value="&lt;h3&gt;What we did&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Each row is one player in one gameweek. We use completed weeks to predict the player’s points in the next week.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;We repaired 154 player-weeks by finding the club the player represented in that fixture. This was because we noticed that players who moved clubs midseason were losing their stats from earlier the season, for example Theo Walcott. We kept the original counts for inspection.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Our baseline predicts the player’s average FPL points over the last five weeks. It needs no training.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;We compare the same scored players first. Then each method picks its own 4-4-2 from players with a fixture and at least 60 recent minutes on average. The highest-ranked starter captains.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h5&gt;&lt;strong&gt;Our target was target_points_next&lt;/strong&gt;&lt;/h5&gt;&lt;p&gt;Both regressions models learned by minimising squared errors. We compared their predictions using mean absolute error (MAE)&lt;/p&gt;&lt;p&gt;We split by the week being predicted. We first learned from GW2–22 and validated on GW23–28. We then refitted from GW2–28 and tested on GW29–38. Training used known next-week points as the answer. We kept that answer out of the input columns and kept test weeks out of training.&lt;/p&gt;&lt;p&gt;We repaired 154 player-gameweek rows where the original data had used the wrong club for that date. We matched the actual fixture and player ID, counted the Wyscout events, and updated the affected five-week averages. We kept genuine zeros, such as a player taking no shots. For the model comparison, we dropped rows where the event count or recent box-shot average was still unknown. For training and scoring, we also needed a known next-week score. A confirmed week with no fixture counted as zero when scoring.&lt;/p&gt;&lt;p&gt;In FPL, a minute and a point are different kinds of values and mean diffierent things. The model learns how much one extra minute tends to change its prediction and, separately, how much one extra point of recent form tends to change it. Those two amounts are the weights. So a value like 90 minutes does not automatically matter more than 5 points just because 90 is a bigger number. Because of this, no normalisation was needed.&lt;/p&gt;"/>
+            <entry key="contentType" type="xstring" value="text/html"/>
+            <entry key="bgcolor" type="xint" value="16777215"/>
+            <entry key="x-coordinate" type="xint" value="15"/>
+            <entry key="y-coordinate" type="xint" value="1065"/>
+            <entry key="width" type="xint" value="920"/>
+            <entry key="height" type="xint" value="275"/>
+            <entry key="alignment" type="xstring" value="LEFT"/>
+            <entry key="borderSize" type="xint" value="10"/>
+            <entry key="borderColor" type="xint" value="4490358"/>
+            <entry key="defFontSize" type="xint" value="-1"/>
+            <entry key="annotation-version" type="xint" value="20230412"/>
+            <config key="styles"/>
+        </config>
+        <config key="annotation_5">
+            <entry key="text" type="xstring" value="&lt;h3&gt;Why did we pick the features that we picked&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;position gives the scoring role. value is the week’s FPL price (50 = £5.0m). It gives a rough guide to expected returns.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;minutes is the latest gameweek’s playing time. minutes_last5 shows recent opportunity. minutes_season gives the longer pattern.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;pts_last5 measures recent scoring. pts_season describes the player’s usual return this season. bonus_last5 captures recent FPL bonus points.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;opponent_goals_for_last5 measures the opponent’s recent attack. opponent_goals_against_last5 measures how often it concedes. next_home records the venue.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;wy_box_shots_last5 counts recent attempts from inside the box per week. It adds a measure of chances close to goal.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;"/>
+            <entry key="contentType" type="xstring" value="text/html"/>
+            <entry key="bgcolor" type="xint" value="16777215"/>
+            <entry key="x-coordinate" type="xint" value="960"/>
+            <entry key="y-coordinate" type="xint" value="1065"/>
+            <entry key="width" type="xint" value="995"/>
+            <entry key="height" type="xint" value="265"/>
+            <entry key="alignment" type="xstring" value="LEFT"/>
+            <entry key="borderSize" type="xint" value="10"/>
+            <entry key="borderColor" type="xint" value="4490358"/>
+            <entry key="defFontSize" type="xint" value="-1"/>
+            <entry key="annotation-version" type="xint" value="20230412"/>
+            <config key="styles"/>
+        </config>
+        <config key="annotation_6">
+            <entry key="text" type="xstring" value="&lt;h3&gt;What we tried and found&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;We compared Wyscout additions on 2,941 validation rows. We judged both the average miss in points and the actual points earned by the eleven with captain doubled.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;FPL alone earned 417 lineup points. Adding box shots earned 420. Adding key passes to box shots earned 406. Adding total shots as well earned 413.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;We also checked opponent box shots conceded, player shots on target, goals and total events. Adding goals to box shots slightly lowered the average miss (1.47702 vs 1.47782), but the eleven earned 409.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;We kept box shots for the simpler lineup model because at the end, it was the feature that yielded the highest points. Across the ten test weeks, the baseline earned 490, FPL earned 574 and FPL + Wyscout earned 601.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;"/>
+            <entry key="contentType" type="xstring" value="text/html"/>
+            <entry key="bgcolor" type="xint" value="16777215"/>
+            <entry key="x-coordinate" type="xint" value="1980"/>
+            <entry key="y-coordinate" type="xint" value="1065"/>
+            <entry key="width" type="xint" value="990"/>
+            <entry key="height" type="xint" value="265"/>
+            <entry key="alignment" type="xstring" value="LEFT"/>
+            <entry key="borderSize" type="xint" value="10"/>
+            <entry key="borderColor" type="xint" value="4490358"/>
+            <entry key="defFontSize" type="xint" value="-1"/>
+            <entry key="annotation-version" type="xint" value="20230412"/>
             <config key="styles"/>
         </config>
     </config>
@@ -40,38 +130,393 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="40"/>
-                    <entry key="1" type="xint" value="200"/>
-                    <entry key="2" type="xint" value="120"/>
-                    <entry key="3" type="xint" value="70"/>
+                    <entry key="0" type="xint" value="125"/>
+                    <entry key="1" type="xint" value="230"/>
+                    <entry key="2" type="xint" value="69"/>
+                    <entry key="3" type="xint" value="76"/>
                 </config>
             </config>
         </config>
-        <config key="node_2">
-            <entry key="id" type="xint" value="2"/>
-            <entry key="node_settings_file" type="xstring" value="CSV Reader (#2)/settings.xml"/>
+        <config key="node_4">
+            <entry key="id" type="xint" value="4"/>
+            <entry key="node_settings_file" type="xstring" value="Rule_based Row Filter (#4)/settings.xml"/>
             <entry key="node_is_meta" type="xboolean" value="false"/>
             <entry key="node_type" type="xstring" value="NativeNode"/>
             <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="40"/>
-                    <entry key="1" type="xint" value="340"/>
-                    <entry key="2" type="xint" value="120"/>
-                    <entry key="3" type="xint" value="70"/>
+                    <entry key="0" type="xint" value="355"/>
+                    <entry key="1" type="xint" value="230"/>
+                    <entry key="2" type="xint" value="66"/>
+                    <entry key="3" type="xint" value="89"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_33">
+            <entry key="id" type="xint" value="33"/>
+            <entry key="node_settings_file" type="xstring" value="Repair missing Wyscout counts (#33)/workflow.knime"/>
+            <entry key="node_is_meta" type="xboolean" value="true"/>
+            <entry key="node_type" type="xstring" value="MetaNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="595"/>
+                    <entry key="1" type="xint" value="230"/>
+                    <entry key="2" type="xint" value="99"/>
+                    <entry key="3" type="xint" value="76"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_36">
+            <entry key="id" type="xint" value="36"/>
+            <entry key="node_settings_file" type="xstring" value="Expression Row Filter (#36)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="825"/>
+                    <entry key="1" type="xint" value="230"/>
+                    <entry key="2" type="xint" value="66"/>
+                    <entry key="3" type="xint" value="89"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_39">
+            <entry key="id" type="xint" value="39"/>
+            <entry key="node_settings_file" type="xstring" value="Expression Row Filter (#39)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="1285"/>
+                    <entry key="1" type="xint" value="550"/>
+                    <entry key="2" type="xint" value="66"/>
+                    <entry key="3" type="xint" value="89"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_41">
+            <entry key="id" type="xint" value="41"/>
+            <entry key="node_settings_file" type="xstring" value="Expression Row Filter (#41)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="1650"/>
+                    <entry key="1" type="xint" value="220"/>
+                    <entry key="2" type="xint" value="66"/>
+                    <entry key="3" type="xint" value="89"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_42">
+            <entry key="id" type="xint" value="42"/>
+            <entry key="node_settings_file" type="xstring" value="Linear Regression Learner (#42)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="1510"/>
+                    <entry key="1" type="xint" value="365"/>
+                    <entry key="2" type="xint" value="121"/>
+                    <entry key="3" type="xint" value="89"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_43">
+            <entry key="id" type="xint" value="43"/>
+            <entry key="node_settings_file" type="xstring" value="Linear Regression Learner (#43)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="1835"/>
+                    <entry key="1" type="xint" value="365"/>
+                    <entry key="2" type="xint" value="121"/>
+                    <entry key="3" type="xint" value="89"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_45">
+            <entry key="id" type="xint" value="45"/>
+            <entry key="node_settings_file" type="xstring" value="Regression Predictor (#45)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="1510"/>
+                    <entry key="1" type="xint" value="550"/>
+                    <entry key="2" type="xint" value="123"/>
+                    <entry key="3" type="xint" value="89"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_46">
+            <entry key="id" type="xint" value="46"/>
+            <entry key="node_settings_file" type="xstring" value="Regression Predictor (#46)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="1835"/>
+                    <entry key="1" type="xint" value="550"/>
+                    <entry key="2" type="xint" value="123"/>
+                    <entry key="3" type="xint" value="89"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_69">
+            <entry key="id" type="xint" value="69"/>
+            <entry key="node_settings_file" type="xstring" value="Build player and team inputs (#69)/workflow.knime"/>
+            <entry key="node_is_meta" type="xboolean" value="true"/>
+            <entry key="node_type" type="xstring" value="MetaNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="1060"/>
+                    <entry key="1" type="xint" value="230"/>
+                    <entry key="2" type="xint" value="94"/>
+                    <entry key="3" type="xint" value="76"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_72">
+            <entry key="id" type="xint" value="72"/>
+            <entry key="node_settings_file" type="xstring" value="Refit and predict GW29-38 (#72)/workflow.knime"/>
+            <entry key="node_is_meta" type="xboolean" value="true"/>
+            <entry key="node_type" type="xstring" value="MetaNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="1660"/>
+                    <entry key="1" type="xint" value="900"/>
+                    <entry key="2" type="xint" value="99"/>
+                    <entry key="3" type="xint" value="76"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_73">
+            <entry key="id" type="xint" value="73"/>
+            <entry key="node_settings_file" type="xstring" value="Concatenate (#73)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="2170"/>
+                    <entry key="1" type="xint" value="430"/>
+                    <entry key="2" type="xint" value="73"/>
+                    <entry key="3" type="xint" value="76"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_74">
+            <entry key="id" type="xint" value="74"/>
+            <entry key="node_settings_file" type="xstring" value="Column Filter (#74)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="2610"/>
+                    <entry key="1" type="xint" value="430"/>
+                    <entry key="2" type="xint" value="78"/>
+                    <entry key="3" type="xint" value="76"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_75">
+            <entry key="id" type="xint" value="75"/>
+            <entry key="node_settings_file" type="xstring" value="Generic JavaScript View (#75)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="2890"/>
+                    <entry key="1" type="xint" value="600"/>
+                    <entry key="2" type="xint" value="140"/>
+                    <entry key="3" type="xint" value="89"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_76">
+            <entry key="id" type="xint" value="76"/>
+            <entry key="node_settings_file" type="xstring" value="Expression (#76)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="2390"/>
+                    <entry key="1" type="xint" value="430"/>
+                    <entry key="2" type="xint" value="66"/>
+                    <entry key="3" type="xint" value="76"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_77">
+            <entry key="id" type="xint" value="77"/>
+            <entry key="node_settings_file" type="xstring" value="Generic JavaScript View (#77)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="2890"/>
+                    <entry key="1" type="xint" value="285"/>
+                    <entry key="2" type="xint" value="66"/>
+                    <entry key="3" type="xint" value="89"/>
                 </config>
             </config>
         </config>
     </config>
-    <config key="connections"/>
+    <config key="connections">
+        <config key="connection_0">
+            <entry key="sourceID" type="xint" value="1"/>
+            <entry key="destID" type="xint" value="4"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_1">
+            <entry key="sourceID" type="xint" value="4"/>
+            <entry key="destID" type="xint" value="33"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="0"/>
+        </config>
+        <config key="connection_2">
+            <entry key="sourceID" type="xint" value="33"/>
+            <entry key="destID" type="xint" value="36"/>
+            <entry key="sourcePort" type="xint" value="0"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_3">
+            <entry key="sourceID" type="xint" value="36"/>
+            <entry key="destID" type="xint" value="69"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="0"/>
+        </config>
+        <config key="connection_4">
+            <entry key="sourceID" type="xint" value="39"/>
+            <entry key="destID" type="xint" value="45"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="2"/>
+        </config>
+        <config key="connection_5">
+            <entry key="sourceID" type="xint" value="41"/>
+            <entry key="destID" type="xint" value="43"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_6">
+            <entry key="sourceID" type="xint" value="41"/>
+            <entry key="destID" type="xint" value="42"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_7">
+            <entry key="sourceID" type="xint" value="42"/>
+            <entry key="destID" type="xint" value="45"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_8">
+            <entry key="sourceID" type="xint" value="43"/>
+            <entry key="destID" type="xint" value="46"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_9">
+            <entry key="sourceID" type="xint" value="45"/>
+            <entry key="destID" type="xint" value="46"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="2"/>
+        </config>
+        <config key="connection_10">
+            <entry key="sourceID" type="xint" value="46"/>
+            <entry key="destID" type="xint" value="73"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_11">
+            <entry key="sourceID" type="xint" value="69"/>
+            <entry key="destID" type="xint" value="39"/>
+            <entry key="sourcePort" type="xint" value="0"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_12">
+            <entry key="sourceID" type="xint" value="69"/>
+            <entry key="destID" type="xint" value="41"/>
+            <entry key="sourcePort" type="xint" value="0"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_13">
+            <entry key="sourceID" type="xint" value="69"/>
+            <entry key="destID" type="xint" value="72"/>
+            <entry key="sourcePort" type="xint" value="0"/>
+            <entry key="destPort" type="xint" value="0"/>
+        </config>
+        <config key="connection_14">
+            <entry key="sourceID" type="xint" value="72"/>
+            <entry key="destID" type="xint" value="73"/>
+            <entry key="sourcePort" type="xint" value="0"/>
+            <entry key="destPort" type="xint" value="2"/>
+        </config>
+        <config key="connection_15">
+            <entry key="sourceID" type="xint" value="73"/>
+            <entry key="destID" type="xint" value="76"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_16">
+            <entry key="sourceID" type="xint" value="74"/>
+            <entry key="destID" type="xint" value="75"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_17">
+            <entry key="sourceID" type="xint" value="74"/>
+            <entry key="destID" type="xint" value="77"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_18">
+            <entry key="sourceID" type="xint" value="76"/>
+            <entry key="destID" type="xint" value="74"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+    </config>
     <config key="workflow_editor_settings">
         <entry key="workflow.editor.snapToGrid" type="xboolean" value="false"/>
         <entry key="workflow.editor.ShowGrid" type="xboolean" value="false"/>
-        <entry key="workflow.editor.gridX" type="xint" value="-1"/>
-        <entry key="workflow.editor.gridY" type="xint" value="-1"/>
+        <entry key="workflow.editor.gridX" type="xint" value="20"/>
+        <entry key="workflow.editor.gridY" type="xint" value="20"/>
         <entry key="workflow.editor.zoomLevel" type="xdouble" value="1.0"/>
-        <entry key="workflow.editor.curvedConnections" type="xboolean" value="false"/>
-        <entry key="workflow.editor.connectionWidth" type="xint" value="1"/>
+        <entry key="workflow.editor.curvedConnections" type="xboolean" value="true"/>
+        <entry key="workflow.editor.connectionWidth" type="xint" value="2"/>
     </config>
 </config>

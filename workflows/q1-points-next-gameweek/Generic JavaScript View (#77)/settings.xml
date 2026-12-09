@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <entry key="hideInWizard" type="xboolean" value="false"/>
+        <entry key="generateView" type="xboolean" value="false"/>
+        <entry key="maxRows" type="xint" value="20000"/>
+        <entry key="jsCode" type="xstring" value="(function(){%%00010  const columns = knimeDataTable.getColumnNames();%%00010  const records = knimeDataTable.getRows().map(row =&gt; Object.fromEntries(columns.map((c,i) =&gt; [c,row.data[i]])));%%00010  const methods = [%%00010    {name:'Original baseline', key:'baseline_fixture_forecast', color:'#52647c'},%%00010    {name:'FPL regression', key:'fpl_fixture_forecast', color:'#b2542b'},%%00010    {name:'FPL + Wyscout', key:'combined_fixture_forecast', color:'#13735e'}%%00010  ];%%00010  const actual='actual_points', positions=['GK','DEF','MID','FWD'], places=[1,4,4,2];%%00010  const known=x=&gt;typeof x==='number' &amp;&amp; Number.isFinite(x);%%00010  const esc=x=&gt;String(x).replace(/[&amp;&lt;&gt;&quot;']/g,c=&gt;({'&amp;':'&amp;amp;','&lt;':'&amp;lt;','&gt;':'&amp;gt;','&quot;':'&amp;quot;',&quot;'&quot;:'&amp;#39;'}[c]));%%00010  const rows=records.filter(r=&gt;methods.every(m=&gt;known(r[m.key])));%%00010  const groups=new Map();%%00010  for(const r of rows){if(!groups.has(r.next_gw))groups.set(r.next_gw,[]);groups.get(r.next_gw).push(r);}%%00010  const weeks=Array.from(groups.keys()).sort((a,b)=&gt;a-b);%%00010  const eligible=r=&gt;r.minutes_last5&gt;=60 &amp;&amp; r.next_fixture_count&gt;0;%%00010  const scored=rs=&gt;rs.filter(r=&gt;known(r[actual]));%%00010  const mean=xs=&gt;xs.length?xs.reduce((a,b)=&gt;a+b,0)/xs.length:null;%%00010  const fmt=(n,d=2)=&gt;known(n)?n.toFixed(d):'—';%%00010  const sortBy=key=&gt;(a,b)=&gt;b[key]-a[key]||a.element-b.element;%%00010  function lineup(data,key){%%00010    const pool=data.filter(eligible).slice().sort(sortBy(key));%%00010    const xi=positions.flatMap((p,i)=&gt;pool.filter(r=&gt;r.position===p).slice(0,places[i]));%%00010    const captain=xi.slice().sort(sortBy(key))[0];%%00010    const total=col=&gt;xi.length===11 &amp;&amp; xi.every(r=&gt;known(r[col]))?xi.reduce((a,r)=&gt;a+r[col],0)+captain[col]:null;%%00010    return {xi,captain,total};%%00010  }%%00010function drawForecastPlot(element, rows, key, color, lo, hi, height, captains, compact) {%%00010  const role = r =&gt; captains.get(r.next_gw) === r.element;%%00010  const exact = {x:[lo,hi], y:[lo,hi], mode:'lines', line:{dash:'dash',color:'#70807e'},hoverinfo:'skip'};%%00010  const players = {x:rows.map(r=&gt;r.actual_points), y:rows.map(r=&gt;r[key]), mode:'markers',%%00010    text:rows.map(r=&gt;r.web_name+' · '+r.position+' · GW'+r.next_gw+(role(r)?' · Captain':'')),%%00010    marker:{color, size:compact?9:6, opacity:compact?0.83:0.35, symbol:rows.map(r=&gt;role(r)?'diamond':'circle')},%%00010    hovertemplate:'%{text}&lt;br&gt;Actual %{x} · Predicted %{y:.2f}&lt;extra&gt;&lt;/extra&gt;'};%%00010  Plotly.newPlot(element,[exact,players],{height,showlegend:false,margin:{l:55,r:20,t:15,b:48},%%00010    xaxis:{title:'Actual points',range:[lo,hi],constrain:'domain'},%%00010    yaxis:{title:'Predicted points',range:[lo,hi],scaleanchor:'x',scaleratio:1,constrain:'domain'}},%%00010    {responsive:true,displayModeBar:false});%%00010}%%00010%%00010  document.body.insertAdjacentHTML('beforeend','&lt;main id=&quot;matchday&quot;&gt;&lt;section class=&quot;panel&quot;&gt;&lt;h1&gt;Actual vs predicted player points&lt;/h1&gt;&lt;p&gt;Hover over a dot for the player, week and scores. A diamond marks the captain. The dashed line marks an exact prediction.&lt;/p&gt;&lt;div class=&quot;toolbar&quot;&gt;&lt;label&gt;Approach&lt;select id=&quot;method&quot;&gt;&lt;/select&gt;&lt;/label&gt;&lt;label&gt;Period&lt;select id=&quot;period&quot;&gt;&lt;option&gt;Final test&lt;/option&gt;&lt;option&gt;Validation&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;label&gt;Gameweek&lt;select id=&quot;gw&quot;&gt;&lt;/select&gt;&lt;/label&gt;&lt;div class=&quot;tabs&quot;&gt;&lt;button id=&quot;xi&quot;&gt;Starting 11&lt;/button&gt;&lt;button id=&quot;all&quot;&gt;All players&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;p id=&quot;count&quot;&gt;&lt;/p&gt;&lt;div id=&quot;chart&quot;&gt;&lt;/div&gt;&lt;/section&gt;&lt;/main&gt;');%%00010  const get=id=&gt;document.getElementById(id);%%00010  get('method').innerHTML=methods.map((m,i)=&gt;'&lt;option value=&quot;'+i+'&quot;&gt;'+m.name+'&lt;/option&gt;').join('');%%00010  get('method').value='2';%%00010  let xiOnly=true;%%00010  function setWeeks(){%%00010    const ws=weeks.filter(w=&gt;(w&gt;=29)===(get('period').value==='Final test'));%%00010    get('gw').innerHTML=ws.map(w=&gt;'&lt;option value=&quot;'+w+'&quot;&gt;GW'+w+'&lt;/option&gt;').join('')+'&lt;option value=&quot;0&quot;&gt;All weeks in this period&lt;/option&gt;';%%00010    render();%%00010  }%%00010  function render(){%%00010    const m=methods[Number(get('method').value)], w=Number(get('gw').value);%%00010    const ws=weeks.filter(n=&gt;(n&gt;=29)===(get('period').value==='Final test')&amp;&amp;(!w||n===w));%%00010    const captains=new Map(), sample=[];%%00010    for(const n of ws){%%00010      const team=lineup(groups.get(n),m.key);captains.set(n,team.captain?.element);%%00010      sample.push(...scored(xiOnly?team.xi:groups.get(n)));%%00010    }%%00010    const values=sample.flatMap(r=&gt;[r.actual_points,r[m.key]]);%%00010    get('count').textContent=(w?'GW'+w:ws.length+' gameweeks')+' · '+sample.length+' scored player-weeks · '+(xiOnly?'Selected starting eleven':'All scored players');%%00010    for(const id of ['xi','all']){%%00010      const active=(id==='xi')===xiOnly;get(id).classList.toggle('active',active);get(id).setAttribute('aria-pressed',String(active));%%00010    }%%00010    drawForecastPlot(get('chart'),sample,m.key,m.color,Math.floor(Math.min(0,...values))-0.5,%%00010      Math.ceil(Math.max(1,...values))+0.5,Math.max(345,Math.min(innerHeight-220,720)),captains,xiOnly);%%00010  }%%00010  get('xi').onclick=()=&gt;{xiOnly=true;render()};get('all').onclick=()=&gt;{xiOnly=false;render()};%%00010  get('method').onchange=render;get('gw').onchange=render;get('period').onchange=setWeeks;setWeeks();%%00010})();"/>
+        <entry key="jsSVGCode" type="xstring" value=""/>
+        <entry key="cssCode" type="xstring" value="*{box-sizing:border-box}html,body{height:auto;overflow:auto}body{margin:0;background:#f2f5f2;color:#182f2e;font:15px/1.5 -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,sans-serif}#matchday{max-width:1360px;margin:auto;padding:20px}header,.panel,.toolbar{border-radius:14px}header{background:#123833;color:white;padding:22px 28px;border-bottom:5px solid #a8d89c}header p{color:#d5e7db;margin:4px 0 0}h1{font-size:clamp(23px,3vw,36px);margin:0;letter-spacing:-.035em}h2{font-size:21px;margin:0 0 8px}h3{font-size:17px;margin:0 0 5px}p{margin:5px 0 12px}.toolbar{background:white;display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin:13px 0;padding:14px 18px}.tabs{display:flex;gap:4px;margin-right:auto}button,select,input{font:inherit;border:1px solid #a9bbb3;border-radius:7px;background:white;color:#193e37;padding:7px 10px}button{cursor:pointer}button.active,.reveal{color:white;background:#235747}label{display:grid;font-size:13px;font-weight:650;gap:3px}input{width:100%}.panel{padding:18px 22px;background:white;border:1px solid #d5dfd9;margin-bottom:12px;min-width:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:12px}.score{color:#196450;font-weight:700}.sub,small{color:#526a63}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #e0e8e3;padding:6px}th:first-child,td:first-child,td.player,th.player{text-align:left}th{font-size:12px;color:#4b655c}tr.captain{background:#e8f4e7;font-weight:650}.tag{color:#235847;font-size:12px;margin-left:4px}.scroll{overflow:auto;max-height:405px}.chart{width:100%;min-height:290px}.chartgroup{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(265px,100%),1fr));gap:8px}.kpi{font-variant-numeric:tabular-nums}.group{margin:14px 0}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c17824}details{margin-top:12px}summary{cursor:pointer;font-weight:600}%%00010"/>
+        <config key="dependencies">
+            <entry key="array-size" type="xint" value="1"/>
+            <entry key="0" type="xstring" value="plotly.js-2.35.2"/>
+        </config>
+        <entry key="waitTime" type="xint" value="0"/>
+        <config key="outputVariables">
+            <entry key="array-size" type="xint" value="0"/>
+        </config>
+        <entry key="customCSS" type="xstring" isnull="true" value=""/>
+    </config>
+    <config key="nodeAnnotation">
+        <entry key="text" type="xstring" value="Scatter plot · actual vs predicted"/>
+        <entry key="contentType" type="xstring" value="text/plain"/>
+        <entry key="bgcolor" type="xint" value="16777215"/>
+        <entry key="x-coordinate" type="xint" value="0"/>
+        <entry key="y-coordinate" type="xint" value="0"/>
+        <entry key="width" type="xint" value="0"/>
+        <entry key="height" type="xint" value="0"/>
+        <entry key="alignment" type="xstring" value="CENTER"/>
+        <entry key="borderSize" type="xint" value="0"/>
+        <entry key="borderColor" type="xint" value="0"/>
+        <entry key="defFontSize" type="xint" value="-1"/>
+        <entry key="annotation-version" type="xint" value="20230412"/>
+        <config key="styles"/>
+    </config>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="IDLE"/>
+    <entry key="factory" type="xstring" value="org.knime.js.base.node.viz.generic3.GenericJSViewNodeFactory"/>
+    <entry key="node-name" type="xstring" value="Generic JavaScript View (JavaScript) (legacy)"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME JavaScript Base Views"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.js.views"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.0.v202605041104"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME JavaScript Views"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.js.views.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611051108"/>
+    <config key="factory_settings"/>
+    <entry key="name" type="xstring" value="Generic JavaScript View (JavaScript) (legacy)"/>
+    <entry key="hasContent" type="xboolean" value="false"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_dir_location" type="xstring" isnull="true" value=""/>
+        </config>
+        <config key="port_2">
+            <entry key="index" type="xint" value="2"/>
+            <entry key="port_dir_location" type="xstring" isnull="true" value=""/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" isnull="true" value=""/>
+    </config>
+</config>
