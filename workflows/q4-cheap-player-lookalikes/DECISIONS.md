@@ -8,10 +8,10 @@ All items below are implemented in the Q4 workflow.
 - Matches are cut by **date** (`match_date <= 2017-12-24`), **not** by the Wyscout gameweek.
 - Only data available up to the cut-off is used for the features and the clustering.
 
-## Players and price (D3, D9)
-- Minimum **900 FPL minutes** up to the cut-off (`minutes_to_cutoff >= 900`), so per-90 rates are not noise.
-- Per-90 rates use **FPL minutes up to the cut-off** (`minutes_to_cutoff`), **not** Wyscout lineups/substitutions.
-- Cheap definition (`price_cutoff`, FPL value in tenths of £m):
+## Players and price (D3, D4, D9)
+- **Minimum minutes (D4):** at least **900 FPL minutes** up to the cut-off (`minutes_to_cutoff >= 900`), so per-90 rates are not noise.
+- **Per-90 denominator (D9):** FPL minutes up to the cut-off (`minutes_to_cutoff`), **not** Wyscout lineups/substitutions.
+- **Cheap definition (D3)** (`price_cutoff`, FPL value in tenths of £m):
   - **DEF:** `price_cutoff < 50` (£5.0m)
   - **MID / FWD:** `price_cutoff < 60` (£6.0m)
 
@@ -32,7 +32,12 @@ All items below are implemented in the Q4 workflow.
 - Evaluation: silhouette coefficient, PCA scatter, and post-cut-off points per 90
   compared across three groups (in-form baseline, model look-alikes, other cheap players).
 
-## Output
-- For each expensive star, show the **3 nearest cheap look-alikes** from the same cluster.
+## Output (B3)
+- For each expensive star, show the **3 nearest cheap look-alikes from the same position.**
+- B3 compares **every cheap player with every expensive star in that position**
+  (Cross Joiner #134) and ranks them by **Euclidean distance on the 8 z-scored features**
+  (Math Formula #135), keeping `match_rank <= 3` (Rule_based Row Filter #138).
+  It does **not** use the k-means clusters: clusters are only used for the profiling
+  in Part B1/B2 and for the evaluation plots.
 - Cluster profiles are labelled with human-readable names derived from their current profile
-  (`Rule Engine #108`).
+  (`Rule Engine #108`); this naming is independent of the look-alike matching.
