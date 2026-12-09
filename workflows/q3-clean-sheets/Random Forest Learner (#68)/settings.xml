@@ -6,22 +6,30 @@
         <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
     </config>
     <config key="model">
-        <entry key="targetColumn" type="xstring" value="clean_sheet"/>
+        <entry key="targetColumn" type="xstring" value="clean_sheet(-1)"/>
         <entry key="fingerprintColumn" type="xstring" isnull="true" value=""/>
         <config key="columnFilterConfig">
             <entry key="filter-type" type="xstring" value="STANDARD"/>
             <config key="included_names">
-                <entry key="array-size" type="xint" value="6"/>
-                <entry key="0" type="xstring" value="team=currentTeamId"/>
-                <entry key="1" type="xstring" value="goals_against"/>
-                <entry key="2" type="xstring" value="is_home"/>
-                <entry key="3" type="xstring" value="matches_before"/>
-                <entry key="4" type="xstring" value="baseline_cs_prob"/>
-                <entry key="5" type="xstring" value="playerIds"/>
+                <entry key="array-size" type="xint" value="14"/>
+                <entry key="0" type="xstring" value="goals_against"/>
+                <entry key="1" type="xstring" value="matches_before"/>
+                <entry key="2" type="xstring" value="gameweek"/>
+                <entry key="3" type="xstring" value="team=currentTeamId"/>
+                <entry key="4" type="xstring" value="is_home"/>
+                <entry key="5" type="xstring" value="baseline_cs_prob"/>
+                <entry key="6" type="xstring" value="playerIds"/>
+                <entry key="7" type="xstring" value="Mean(clean_sheet)"/>
+                <entry key="8" type="xstring" value="Mean(goals_against)"/>
+                <entry key="9" type="xstring" value="Mean(save_ratio)"/>
+                <entry key="10" type="xstring" value="gameweek (Right)"/>
+                <entry key="11" type="xstring" value="team=currentTeamId (Right)"/>
+                <entry key="12" type="xstring" value="number_shots"/>
+                <entry key="13" type="xstring" value="Mean(number_shots)"/>
             </config>
             <config key="excluded_names">
                 <entry key="array-size" type="xint" value="1"/>
-                <entry key="0" type="xstring" value="gameweek"/>
+                <entry key="0" type="xstring" value="opponent"/>
             </config>
             <entry key="enforce_option" type="xstring" value="EnforceExclusion"/>
             <config key="name_pattern">
@@ -81,21 +89,21 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 532, Cols: 13"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 666, Cols: 19"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
         <config key="port_2">
             <entry key="index" type="xint" value="2"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 5, Cols: 6"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 11, Cols: 6"/>
             <entry key="port_dir_location" type="xstring" value="port_2"/>
         </config>
         <config key="port_3">
             <entry key="index" type="xint" value="3"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.base.node.mine.treeensemble2.model.TreeEnsembleModelPortObjectSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.base.node.mine.treeensemble2.model.TreeEnsembleModelPortObject"/>
-            <entry key="port_object_summary" type="xstring" value="100 classifiers on 5 attributes"/>
+            <entry key="port_object_summary" type="xstring" value="100 classifiers on 11 attributes"/>
             <entry key="port_spec_location" type="xstring" value="spec/spec.zip"/>
             <entry key="port_object_location" type="xstring" value="object/portobject.zip"/>
             <entry key="port_dir_location" type="xstring" value="port_3"/>
@@ -112,7 +120,7 @@
         </config>
     </config>
     <config key="filestores">
-        <entry key="file_store_location" type="xstring" value="filestore"/>
-        <entry key="file_store_id" type="xstring" value="c0f9a680-4d8c-47ab-97af-2018411a3c64"/>
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" isnull="true" value=""/>
     </config>
 </config>

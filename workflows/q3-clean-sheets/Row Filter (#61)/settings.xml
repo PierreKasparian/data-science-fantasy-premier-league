@@ -39,7 +39,7 @@
                 <entry key="operator" type="xstring" value="REGEX"/>
                 <config key="filterValueParameters">
                     <entry key="@class" type="xstring" value="org.knime.base.node.preproc.filter.row3.operators.pattern.PatternWithCaseParameters"/>
-                    <entry key="pattern" type="xstring" value="Defender|Midfielder|Goalkeeper"/>
+                    <entry key="pattern" type="xstring" value="Goalkeeper|Defender"/>
                     <entry key="caseSensitivity" type="xstring" value="CASE_INSENSITIVE"/>
                 </config>
             </config>
@@ -84,12 +84,12 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 5865, Cols: 27"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 3397, Cols: 29"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="d4e641db-a022-4d9b-87d0-8476c68558f4"/>
+        <entry key="file_store_id" type="xstring" value="420eb94c-f8e1-488c-a925-0979c9386a07"/>
     </config>
 </config>
