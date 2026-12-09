@@ -1231,6 +1231,70 @@
                 </config>
             </config>
         </config>
+        <config key="node_76">
+            <entry key="id" type="xint" value="76" />
+            <entry key="node_settings_file" type="xstring" value="Expression Row Filter (#76)/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="5520" />
+                    <entry key="1" type="xint" value="940" />
+                    <entry key="2" type="xint" value="120" />
+                    <entry key="3" type="xint" value="70" />
+                </config>
+            </config>
+        </config>
+        <config key="node_77">
+            <entry key="id" type="xint" value="77" />
+            <entry key="node_settings_file" type="xstring" value="Expression (#77)/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="5680" />
+                    <entry key="1" type="xint" value="940" />
+                    <entry key="2" type="xint" value="120" />
+                    <entry key="3" type="xint" value="70" />
+                </config>
+            </config>
+        </config>
+        <config key="node_78">
+            <entry key="id" type="xint" value="78" />
+            <entry key="node_settings_file" type="xstring" value="Bar Chart (#78)/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="5840" />
+                    <entry key="1" type="xint" value="940" />
+                    <entry key="2" type="xint" value="120" />
+                    <entry key="3" type="xint" value="70" />
+                </config>
+            </config>
+        </config>
+        <config key="node_79">
+            <entry key="id" type="xint" value="79" />
+            <entry key="node_settings_file" type="xstring" value="Image Writer _Port_ (#79)/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="6000" />
+                    <entry key="1" type="xint" value="940" />
+                    <entry key="2" type="xint" value="120" />
+                    <entry key="3" type="xint" value="70" />
+                </config>
+            </config>
+        </config>
     </config>
     <config key="connections">
         <config key="connection_0">
@@ -1728,6 +1792,30 @@
         <config key="connection_82">
             <entry key="sourceID" type="xint" value="74" />
             <entry key="destID" type="xint" value="75" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_83">
+            <entry key="sourceID" type="xint" value="71" />
+            <entry key="destID" type="xint" value="76" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_84">
+            <entry key="sourceID" type="xint" value="76" />
+            <entry key="destID" type="xint" value="77" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_85">
+            <entry key="sourceID" type="xint" value="77" />
+            <entry key="destID" type="xint" value="78" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_86">
+            <entry key="sourceID" type="xint" value="78" />
+            <entry key="destID" type="xint" value="79" />
             <entry key="sourcePort" type="xint" value="1" />
             <entry key="destPort" type="xint" value="1" />
         </config>
