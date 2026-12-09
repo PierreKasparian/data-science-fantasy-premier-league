@@ -11,7 +11,7 @@
         <config key="columnFilterConfig">
             <entry key="filter-type" type="xstring" value="STANDARD"/>
             <config key="included_names">
-                <entry key="array-size" type="xint" value="14"/>
+                <entry key="array-size" type="xint" value="13"/>
                 <entry key="0" type="xstring" value="goals_against"/>
                 <entry key="1" type="xstring" value="matches_before"/>
                 <entry key="2" type="xstring" value="gameweek"/>
@@ -24,12 +24,12 @@
                 <entry key="9" type="xstring" value="Mean(save_ratio)"/>
                 <entry key="10" type="xstring" value="gameweek (Right)"/>
                 <entry key="11" type="xstring" value="team=currentTeamId (Right)"/>
-                <entry key="12" type="xstring" value="number_shots"/>
-                <entry key="13" type="xstring" value="Mean(number_shots)"/>
+                <entry key="12" type="xstring" value="Mean(number_shots)"/>
             </config>
             <config key="excluded_names">
-                <entry key="array-size" type="xint" value="1"/>
+                <entry key="array-size" type="xint" value="2"/>
                 <entry key="0" type="xstring" value="opponent"/>
+                <entry key="1" type="xstring" value="number_shots"/>
             </config>
             <entry key="enforce_option" type="xstring" value="EnforceExclusion"/>
             <config key="name_pattern">
@@ -89,21 +89,21 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 666, Cols: 19"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 666, Cols: 16"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
         <config key="port_2">
             <entry key="index" type="xint" value="2"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 11, Cols: 6"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 8, Cols: 6"/>
             <entry key="port_dir_location" type="xstring" value="port_2"/>
         </config>
         <config key="port_3">
             <entry key="index" type="xint" value="3"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.base.node.mine.treeensemble2.model.TreeEnsembleModelPortObjectSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.base.node.mine.treeensemble2.model.TreeEnsembleModelPortObject"/>
-            <entry key="port_object_summary" type="xstring" value="100 classifiers on 11 attributes"/>
+            <entry key="port_object_summary" type="xstring" value="100 classifiers on 8 attributes"/>
             <entry key="port_spec_location" type="xstring" value="spec/spec.zip"/>
             <entry key="port_object_location" type="xstring" value="object/portobject.zip"/>
             <entry key="port_dir_location" type="xstring" value="port_3"/>
