@@ -1087,6 +1087,70 @@
                 </config>
             </config>
         </config>
+        <config key="node_67">
+            <entry key="id" type="xint" value="67" />
+            <entry key="node_settings_file" type="xstring" value="Gradient Boosted Trees to PMML (#67)/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="3720" />
+                    <entry key="1" type="xint" value="20" />
+                    <entry key="2" type="xint" value="120" />
+                    <entry key="3" type="xint" value="70" />
+                </config>
+            </config>
+        </config>
+        <config key="node_68">
+            <entry key="id" type="xint" value="68" />
+            <entry key="node_settings_file" type="xstring" value="PMML Writer (#68)/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="3880" />
+                    <entry key="1" type="xint" value="20" />
+                    <entry key="2" type="xint" value="120" />
+                    <entry key="3" type="xint" value="70" />
+                </config>
+            </config>
+        </config>
+        <config key="node_69">
+            <entry key="id" type="xint" value="69" />
+            <entry key="node_settings_file" type="xstring" value="Gradient Boosted Trees to PMML (#69)/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="3720" />
+                    <entry key="1" type="xint" value="320" />
+                    <entry key="2" type="xint" value="120" />
+                    <entry key="3" type="xint" value="70" />
+                </config>
+            </config>
+        </config>
+        <config key="node_70">
+            <entry key="id" type="xint" value="70" />
+            <entry key="node_settings_file" type="xstring" value="PMML Writer (#70)/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="3880" />
+                    <entry key="1" type="xint" value="320" />
+                    <entry key="2" type="xint" value="120" />
+                    <entry key="3" type="xint" value="70" />
+                </config>
+            </config>
+        </config>
     </config>
     <config key="connections">
         <config key="connection_0">
@@ -1536,6 +1600,30 @@
         <config key="connection_74">
             <entry key="sourceID" type="xint" value="66" />
             <entry key="destID" type="xint" value="15" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_75">
+            <entry key="sourceID" type="xint" value="29" />
+            <entry key="destID" type="xint" value="67" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_76">
+            <entry key="sourceID" type="xint" value="67" />
+            <entry key="destID" type="xint" value="68" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_77">
+            <entry key="sourceID" type="xint" value="44" />
+            <entry key="destID" type="xint" value="69" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_78">
+            <entry key="sourceID" type="xint" value="69" />
+            <entry key="destID" type="xint" value="70" />
             <entry key="sourcePort" type="xint" value="1" />
             <entry key="destPort" type="xint" value="1" />
         </config>

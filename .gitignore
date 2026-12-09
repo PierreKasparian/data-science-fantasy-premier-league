@@ -12,3 +12,6 @@ __pycache__/
 
 **/port_*/
 **/internalTables/
+
+# Q1 PMML model exports (rebuilt by the workflow, ~4 MB each)
+data/results/q1/models/
