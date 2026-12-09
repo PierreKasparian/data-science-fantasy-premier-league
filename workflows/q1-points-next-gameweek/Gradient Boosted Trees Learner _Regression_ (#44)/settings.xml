@@ -11,7 +11,7 @@
         <config key="columnFilterConfig">
             <entry key="filter-type" type="xstring" value="STANDARD" />
             <config key="included_names">
-                <entry key="array-size" type="xint" value="26" />
+                <entry key="array-size" type="xint" value="30" />
                 <entry key="0" type="xstring" value="position" />
                 <entry key="1" type="xstring" value="value" />
                 <entry key="2" type="xstring" value="total_points" />
@@ -38,6 +38,10 @@
                 <entry key="23" type="xstring" value="wy_events" />
                 <entry key="24" type="xstring" value="wy_shots_last5" />
                 <entry key="25" type="xstring" value="wy_key_passes_last5" />
+                <entry key="26" type="xstring" value="next_own_gf_l5" />
+                <entry key="27" type="xstring" value="next_own_ga_l5" />
+                <entry key="28" type="xstring" value="next_opp_gf_l5" />
+                <entry key="29" type="xstring" value="next_opp_ga_l5" />
             </config>
             <config key="excluded_names">
                 <entry key="array-size" type="xint" value="0" />

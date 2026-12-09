@@ -11,7 +11,7 @@
         <config key="columnFilterConfig">
             <entry key="filter-type" type="xstring" value="STANDARD" />
             <config key="included_names">
-                <entry key="array-size" type="xint" value="21" />
+                <entry key="array-size" type="xint" value="25" />
                 <entry key="0" type="xstring" value="position" />
                 <entry key="1" type="xstring" value="value" />
                 <entry key="2" type="xstring" value="total_points" />
@@ -33,6 +33,10 @@
                 <entry key="18" type="xstring" value="next_own_ga_pg" />
                 <entry key="19" type="xstring" value="next_opp_gf_pg" />
                 <entry key="20" type="xstring" value="next_opp_ga_pg" />
+                <entry key="21" type="xstring" value="next_own_gf_l5" />
+                <entry key="22" type="xstring" value="next_own_ga_l5" />
+                <entry key="23" type="xstring" value="next_opp_gf_l5" />
+                <entry key="24" type="xstring" value="next_opp_ga_l5" />
             </config>
             <config key="excluded_names">
                 <entry key="array-size" type="xint" value="0" />

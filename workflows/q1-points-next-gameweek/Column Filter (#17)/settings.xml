@@ -9,12 +9,14 @@
         <config key="column-filter">
             <entry key="filter-type" type="xstring" value="STANDARD" />
             <config key="included_names">
-                <entry key="array-size" type="xint" value="5" />
+                <entry key="array-size" type="xint" value="7" />
                 <entry key="0" type="xstring" value="season" />
                 <entry key="1" type="xstring" value="fixture" />
                 <entry key="2" type="xstring" value="team" />
                 <entry key="3" type="xstring" value="gf_pg" />
                 <entry key="4" type="xstring" value="ga_pg" />
+                <entry key="5" type="xstring" value="gf_l5_pg" />
+                <entry key="6" type="xstring" value="ga_l5_pg" />
             </config>
             <config key="excluded_names">
                 <entry key="array-size" type="xint" value="0" />

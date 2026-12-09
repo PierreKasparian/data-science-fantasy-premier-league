@@ -49,12 +49,14 @@
         <entry key="columnNamePolicy" type="xstring" value="Keep original name(s)" />
         <config key="aggregationColumn">
             <config key="columnNames">
-                <entry key="array-size" type="xint" value="2" />
+                <entry key="array-size" type="xint" value="4" />
                 <entry key="0" type="xstring" value="gf (Right)" />
                 <entry key="1" type="xstring" value="ga (Right)" />
+                <entry key="2" type="xstring" value="gf_l5" />
+                <entry key="3" type="xstring" value="ga_l5" />
             </config>
             <config key="columnTypes">
-                <entry key="array-size" type="xint" value="2" />
+                <entry key="array-size" type="xint" value="4" />
                 <config key="0">
                     <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell" />
                     <entry key="is_null" type="xboolean" value="false" />
@@ -63,16 +65,28 @@
                     <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell" />
                     <entry key="is_null" type="xboolean" value="false" />
                 </config>
+                <config key="2">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell" />
+                    <entry key="is_null" type="xboolean" value="false" />
+                </config>
+                <config key="3">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell" />
+                    <entry key="is_null" type="xboolean" value="false" />
+                </config>
             </config>
             <config key="aggregationMethod">
-                <entry key="array-size" type="xint" value="2" />
+                <entry key="array-size" type="xint" value="4" />
                 <entry key="0" type="xstring" value="Mean_V4.6" />
                 <entry key="1" type="xstring" value="Mean_V4.6" />
+                <entry key="2" type="xstring" value="Mean_V4.6" />
+                <entry key="3" type="xstring" value="Mean_V4.6" />
             </config>
             <config key="inclMissingVals">
-                <entry key="array-size" type="xint" value="2" />
+                <entry key="array-size" type="xint" value="4" />
                 <entry key="0" type="xboolean" value="false" />
                 <entry key="1" type="xboolean" value="false" />
+                <entry key="2" type="xboolean" value="false" />
+                <entry key="3" type="xboolean" value="false" />
             </config>
         </config>
         <config key="retainOrder_Internals">

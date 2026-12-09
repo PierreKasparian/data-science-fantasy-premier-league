@@ -9,7 +9,7 @@
         <config key="column-filter">
             <entry key="filter-type" type="xstring" value="STANDARD" />
             <config key="included_names">
-                <entry key="array-size" type="xint" value="7" />
+                <entry key="array-size" type="xint" value="11" />
                 <entry key="0" type="xstring" value="season" />
                 <entry key="1" type="xstring" value="fixture" />
                 <entry key="2" type="xstring" value="opponent" />
@@ -17,6 +17,10 @@
                 <entry key="4" type="xstring" value="next_own_ga_pg" />
                 <entry key="5" type="xstring" value="next_opp_gf_pg" />
                 <entry key="6" type="xstring" value="next_opp_ga_pg" />
+                <entry key="7" type="xstring" value="next_own_gf_l5" />
+                <entry key="8" type="xstring" value="next_own_ga_l5" />
+                <entry key="9" type="xstring" value="next_opp_gf_l5" />
+                <entry key="10" type="xstring" value="next_opp_ga_l5" />
             </config>
             <config key="excluded_names">
                 <entry key="array-size" type="xint" value="0" />

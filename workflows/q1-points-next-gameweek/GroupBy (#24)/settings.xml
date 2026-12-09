@@ -49,16 +49,20 @@
         <entry key="columnNamePolicy" type="xstring" value="Keep original name(s)" />
         <config key="aggregationColumn">
             <config key="columnNames">
-                <entry key="array-size" type="xint" value="6" />
+                <entry key="array-size" type="xint" value="10" />
                 <entry key="0" type="xstring" value="next_is_home" />
                 <entry key="1" type="xstring" value="next_n_fix" />
                 <entry key="2" type="xstring" value="next_own_gf_pg" />
                 <entry key="3" type="xstring" value="next_own_ga_pg" />
                 <entry key="4" type="xstring" value="next_opp_gf_pg" />
                 <entry key="5" type="xstring" value="next_opp_ga_pg" />
+                <entry key="6" type="xstring" value="next_own_gf_l5" />
+                <entry key="7" type="xstring" value="next_own_ga_l5" />
+                <entry key="8" type="xstring" value="next_opp_gf_l5" />
+                <entry key="9" type="xstring" value="next_opp_ga_l5" />
             </config>
             <config key="columnTypes">
-                <entry key="array-size" type="xint" value="6" />
+                <entry key="array-size" type="xint" value="10" />
                 <config key="0">
                     <entry key="cell_class" type="xstring" value="org.knime.core.data.def.LongCell" />
                     <entry key="is_null" type="xboolean" value="false" />
@@ -83,24 +87,48 @@
                     <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell" />
                     <entry key="is_null" type="xboolean" value="false" />
                 </config>
+                <config key="6">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell" />
+                    <entry key="is_null" type="xboolean" value="false" />
+                </config>
+                <config key="7">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell" />
+                    <entry key="is_null" type="xboolean" value="false" />
+                </config>
+                <config key="8">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell" />
+                    <entry key="is_null" type="xboolean" value="false" />
+                </config>
+                <config key="9">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.DoubleCell" />
+                    <entry key="is_null" type="xboolean" value="false" />
+                </config>
             </config>
             <config key="aggregationMethod">
-                <entry key="array-size" type="xint" value="6" />
+                <entry key="array-size" type="xint" value="10" />
                 <entry key="0" type="xstring" value="Mean_V4.6" />
                 <entry key="1" type="xstring" value="Sum_V2.5.2" />
                 <entry key="2" type="xstring" value="Mean_V4.6" />
                 <entry key="3" type="xstring" value="Mean_V4.6" />
                 <entry key="4" type="xstring" value="Mean_V4.6" />
                 <entry key="5" type="xstring" value="Mean_V4.6" />
+                <entry key="6" type="xstring" value="Mean_V4.6" />
+                <entry key="7" type="xstring" value="Mean_V4.6" />
+                <entry key="8" type="xstring" value="Mean_V4.6" />
+                <entry key="9" type="xstring" value="Mean_V4.6" />
             </config>
             <config key="inclMissingVals">
-                <entry key="array-size" type="xint" value="6" />
+                <entry key="array-size" type="xint" value="10" />
                 <entry key="0" type="xboolean" value="false" />
                 <entry key="1" type="xboolean" value="false" />
                 <entry key="2" type="xboolean" value="false" />
                 <entry key="3" type="xboolean" value="false" />
                 <entry key="4" type="xboolean" value="false" />
                 <entry key="5" type="xboolean" value="false" />
+                <entry key="6" type="xboolean" value="false" />
+                <entry key="7" type="xboolean" value="false" />
+                <entry key="8" type="xboolean" value="false" />
+                <entry key="9" type="xboolean" value="false" />
             </config>
         </config>
         <config key="retainOrder_Internals">

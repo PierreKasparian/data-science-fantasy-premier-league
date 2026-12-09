@@ -38,6 +38,30 @@
                 <entry key="createdColumn" type="xstring" value="next_opp_ga_pg" />
                 <entry key="replacedColumn" type="xstring" value="New Column" />
             </config>
+            <config key="4">
+                <entry key="script" type="xstring" value="$[&quot;gf_l5_pg&quot;]" />
+                <entry key="columnOutputMode" type="xstring" value="APPEND" />
+                <entry key="createdColumn" type="xstring" value="next_own_gf_l5" />
+                <entry key="replacedColumn" type="xstring" value="New Column" />
+            </config>
+            <config key="5">
+                <entry key="script" type="xstring" value="$[&quot;ga_l5_pg&quot;]" />
+                <entry key="columnOutputMode" type="xstring" value="APPEND" />
+                <entry key="createdColumn" type="xstring" value="next_own_ga_l5" />
+                <entry key="replacedColumn" type="xstring" value="New Column" />
+            </config>
+            <config key="6">
+                <entry key="script" type="xstring" value="$[&quot;gf_l5_pg (Right)&quot;]" />
+                <entry key="columnOutputMode" type="xstring" value="APPEND" />
+                <entry key="createdColumn" type="xstring" value="next_opp_gf_l5" />
+                <entry key="replacedColumn" type="xstring" value="New Column" />
+            </config>
+            <config key="7">
+                <entry key="script" type="xstring" value="$[&quot;ga_l5_pg (Right)&quot;]" />
+                <entry key="columnOutputMode" type="xstring" value="APPEND" />
+                <entry key="createdColumn" type="xstring" value="next_opp_ga_l5" />
+                <entry key="replacedColumn" type="xstring" value="New Column" />
+            </config>
         </config>
     </config>
     <config key="nodeAnnotation">

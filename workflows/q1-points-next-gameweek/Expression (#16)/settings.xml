@@ -20,6 +20,18 @@
                 <entry key="createdColumn" type="xstring" value="ga_pg" />
                 <entry key="replacedColumn" type="xstring" value="New Column" />
             </config>
+            <config key="1">
+                <entry key="script" type="xstring" value="$[&quot;gf_l5&quot;]" />
+                <entry key="columnOutputMode" type="xstring" value="APPEND" />
+                <entry key="createdColumn" type="xstring" value="gf_l5_pg" />
+                <entry key="replacedColumn" type="xstring" value="New Column" />
+            </config>
+            <config key="2">
+                <entry key="script" type="xstring" value="$[&quot;ga_l5&quot;]" />
+                <entry key="columnOutputMode" type="xstring" value="APPEND" />
+                <entry key="createdColumn" type="xstring" value="ga_l5_pg" />
+                <entry key="replacedColumn" type="xstring" value="New Column" />
+            </config>
         </config>
     </config>
     <config key="nodeAnnotation">
