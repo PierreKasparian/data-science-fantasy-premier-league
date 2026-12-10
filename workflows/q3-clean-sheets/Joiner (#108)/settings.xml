@@ -20,7 +20,7 @@
             </config>
             <config key="1">
                 <config key="leftTableColumnV2">
-                    <entry key="regularChoice" type="xstring" value="team=currentTeamId"/>
+                    <entry key="regularChoice" type="xstring" value="teamId=team"/>
                     <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
                 </config>
                 <config key="rightTableColumnV2">
@@ -141,7 +141,7 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 16036, Cols: 29"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 13663, Cols: 25"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
         <config key="port_2">
@@ -165,6 +165,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="35766187-93e7-44c9-b170-0b96511054d9"/>
+        <entry key="file_store_id" type="xstring" value="74affba9-55fe-4fee-9a73-de58c3dbd175"/>
     </config>
 </config>

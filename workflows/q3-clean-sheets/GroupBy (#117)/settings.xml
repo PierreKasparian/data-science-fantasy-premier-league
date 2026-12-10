@@ -13,20 +13,20 @@
         <config key="grouByColumns">
             <config key="InclList">
                 <entry key="array-size" type="xint" value="2"/>
-                <entry key="0" type="xstring" value="team=currentTeamId"/>
+                <entry key="0" type="xstring" value="teamId=team"/>
                 <entry key="1" type="xstring" value="match_no"/>
             </config>
             <config key="ExclList">
                 <entry key="array-size" type="xint" value="11"/>
-                <entry key="0" type="xstring" value="gameweek"/>
-                <entry key="1" type="xstring" value="opponent"/>
-                <entry key="2" type="xstring" value="goals_for"/>
-                <entry key="3" type="xstring" value="goals_against"/>
-                <entry key="4" type="xstring" value="is_home"/>
-                <entry key="5" type="xstring" value="clean_sheet"/>
-                <entry key="6" type="xstring" value="matches_before"/>
-                <entry key="7" type="xstring" value="baseline_cs_prob"/>
-                <entry key="8" type="xstring" value="playerId"/>
+                <entry key="0" type="xstring" value="playerId"/>
+                <entry key="1" type="xstring" value="gameweek"/>
+                <entry key="2" type="xstring" value="opponent"/>
+                <entry key="3" type="xstring" value="goals_for"/>
+                <entry key="4" type="xstring" value="goals_against"/>
+                <entry key="5" type="xstring" value="is_home"/>
+                <entry key="6" type="xstring" value="clean_sheet"/>
+                <entry key="7" type="xstring" value="matches_before"/>
+                <entry key="8" type="xstring" value="baseline_cs_prob"/>
                 <entry key="9" type="xstring" value="save_ratio"/>
                 <entry key="10" type="xstring" value="number_shots"/>
             </config>
@@ -125,6 +125,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="0939c9ed-5e37-48d5-b1e2-803b1ac37567"/>
+        <entry key="file_store_id" type="xstring" value="4dc93edc-0549-4c70-88bb-054598250027"/>
     </config>
 </config>

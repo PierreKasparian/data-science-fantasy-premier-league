@@ -24,7 +24,7 @@
                     <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
                 </config>
                 <config key="rightTableColumnV2">
-                    <entry key="regularChoice" type="xstring" value="team=currentTeamId"/>
+                    <entry key="regularChoice" type="xstring" value="teamId=team"/>
                     <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
                 </config>
             </config>
@@ -79,15 +79,18 @@
             </config>
             <config key="manualFilter">
                 <config key="manuallySelected">
-                    <entry key="array-size" type="xint" value="1"/>
+                    <entry key="array-size" type="xint" value="2"/>
                     <entry key="0" type="xstring" value="Mean(number_shots)(-1)"/>
+                    <entry key="1" type="xstring" value="opponent_mean_number_shots"/>
                 </config>
                 <config key="manuallyDeselected">
-                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="array-size" type="xint" value="6"/>
                     <entry key="0" type="xstring" value="gameweek"/>
                     <entry key="1" type="xstring" value="team=currentTeamId"/>
-                    <entry key="2" type="xstring" value="number_shots"/>
-                    <entry key="3" type="xstring" value="Mean(number_shots)"/>
+                    <entry key="2" type="xstring" value="teamId=team"/>
+                    <entry key="3" type="xstring" value="match_no"/>
+                    <entry key="4" type="xstring" value="number_shots"/>
+                    <entry key="5" type="xstring" value="Mean(number_shots)"/>
                 </config>
                 <entry key="includeUnknownColumns" type="xboolean" value="false"/>
             </config>
@@ -153,6 +156,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="b02b39fe-8cee-4af6-ab09-dcd388235ef1"/>
+        <entry key="file_store_id" type="xstring" value="ff4b0884-bd25-4043-b62c-0b47ce72f4b9"/>
     </config>
 </config>

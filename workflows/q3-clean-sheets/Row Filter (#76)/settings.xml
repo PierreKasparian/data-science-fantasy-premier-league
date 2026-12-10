@@ -10,7 +10,7 @@
         <config key="predicates">
             <config key="0">
                 <config key="columnV2">
-                    <entry key="regularChoice" type="xstring" value="team=currentTeamId"/>
+                    <entry key="regularChoice" type="xstring" value="teamId=team"/>
                     <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
                 </config>
                 <entry key="expectColumnTypePresent" type="xboolean" value="true"/>
