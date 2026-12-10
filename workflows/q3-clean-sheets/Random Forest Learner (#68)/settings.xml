@@ -41,14 +41,14 @@
         <entry key="splitCriterion" type="xstring" value="InformationGainRatio"/>
         <entry key="useAverageSplitPoints" type="xboolean" value="true"/>
         <entry key="useBinaryNominalSplits" type="xboolean" value="true"/>
-        <entry key="maxLevels" type="xint" value="10"/>
+        <entry key="maxLevels" type="xint" value="6"/>
         <entry key="minNodeSize" type="xint" value="-1"/>
-        <entry key="minChildSize" type="xint" value="10"/>
+        <entry key="minChildSize" type="xint" value="20"/>
         <entry key="hardCodedRootColumn" type="xstring" isnull="true" value=""/>
         <entry key="dataFraction" type="xdouble" value="1.0"/>
         <entry key="isDataSelectionWithReplacement" type="xboolean" value="false"/>
         <entry key="rowSamplingMode" type="xstring" value="Random"/>
-        <entry key="nrModels" type="xint" value="100"/>
+        <entry key="nrModels" type="xint" value="300"/>
         <entry key="columnSamplingMode" type="xstring" value="SquareRoot"/>
         <entry key="columnFractionPerTree" type="xdouble" value="1.0"/>
         <entry key="columnAbsolutePerTree" type="xint" value="10"/>
@@ -93,7 +93,7 @@
             <entry key="index" type="xint" value="3"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.base.node.mine.treeensemble2.model.TreeEnsembleModelPortObjectSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.base.node.mine.treeensemble2.model.TreeEnsembleModelPortObject"/>
-            <entry key="port_object_summary" type="xstring" value="100 classifiers on 6 attributes"/>
+            <entry key="port_object_summary" type="xstring" value="300 classifiers on 6 attributes"/>
             <entry key="port_spec_location" type="xstring" value="spec/spec.zip"/>
             <entry key="port_object_location" type="xstring" value="object/portobject.zip"/>
             <entry key="port_dir_location" type="xstring" value="port_3"/>
@@ -111,6 +111,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" value="filestore"/>
-        <entry key="file_store_id" type="xstring" value="01704a3a-d2fe-4aaf-a50d-b5991dffbaff"/>
+        <entry key="file_store_id" type="xstring" value="688eb73f-eca4-4c1b-93e9-7c8b95958d43"/>
     </config>
 </config>
