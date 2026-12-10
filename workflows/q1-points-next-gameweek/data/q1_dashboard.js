@@ -9,7 +9,7 @@
   });
 
   var MODELS = [
-    { key: 'A', name: 'Model A', blurb: 'Learned from the 2017/18 season, tested on all of 2018/19 (37 gameweeks). Uses FPL data only.' },
+    { key: 'A', name: 'Model A', label: 'Model A (main model)', blurb: 'Our main model. Learned from the 2017/18 season, tested on all of 2018/19 (37 gameweeks). Uses FPL data only.' },
     { key: 'B', name: 'Model B', blurb: 'Learned from 2017/18 gameweeks 2 to 28, tested on gameweeks 29 to 38. Adds match-event data (Wyscout).' },
     { key: 'L', name: 'Simple linear model', blurb: 'Same weeks as model B. A simpler model that adds up the effect of 12 inputs.' }
   ];
@@ -73,7 +73,7 @@
     '</main>';
 
   var modelSel = document.getElementById('model');
-  modelSel.innerHTML = MODELS.map(function (m) { return '<option value="' + m.key + '">' + esc(m.name) + '</option>'; }).join('');
+  modelSel.innerHTML = MODELS.map(function (m) { return '<option value="' + m.key + '">' + esc(m.label || m.name) + '</option>'; }).join('');
   modelSel.onchange = function () { state.model = modelSel.value; state.gw = null; render(); };
   document.getElementById('gw').onchange = function (e) { state.gw = Number(e.target.value); renderWeek(); };
 
