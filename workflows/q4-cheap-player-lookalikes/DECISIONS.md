@@ -33,6 +33,8 @@ All items below are implemented in the Q4 workflow.
   compared across three groups (in-form baseline, model look-alikes, other cheap players).
 
 ## Output (B3)
+- **Expensive stars** are the **top 20% most expensive players in each position** at the cut-off
+  (DEF 16, MID 16, FWD 5), so the star set is size-matched across positions.
 - For each expensive star, show the **3 nearest cheap look-alikes from the same position.**
 - B3 compares **every cheap player with every expensive star in that position**
   (Cross Joiner #134) and ranks them by **Euclidean distance on the 8 z-scored features**

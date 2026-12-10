@@ -286,6 +286,22 @@
                 </config>
             </config>
         </config>
+        <config key="node_128">
+            <entry key="id" type="xint" value="128"/>
+            <entry key="node_settings_file" type="xstring" value="Model Writer (#128)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="1325"/>
+                    <entry key="1" type="xint" value="304"/>
+                    <entry key="2" type="xint" value="-1"/>
+                    <entry key="3" type="xint" value="-1"/>
+                </config>
+            </config>
+        </config>
     </config>
     <config key="connections">
         <config key="connection_0">
@@ -449,6 +465,12 @@
             </config>
         </config>
         <config key="connection_16">
+            <entry key="sourceID" type="xint" value="23"/>
+            <entry key="destID" type="xint" value="128"/>
+            <entry key="sourcePort" type="xint" value="3"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_17">
             <entry key="sourceID" type="xint" value="40"/>
             <entry key="destID" type="xint" value="63"/>
             <entry key="sourcePort" type="xint" value="1"/>
@@ -458,7 +480,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_17">
+        <config key="connection_18">
             <entry key="sourceID" type="xint" value="59"/>
             <entry key="destID" type="xint" value="63"/>
             <entry key="sourcePort" type="xint" value="1"/>
@@ -468,7 +490,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_18">
+        <config key="connection_19">
             <entry key="sourceID" type="xint" value="60"/>
             <entry key="destID" type="xint" value="61"/>
             <entry key="sourcePort" type="xint" value="1"/>
@@ -478,7 +500,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_19">
+        <config key="connection_20">
             <entry key="sourceID" type="xint" value="61"/>
             <entry key="destID" type="xint" value="62"/>
             <entry key="sourcePort" type="xint" value="1"/>
@@ -488,7 +510,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_20">
+        <config key="connection_21">
             <entry key="sourceID" type="xint" value="62"/>
             <entry key="destID" type="xint" value="78"/>
             <entry key="sourcePort" type="xint" value="1"/>
@@ -498,7 +520,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_21">
+        <config key="connection_22">
             <entry key="sourceID" type="xint" value="63"/>
             <entry key="destID" type="xint" value="62"/>
             <entry key="sourcePort" type="xint" value="1"/>
@@ -508,7 +530,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_22">
+        <config key="connection_23">
             <entry key="sourceID" type="xint" value="78"/>
             <entry key="destID" type="xint" value="79"/>
             <entry key="sourcePort" type="xint" value="1"/>
@@ -518,7 +540,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_23">
+        <config key="connection_24">
             <entry key="sourceID" type="xint" value="79"/>
             <entry key="destID" type="xint" value="87"/>
             <entry key="sourcePort" type="xint" value="1"/>
@@ -528,7 +550,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_24">
+        <config key="connection_25">
             <entry key="sourceID" type="xint" value="87"/>
             <entry key="destID" type="xint" value="23"/>
             <entry key="sourcePort" type="xint" value="1"/>
@@ -538,7 +560,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_25">
+        <config key="connection_26">
             <entry key="sourceID" type="xint" value="121"/>
             <entry key="destID" type="xint" value="40"/>
             <entry key="sourcePort" type="xint" value="0"/>
@@ -548,7 +570,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_26">
+        <config key="connection_27">
             <entry key="sourceID" type="xint" value="122"/>
             <entry key="destID" type="xint" value="40"/>
             <entry key="sourcePort" type="xint" value="0"/>
@@ -558,7 +580,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_27">
+        <config key="connection_28">
             <entry key="sourceID" type="xint" value="123"/>
             <entry key="destID" type="xint" value="59"/>
             <entry key="sourcePort" type="xint" value="0"/>
@@ -568,7 +590,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_28">
+        <config key="connection_29">
             <entry key="sourceID" type="xint" value="124"/>
             <entry key="destID" type="xint" value="59"/>
             <entry key="sourcePort" type="xint" value="0"/>
@@ -578,7 +600,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_29">
+        <config key="connection_30">
             <entry key="sourceID" type="xint" value="125"/>
             <entry key="destID" type="xint" value="60"/>
             <entry key="sourcePort" type="xint" value="0"/>
@@ -588,7 +610,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_30">
+        <config key="connection_31">
             <entry key="sourceID" type="xint" value="126"/>
             <entry key="destID" type="xint" value="60"/>
             <entry key="sourcePort" type="xint" value="0"/>
@@ -598,7 +620,7 @@
                 <entry key="extrainfo.conn.bendpoints_size" type="xint" value="0"/>
             </config>
         </config>
-        <config key="connection_31">
+        <config key="connection_32">
             <entry key="sourceID" type="xint" value="127"/>
             <entry key="destID" type="xint" value="61"/>
             <entry key="sourcePort" type="xint" value="0"/>
