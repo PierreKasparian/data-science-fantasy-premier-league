@@ -1,4 +1,4 @@
-"""Rebuild Q1's two fixture lookups from the team's 2017/18 data. Uses Python's standard library."""
+"""Rebuild Q1's fixture results lookup from the team's 2017/18 data. Uses Python's standard library."""
 import csv
 from collections import defaultdict
 from pathlib import Path
@@ -46,27 +46,3 @@ for fixture, (date, week, hg, ag) in sorted(games.items(), key=lambda item: (ite
 
 assert len(games) == len(matches) == 380 and len(results) == 760
 save("fixture_results.csv", "fixture playing_club opponent_team matchId kickoff_date match_no goals_for goals_against", results)
-
-# Replay the published calendar as it stood at the end of each gameweek.
-calendar = list(read(HERE / "June fixture list.csv"))
-changes = sorted(read(HERE / "Fixture changes.csv"), key=lambda row: row["known_by"])
-schedule = []
-for week, date in sorted(cutoff.items()):
-    upcoming = defaultdict(list)
-    for game in calendar:
-        home, away, original = int(game["home"]), int(game["away"]), int(game["week"])
-        scheduled = original
-        for change in changes:
-            if (change["known_by"] <= date and int(change["original_week"]) == original
-                    and {int(change["club_a"]), int(change["club_b"])} == {home, away}):
-                scheduled = int(change["new_week"])
-        if scheduled == week + 1:
-            upcoming[home].append((away, 1))
-            upcoming[away].append((home, 0))
-    for club in sorted(wyscout):
-        opponents = upcoming[club]
-        for opponent, at_home in opponents or [(0, 0)]:
-            played = sum(day <= date for day in dates_by_club[opponent])
-            schedule.append((week, club, opponent, at_home, len(opponents), played, date))
-
-save("next_opponents_by_club.csv", "GW playing_club opponent_team next_home next_fixture_count opponent_matches_played known_on", schedule)
