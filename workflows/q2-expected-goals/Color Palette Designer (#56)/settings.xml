@@ -66,11 +66,11 @@
     <entry key="node-bundle-name" type="xstring" value="KNIME Base Nodes"/>
     <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base"/>
     <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-bundle-version" type="xstring" value="5.12.0.v202606261225"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091056"/>
     <entry key="node-feature-name" type="xstring" value="KNIME Base nodes"/>
     <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.feature.group"/>
     <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-feature-version" type="xstring" value="5.12.0.v202606261225"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091056"/>
     <config key="factory_settings"/>
     <config key="node_creation_config">
         <config key="Table"/>
@@ -92,6 +92,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="26220631-e4bb-46a9-8eec-c2824fae7176"/>
+        <entry key="file_store_id" type="xstring" value="3703e136-f879-4d72-980d-1329233550d5"/>
     </config>
 </config>

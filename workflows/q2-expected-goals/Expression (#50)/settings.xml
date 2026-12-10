@@ -38,11 +38,11 @@
     <entry key="node-bundle-name" type="xstring" value="KNIME Base Expressions"/>
     <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base.expressions"/>
     <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-bundle-version" type="xstring" value="5.12.0.v202606171353"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091057"/>
     <entry key="node-feature-name" type="xstring" value="KNIME Expressions"/>
     <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.expressions.feature.group"/>
     <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-feature-version" type="xstring" value="5.12.0.v202606171353"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091057"/>
     <config key="factory_settings"/>
     <entry key="name" type="xstring" value="Expression"/>
     <entry key="hasContent" type="xboolean" value="true"/>
@@ -52,12 +52,12 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 526, Cols: 12"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 490, Cols: 12"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="e1bcbbc0-be4e-4dcc-a6de-3dbb9eb7e8ec"/>
+        <entry key="file_store_id" type="xstring" value="c1374372-007a-457d-9a52-0f23464cc3cd"/>
     </config>
 </config>

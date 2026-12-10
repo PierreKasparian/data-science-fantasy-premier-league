@@ -34,11 +34,11 @@
     <entry key="node-bundle-name" type="xstring" value="KNIME Base Expressions"/>
     <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base.expressions"/>
     <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-bundle-version" type="xstring" value="5.12.0.v202606171353"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091057"/>
     <entry key="node-feature-name" type="xstring" value="KNIME Expressions"/>
     <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.expressions.feature.group"/>
     <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
-    <entry key="node-feature-version" type="xstring" value="5.12.0.v202606171353"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091057"/>
     <config key="factory_settings"/>
     <entry key="name" type="xstring" value="Expression Row Filter"/>
     <entry key="hasContent" type="xboolean" value="true"/>
@@ -54,6 +54,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="807bbc5c-4f0b-447a-8804-1d62b77385a2"/>
+        <entry key="file_store_id" type="xstring" value="70fec538-7a74-451d-805b-aab0cb864871"/>
     </config>
 </config>
