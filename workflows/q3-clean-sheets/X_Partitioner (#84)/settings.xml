@@ -24,7 +24,7 @@
             <entry key="type" type="xstring" value="variable"/>
             <entry key="name" type="xstring" value="currentIteration"/>
             <entry key="class" type="xstring" value="INTEGER"/>
-            <entry key="value" type="xint" value="9"/>
+            <entry key="value" type="xint" value="0"/>
         </config>
         <config key="Variable_5">
             <entry key="type" type="xstring" value="variable"/>
@@ -39,9 +39,9 @@
     <config key="model">
         <entry key="validations" type="xshort" value="10"/>
         <entry key="randomSampling" type="xboolean" value="false"/>
-        <entry key="stratifiedSampling" type="xboolean" value="true"/>
+        <entry key="stratifiedSampling" type="xboolean" value="false"/>
         <entry key="leaveOneOut" type="xboolean" value="false"/>
-        <entry key="classColumn" type="xstring" value="clean_sheet(-1)"/>
+        <entry key="classColumn" type="xstring" value="clean_sheet"/>
         <entry key="useRandomSeed" type="xboolean" value="false"/>
         <entry key="randomSeed" type="xlong" value="0"/>
     </config>
@@ -67,19 +67,19 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 666, Cols: 11"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 475, Cols: 13"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
         <config key="port_2">
             <entry key="index" type="xint" value="2"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 74, Cols: 11"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 53, Cols: 13"/>
             <entry key="port_dir_location" type="xstring" value="port_2"/>
         </config>
     </config>
     <config key="filestores">
-        <entry key="file_store_location" type="xstring" value="filestore"/>
-        <entry key="file_store_id" type="xstring" value="5f3ed333-7c7c-4f2b-8476-233f6f63458d"/>
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="1308e1f2-46db-4fd8-afa5-66967b619aad"/>
     </config>
 </config>

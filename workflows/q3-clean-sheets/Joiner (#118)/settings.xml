@@ -10,11 +10,11 @@
         <config key="matchingCriteria">
             <config key="0">
                 <config key="leftTableColumnV2">
-                    <entry key="regularChoice" type="xstring" value="gameweek"/>
+                    <entry key="regularChoice" type="xstring" value="match_no"/>
                     <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
                 </config>
                 <config key="rightTableColumnV2">
-                    <entry key="regularChoice" type="xstring" value="gameweek"/>
+                    <entry key="regularChoice" type="xstring" value="match_no"/>
                     <entry key="specialChoice_Internals" type="xstring" isnull="true" value=""/>
                 </config>
             </config>
@@ -80,13 +80,14 @@
             <config key="manualFilter">
                 <config key="manuallySelected">
                     <entry key="array-size" type="xint" value="1"/>
-                    <entry key="0" type="xstring" value="Mean(number_shots)"/>
+                    <entry key="0" type="xstring" value="Mean(number_shots)(-1)"/>
                 </config>
                 <config key="manuallyDeselected">
-                    <entry key="array-size" type="xint" value="3"/>
+                    <entry key="array-size" type="xint" value="4"/>
                     <entry key="0" type="xstring" value="gameweek"/>
                     <entry key="1" type="xstring" value="team=currentTeamId"/>
                     <entry key="2" type="xstring" value="number_shots"/>
+                    <entry key="3" type="xstring" value="Mean(number_shots)"/>
                 </config>
                 <entry key="includeUnknownColumns" type="xboolean" value="false"/>
             </config>
@@ -128,7 +129,7 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 740, Cols: 17"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 660, Cols: 13"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
         <config key="port_2">
@@ -152,6 +153,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="da5517a4-0adb-41de-ac5d-60e1562429df"/>
+        <entry key="file_store_id" type="xstring" value="b02b39fe-8cee-4af6-ab09-dcd388235ef1"/>
     </config>
 </config>
