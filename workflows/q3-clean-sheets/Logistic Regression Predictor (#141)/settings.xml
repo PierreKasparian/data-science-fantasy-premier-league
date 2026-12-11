@@ -7,10 +7,11 @@
     </config>
     <config key="model">
         <entry key="has_custom_predicition_name" type="xboolean" value="false"/>
-        <entry key="custom_prediction_name" type="xstring" isnull="true" value=""/>
-        <entry key="include_probabilites" type="xboolean" value="false"/>
-        <entry key="propability_columns_suffix" type="xstring" value=""/>
+        <entry key="custom_prediction_name" type="xstring" value="Prediction ()"/>
+        <entry key="include_probabilites" type="xboolean" value="true"/>
+        <entry key="propability_columns_suffix" type="xstring" value=" probability"/>
     </config>
+    <config key="variables"/>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
     <entry key="state" type="xstring" value="EXECUTED"/>
     <entry key="factory" type="xstring" value="org.knime.base.node.mine.regression.logistic.predictor.LogisticRegressionPredictorNodeFactory"/>
@@ -32,12 +33,12 @@
             <entry key="index" type="xint" value="1"/>
             <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
             <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
-            <entry key="port_object_summary" type="xstring" value="Rows: 82, Cols: 10"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 82, Cols: 12"/>
             <entry key="port_dir_location" type="xstring" value="port_1"/>
         </config>
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="23f85f7f-515b-4d93-a344-a6adbaca5c5a"/>
+        <entry key="file_store_id" type="xstring" value="546b68fd-0cff-49c5-9586-b31338c522db"/>
     </config>
 </config>

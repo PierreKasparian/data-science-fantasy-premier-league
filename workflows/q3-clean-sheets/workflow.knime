@@ -7,11 +7,11 @@
     <config key="authorInformation">
         <entry key="authored-by" type="xstring" value="&lt;unknown&gt;"/>
         <entry key="authored-when" type="xstring" value="1970-01-01 00:00:00 +0000"/>
-        <entry key="lastEdited-by" type="xstring" value="pierre"/>
-        <entry key="lastEdited-when" type="xstring" value="2026-12-10 13:01:19 +0100"/>
+        <entry key="lastEdited-by" type="xstring" value="pat"/>
+        <entry key="lastEdited-when" type="xstring" value="2026-12-11 11:50:14 +0100"/>
     </config>
     <entry key="customDescription" type="xstring" isnull="true" value=""/>
-    <entry key="state" type="xstring" value="CONFIGURED"/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
     <config key="workflow_credentials"/>
     <config key="annotations">
         <config key="annotation_0">
@@ -788,8 +788,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="2385"/>
-                    <entry key="1" type="xint" value="1022"/>
+                    <entry key="0" type="xint" value="2315"/>
+                    <entry key="1" type="xint" value="979"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -964,8 +964,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="2455"/>
-                    <entry key="1" type="xint" value="974"/>
+                    <entry key="0" type="xint" value="2405"/>
+                    <entry key="1" type="xint" value="979"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -1732,8 +1732,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="3255"/>
-                    <entry key="1" type="xint" value="1219"/>
+                    <entry key="0" type="xint" value="3230"/>
+                    <entry key="1" type="xint" value="1199"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -1764,8 +1764,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="3345"/>
-                    <entry key="1" type="xint" value="1214"/>
+                    <entry key="0" type="xint" value="3385"/>
+                    <entry key="1" type="xint" value="1199"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -1780,8 +1780,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="3170"/>
-                    <entry key="1" type="xint" value="1344"/>
+                    <entry key="0" type="xint" value="3135"/>
+                    <entry key="1" type="xint" value="1359"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -1796,8 +1796,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="3290"/>
-                    <entry key="1" type="xint" value="1339"/>
+                    <entry key="0" type="xint" value="3285"/>
+                    <entry key="1" type="xint" value="1359"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -1812,8 +1812,8 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="3185"/>
-                    <entry key="1" type="xint" value="1449"/>
+                    <entry key="0" type="xint" value="3195"/>
+                    <entry key="1" type="xint" value="1539"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -1828,8 +1828,56 @@
             <config key="ui_settings">
                 <config key="extrainfo.node.bounds">
                     <entry key="array-size" type="xint" value="4"/>
-                    <entry key="0" type="xint" value="3320"/>
-                    <entry key="1" type="xint" value="1454"/>
+                    <entry key="0" type="xint" value="3350"/>
+                    <entry key="1" type="xint" value="1539"/>
+                    <entry key="2" type="xint" value="-1"/>
+                    <entry key="3" type="xint" value="-1"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_145">
+            <entry key="id" type="xint" value="145"/>
+            <entry key="node_settings_file" type="xstring" value="ROC Curve (#145)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="3385"/>
+                    <entry key="1" type="xint" value="1274"/>
+                    <entry key="2" type="xint" value="-1"/>
+                    <entry key="3" type="xint" value="-1"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_146">
+            <entry key="id" type="xint" value="146"/>
+            <entry key="node_settings_file" type="xstring" value="ROC Curve (#146)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="3285"/>
+                    <entry key="1" type="xint" value="1444"/>
+                    <entry key="2" type="xint" value="-1"/>
+                    <entry key="3" type="xint" value="-1"/>
+                </config>
+            </config>
+        </config>
+        <config key="node_147">
+            <entry key="id" type="xint" value="147"/>
+            <entry key="node_settings_file" type="xstring" value="ROC Curve (#147)/settings.xml"/>
+            <entry key="node_is_meta" type="xboolean" value="false"/>
+            <entry key="node_type" type="xstring" value="NativeNode"/>
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation"/>
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4"/>
+                    <entry key="0" type="xint" value="3355"/>
+                    <entry key="1" type="xint" value="1679"/>
                     <entry key="2" type="xint" value="-1"/>
                     <entry key="3" type="xint" value="-1"/>
                 </config>
@@ -2139,14 +2187,14 @@
         </config>
         <config key="connection_47">
             <entry key="sourceID" type="xint" value="68"/>
-            <entry key="destID" type="xint" value="129"/>
-            <entry key="sourcePort" type="xint" value="3"/>
+            <entry key="destID" type="xint" value="134"/>
+            <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
         <config key="connection_48">
             <entry key="sourceID" type="xint" value="68"/>
-            <entry key="destID" type="xint" value="134"/>
-            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destID" type="xint" value="129"/>
+            <entry key="sourcePort" type="xint" value="3"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
         <config key="connection_49">
@@ -2157,13 +2205,13 @@
         </config>
         <config key="connection_50">
             <entry key="sourceID" type="xint" value="70"/>
-            <entry key="destID" type="xint" value="81"/>
+            <entry key="destID" type="xint" value="82"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
         <config key="connection_51">
             <entry key="sourceID" type="xint" value="70"/>
-            <entry key="destID" type="xint" value="82"/>
+            <entry key="destID" type="xint" value="81"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
@@ -2471,33 +2519,33 @@
         </config>
         <config key="connection_97">
             <entry key="sourceID" type="xint" value="127"/>
-            <entry key="destID" type="xint" value="68"/>
-            <entry key="sourcePort" type="xint" value="1"/>
-            <entry key="destPort" type="xint" value="1"/>
-        </config>
-        <config key="connection_98">
-            <entry key="sourceID" type="xint" value="127"/>
             <entry key="destID" type="xint" value="70"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="2"/>
         </config>
-        <config key="connection_99">
+        <config key="connection_98">
             <entry key="sourceID" type="xint" value="127"/>
-            <entry key="destID" type="xint" value="135"/>
-            <entry key="sourcePort" type="xint" value="2"/>
+            <entry key="destID" type="xint" value="68"/>
+            <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
-        <config key="connection_100">
+        <config key="connection_99">
             <entry key="sourceID" type="xint" value="127"/>
             <entry key="destID" type="xint" value="139"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
-        <config key="connection_101">
+        <config key="connection_100">
             <entry key="sourceID" type="xint" value="127"/>
             <entry key="destID" type="xint" value="138"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="2"/>
+        </config>
+        <config key="connection_101">
+            <entry key="sourceID" type="xint" value="127"/>
+            <entry key="destID" type="xint" value="135"/>
+            <entry key="sourcePort" type="xint" value="2"/>
+            <entry key="destPort" type="xint" value="1"/>
         </config>
         <config key="connection_102">
             <entry key="sourceID" type="xint" value="128"/>
@@ -2537,14 +2585,14 @@
         </config>
         <config key="connection_108">
             <entry key="sourceID" type="xint" value="135"/>
-            <entry key="destID" type="xint" value="141"/>
-            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destID" type="xint" value="143"/>
+            <entry key="sourcePort" type="xint" value="2"/>
             <entry key="destPort" type="xint" value="2"/>
         </config>
         <config key="connection_109">
             <entry key="sourceID" type="xint" value="135"/>
-            <entry key="destID" type="xint" value="143"/>
-            <entry key="sourcePort" type="xint" value="2"/>
+            <entry key="destID" type="xint" value="141"/>
+            <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="2"/>
         </config>
         <config key="connection_110">
@@ -2560,14 +2608,14 @@
             <entry key="destPort" type="xint" value="1"/>
         </config>
         <config key="connection_112">
-            <entry key="sourceID" type="xint" value="139"/>
-            <entry key="destID" type="xint" value="138"/>
+            <entry key="sourceID" type="xint" value="138"/>
+            <entry key="destID" type="xint" value="145"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
         <config key="connection_113">
             <entry key="sourceID" type="xint" value="139"/>
-            <entry key="destID" type="xint" value="141"/>
+            <entry key="destID" type="xint" value="138"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
@@ -2578,14 +2626,32 @@
             <entry key="destPort" type="xint" value="1"/>
         </config>
         <config key="connection_115">
+            <entry key="sourceID" type="xint" value="139"/>
+            <entry key="destID" type="xint" value="141"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_116">
             <entry key="sourceID" type="xint" value="141"/>
             <entry key="destID" type="xint" value="142"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
-        <config key="connection_116">
+        <config key="connection_117">
+            <entry key="sourceID" type="xint" value="141"/>
+            <entry key="destID" type="xint" value="146"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_118">
             <entry key="sourceID" type="xint" value="143"/>
             <entry key="destID" type="xint" value="144"/>
+            <entry key="sourcePort" type="xint" value="1"/>
+            <entry key="destPort" type="xint" value="1"/>
+        </config>
+        <config key="connection_119">
+            <entry key="sourceID" type="xint" value="143"/>
+            <entry key="destID" type="xint" value="147"/>
             <entry key="sourcePort" type="xint" value="1"/>
             <entry key="destPort" type="xint" value="1"/>
         </config>
