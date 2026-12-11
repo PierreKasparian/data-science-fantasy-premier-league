@@ -36,25 +36,25 @@
             <entry key="type" type="xstring" value="variable"/>
             <entry key="name" type="xstring" value="Accuracy"/>
             <entry key="class" type="xstring" value="DOUBLE"/>
-            <entry key="value" type="xdouble" value="0.8048780487804879"/>
+            <entry key="value" type="xdouble" value="0.7888888888888889"/>
         </config>
         <config key="Variable_6">
             <entry key="type" type="xstring" value="variable"/>
             <entry key="name" type="xstring" value="Error"/>
             <entry key="class" type="xstring" value="DOUBLE"/>
-            <entry key="value" type="xdouble" value="0.1951219512195122"/>
+            <entry key="value" type="xdouble" value="0.2111111111111111"/>
         </config>
         <config key="Variable_7">
             <entry key="type" type="xstring" value="variable"/>
             <entry key="name" type="xstring" value="#Correct"/>
             <entry key="class" type="xstring" value="INTEGER"/>
-            <entry key="value" type="xint" value="66"/>
+            <entry key="value" type="xint" value="71"/>
         </config>
         <config key="Variable_8">
             <entry key="type" type="xstring" value="variable"/>
             <entry key="name" type="xstring" value="#False"/>
             <entry key="class" type="xstring" value="INTEGER"/>
-            <entry key="value" type="xint" value="16"/>
+            <entry key="value" type="xint" value="19"/>
         </config>
         <config key="Variable_9">
             <entry key="type" type="xstring" value="variable"/>
@@ -109,6 +109,6 @@
     </config>
     <config key="filestores">
         <entry key="file_store_location" type="xstring" isnull="true" value=""/>
-        <entry key="file_store_id" type="xstring" value="e114353b-a146-4465-b225-350710fb8307"/>
+        <entry key="file_store_id" type="xstring" value="b5bf479c-f0a3-4498-8afd-2ca0d3012340"/>
     </config>
 </config>

@@ -23,3 +23,47 @@ difficulties encountered :
 - We also decided to drop 5 first weeks cuz means for not accurate enough
 
 on the business understanding, i had trouble have a clear idea of it. At the beginning we use to predict wether the team will have a clean sheet or not based on the result of the previous match (see patrik's workflow). Instead, we edited it so that one row is a match and we have to predict if on this match the team will have a clean sheet. There is no leak cuz the column are based on mean from match n-1. Also, we know in advance if the next match will be at home or not 
+
+---
+
+we also use to have mean shot per opponent but it made it more complex to know which goalkeepers and defenders were better because the results were related to opponent as well. As it did not add a lot of improvement and made the business question answering more complex, we chose to drop this column. 
+
+---
+
+Using a concrete baseline of **$N = 100$ matches** (**$29$ actual positives** with a clean sheet and **$71$ actual negatives** without a clean sheet), the metrics rely on the four confusion matrix outcomes: $\text{TP}$ (True Positives), $\text{TN}$ (True Negatives), $\text{FP}$ (False Positives), and $\text{FN}$ (False Negatives).
+
+$$\text{Accuracy} = \frac{\text{TP} + \text{TN}}{N} \qquad \text{Precision} = \frac{\text{TP}}{\text{TP} + \text{FP}} \qquad \text{Recall} = \frac{\text{TP}}{\text{TP} + \text{FN}}$$
+
+### 1. Majority Baseline (always predicts `0`)
+
+The model never predicts a clean sheet ($\hat{y} = 0$ for all 100 matches):
+
+*   $\text{TP} = 0$ and $\text{FP} = 0$ (no positive predictions made)
+*   $\text{FN} = 29$ (all 29 actual clean sheets are missed)
+*   $\text{TN} = 71$ (all 71 matches without a clean sheet are correctly classified as `0`)
+
+**Calculations:**
+*   **Accuracy:** $\frac{0 + 71}{100} = 0.71 = \mathbf{71.0\%}$
+*   **Recall (class `1`):** $\frac{0}{0 + 29} = \frac{0}{29} = \mathbf{0}$
+*   **Precision (class `1`):** $\frac{0}{0 + 0} = \frac{0}{0}$ — indeterminate form, set by convention to **$\mathbf{0}$** (the `zero_division=0` parameter in `scikit-learn`).
+
+---
+
+### 2. Stratified Random Baseline (predicts `1` 29% of the time)
+
+The model draws predictions at random independently of the actual outcome, matching the original class distribution ($P(\hat{y}=1) = 0.29$ and $P(\hat{y}=0) = 0.71$). In expectation across 100 matches:
+
+*   $\text{TP} = 29 \times 0.29 = 8.41$
+*   $\text{FN} = 29 \times 0.71 = 20.59$
+*   $\text{FP} = 71 \times 0.29 = 20.59$
+*   $\text{TN} = 71 \times 0.71 = 50.41$
+
+**Calculations:**
+*   **Accuracy:**
+    $$\frac{8.41 + 50.41}{100} = \frac{58.82}{100} \approx \mathbf{58.8\%}$$
+*   **Precision (class `1`):**
+    $$\frac{8.41}{8.41 + 20.59} = \frac{8.41}{29} = \mathbf{0.29}$$
+    *(The denominator $8.41 + 20.59 = 29$ simply represents the 29 total positive predictions made.)*
+*   **Recall (class `1`):**
+    $$\frac{8.41}{8.41 + 20.59} = \frac{8.41}{29} = \mathbf{0.29}$$
+    *(The denominator $8.41 + 20.59 = 29$ represents the 29 actual clean sheets in the dataset.)*
