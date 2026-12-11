@@ -23,6 +23,11 @@ Informal notes on the Q4 part of the project, in the same spirit as the Q3 log. 
   - **B2:** cluster profiles (mean of the 8 z-scored features; raw means for goals, assists, shots on target and yellow cards) plus readable cluster names.
   - **B3:** star → cheap look-alike matching: cross join within position, Euclidean distance on the 8 z-scores, rank, top 3, self-matches removed.
   - **B4:** post-cut-off evaluation (box plot and summary table of points per 90 by group), with three groups: model look-alikes, in-form baseline and other cheap players.
+  - **B5:** interactive one-view component `Component (#47)` in the merged workflow `workflows/Q4-Full-Workflow1` (Part A and Part B together). The view has a position selector, the PCA map of the selected position with cheap players highlighted, and the star → cheap look-alike table for that position.
+    - Each position metanode got two output ports: the player table with the PCA coordinates (third output of B2) and the star → look-alike table (output of B3). Two **Concatenate** nodes stack the three positions and feed the two input ports of the component, so B5 reads the live tables rather than the CSV exports.
+    - Inside the component: **Single Selection Widget** (variable `position`: DEF / MID / FWD, re-execution on) → **Row Filter** on `position` → **Rule Engine** (`Price group`: cheap if `price_cutoff` is below 50 for DEF and below 60 for MID/FWD, the D3 thresholds) → **Color Palette Designer** + **Color Designer (Apply)** (colour scheme on `Price group`) → **Scatter Plot** (PCA dimension 0 / 1, coloured by `Price group`). The look-alike table has no position column, so a **Reference Row Filter** keeps the rows whose star (`wyscout_playerId (Right) (#1)`) is among the filtered players. A **Table View** shows star, look-alike, team, price, distance and rank; an Image Writer (Port) saves the scatter to `knime.workflow.data/outputs/pca_cheap_players.png`.
+    - Expected sizes: DEF 84 players / 48 look-alike rows, MID 82 / 48, FWD 25 / 15.
+    - The layout is still open; see Open items.
 - Chosen k: DEF 5, MID 2, FWD 3.
 - Expensive stars: the top 20% most expensive players per position (16 DEF, 16 MID, 5 FWD).
 - Writers write to `knime.workflow.data/outputs/<POS>/`.
@@ -40,16 +45,25 @@ Informal notes on the Q4 part of the project, in the same spirit as the Q3 log. 
 - **Workflow rename.** `q4-b0-local-test-0512` → `q4-cheap-player-lookalikes-model` (`ac21c6c9`).
 - **Rebase / Part A.** Rebasing onto the team branch brought Part A changes into my branch. I reset the Part A folders to the team version so the PR only touches Part B (`0b57a230`).
 - **Cluster-ID mapping.** The teammate's cluster IDs looked inverted compared with the actual centroid profiles. I did not apply their names blindly; this still needs a confirmation.
+- **Hand-built B5 component.** The first B5 attempt was a ready-made component folder written directly to disk (`B5 Look-alike Explorer (#39)` plus `scripts/prepare_b5_tables.py`). It was never registered in `workflow.knime` and had no node settings, so KNIME did not show it. I rebuilt B5 in the KNIME UI instead.
+- **Outputs from the position metanodes.** The metanodes had only an input port, so B5 could not read their tables. I opened two output ports on each by dragging the outputs of B2 and B3 to the right edge of the metanode.
+- **Table View showed only RowIDs.** The Table View displays only the columns selected in its own view settings; it stayed empty until the six columns were selected.
+- **No labels on the scatter.** The Scatter Plot cannot write player names on its points and its tooltip shows only the coordinates, so the B5 scatter is for the live view; the report keeps the cluster-coloured PCA maps.
+- **Flow variable binding.** Connecting the widget to the Row Filter is not enough; the value field has to be bound to the variable in the Row Filter dialog, otherwise the filter stays on its fixed value.
+- **Colour in the Scatter Plot.** The Scatter Plot only accepts colour columns that carry a colour scheme, so `Price group` goes through Color Palette Designer and Color Designer (Apply), the same pair the position metanodes use.
 
 ## Decisions
 
 - Full list in `workflows/q4-cheap-player-lookalikes/DECISIONS.md`: D3 cheap thresholds, D4 900 minutes, D8 cut-off, D9 per-90 denominator, D10 hand-off location.
 - Important: the look-alike output is from the same **position**, not the same cluster. Clusters are only used for profiling and the report.
 - Evaluation is descriptive: small groups (especially FWD) and no significance test.
+- B5 reads the live tables from the position metanodes through output ports, not the CSV exports, so it always matches the last run.
+- B5 shows one position at a time: each position has its own PCA model, so PCA coordinates of different positions are not comparable.
+- The PCA map in B5 highlights cheap players with the D3 price thresholds (DEF < 50, MID/FWD < 60); the clusters are not used in the view.
 
 ## Open items
 
 - Confirm the cluster-ID → name mapping with the teammate.
-- Integrate the metanodes into Part A (move them and wire to `Column Resorter #32`) — depends on who owns that change.
-- Add nodes that save the best model per position (in progress).
-- Write the Q4 method/results paragraphs (`docs/q4-report.md`, ~800 words).
+- Finish B5 (`Component (#47)`): arrange the selector, the scatter and the table in the component layout (Layout Editor) so that B5 is one view, and check that the view refreshes when the position changes.
+- Remove the leftovers of the hand-built attempt: the empty `B5 Look-alike Explorer (#39)` folder and `scripts/prepare_b5_tables.py`, `scripts/b5-node-entry.txt` in `Q4-Full-Workflow1`.
+- Update the last paragraph of `docs/q4-report.md`; it still describes the old B5 with three maps side by side.
