@@ -1,0 +1,13 @@
+split,method,model,n_features,rows,rows_fpl_fallback,gameweeks,mae,xi_points_442
+validation,baseline,baseline,0,3656,0,6,1.2471,326
+validation,C0,trees,30,3656,0,6,1.1573,381
+validation,C3,trees,14,3656,0,6,1.1425,389
+validation,L0,linear,30,3656,693,6,1.2661,404
+validation,L1,linear,12,3656,693,6,1.2405,418
+validation,L2,linear,11,3656,0,6,1.2241,399
+test,baseline,baseline,0,5178,0,10,1.2506,490
+test,C0,trees,30,5178,0,10,1.1696,560
+test,C3,trees,14,5178,0,10,1.1836,552
+test,L0,linear,30,5178,1056,10,1.2542,609
+test,L1,linear,12,5178,1056,10,1.261,617
+test,L2,linear,11,5178,0,10,1.2482,590

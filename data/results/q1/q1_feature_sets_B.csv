@@ -1,0 +1,11 @@
+split,feature_set,n_features,rows,gameweeks,mae,xi_points_442
+validation,C0,30,3656,6,1.1573,381
+validation,C1,12,3656,6,1.1615,361
+validation,C2,11,3656,6,1.1596,363
+validation,C3,14,3656,6,1.1425,389
+validation,baseline,0,3656,6,1.2471,326
+test,C0,30,5178,10,1.1696,560
+test,C1,12,5178,10,1.1904,559
+test,C2,11,5178,10,1.1953,568
+test,C3,14,5178,10,1.1836,552
+test,baseline,0,5178,10,1.2506,490
