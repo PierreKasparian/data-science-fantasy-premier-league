@@ -12,3 +12,5 @@ __pycache__/
 
 **/port_*/
 **/internalTables/
+
+kmeans_best.model
