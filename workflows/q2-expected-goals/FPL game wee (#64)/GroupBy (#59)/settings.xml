@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <config key="grouByColumns_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_filterString"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <config key="grouByColumns">
+            <config key="InclList">
+                <entry key="array-size" type="xint" value="2"/>
+                <entry key="0" type="xstring" value="GW"/>
+                <entry key="1" type="xstring" value="match_date"/>
+            </config>
+            <config key="ExclList">
+                <entry key="array-size" type="xint" value="55"/>
+                <entry key="0" type="xstring" value="name"/>
+                <entry key="1" type="xstring" value="assists"/>
+                <entry key="2" type="xstring" value="attempted_passes"/>
+                <entry key="3" type="xstring" value="big_chances_created"/>
+                <entry key="4" type="xstring" value="big_chances_missed"/>
+                <entry key="5" type="xstring" value="bonus"/>
+                <entry key="6" type="xstring" value="bps"/>
+                <entry key="7" type="xstring" value="clean_sheets"/>
+                <entry key="8" type="xstring" value="clearances_blocks_interceptions"/>
+                <entry key="9" type="xstring" value="completed_passes"/>
+                <entry key="10" type="xstring" value="creativity"/>
+                <entry key="11" type="xstring" value="dribbles"/>
+                <entry key="12" type="xstring" value="ea_index"/>
+                <entry key="13" type="xstring" value="element"/>
+                <entry key="14" type="xstring" value="errors_leading_to_goal"/>
+                <entry key="15" type="xstring" value="errors_leading_to_goal_attempt"/>
+                <entry key="16" type="xstring" value="fixture"/>
+                <entry key="17" type="xstring" value="fouls"/>
+                <entry key="18" type="xstring" value="goals_conceded"/>
+                <entry key="19" type="xstring" value="goals_scored"/>
+                <entry key="20" type="xstring" value="ict_index"/>
+                <entry key="21" type="xstring" value="id"/>
+                <entry key="22" type="xstring" value="influence"/>
+                <entry key="23" type="xstring" value="key_passes"/>
+                <entry key="24" type="xstring" value="kickoff_time"/>
+                <entry key="25" type="xstring" value="kickoff_time_formatted"/>
+                <entry key="26" type="xstring" value="loaned_in"/>
+                <entry key="27" type="xstring" value="loaned_out"/>
+                <entry key="28" type="xstring" value="minutes"/>
+                <entry key="29" type="xstring" value="offside"/>
+                <entry key="30" type="xstring" value="open_play_crosses"/>
+                <entry key="31" type="xstring" value="opponent_team"/>
+                <entry key="32" type="xstring" value="own_goals"/>
+                <entry key="33" type="xstring" value="penalties_conceded"/>
+                <entry key="34" type="xstring" value="penalties_missed"/>
+                <entry key="35" type="xstring" value="penalties_saved"/>
+                <entry key="36" type="xstring" value="recoveries"/>
+                <entry key="37" type="xstring" value="red_cards"/>
+                <entry key="38" type="xstring" value="round"/>
+                <entry key="39" type="xstring" value="saves"/>
+                <entry key="40" type="xstring" value="selected"/>
+                <entry key="41" type="xstring" value="tackled"/>
+                <entry key="42" type="xstring" value="tackles"/>
+                <entry key="43" type="xstring" value="target_missed"/>
+                <entry key="44" type="xstring" value="team_a_score"/>
+                <entry key="45" type="xstring" value="team_h_score"/>
+                <entry key="46" type="xstring" value="threat"/>
+                <entry key="47" type="xstring" value="total_points"/>
+                <entry key="48" type="xstring" value="transfers_balance"/>
+                <entry key="49" type="xstring" value="transfers_in"/>
+                <entry key="50" type="xstring" value="transfers_out"/>
+                <entry key="51" type="xstring" value="value"/>
+                <entry key="52" type="xstring" value="was_home"/>
+                <entry key="53" type="xstring" value="winning_goals"/>
+                <entry key="54" type="xstring" value="yellow_cards"/>
+            </config>
+            <entry key="keep_all_columns_selected" type="xboolean" value="false"/>
+        </config>
+        <config key="maxNoneNumericalVals_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_integer"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="maxNoneNumericalVals" type="xint" value="10000"/>
+        <config key="enableHilite_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_boolean"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="enableHilite" type="xboolean" value="false"/>
+        <config key="valueDelimiter_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_string"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="valueDelimiter" type="xstring" value=", "/>
+        <config key="sortInMemory_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_boolean"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="sortInMemory" type="xboolean" value="false"/>
+        <config key="columnNamePolicy_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_string"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="columnNamePolicy" type="xstring" value="Aggregation method (column name)"/>
+        <config key="aggregationColumn">
+            <config key="columnNames">
+                <entry key="array-size" type="xint" value="0"/>
+            </config>
+            <config key="columnTypes">
+                <entry key="array-size" type="xint" value="0"/>
+            </config>
+            <config key="aggregationMethod">
+                <entry key="array-size" type="xint" value="0"/>
+            </config>
+            <config key="inclMissingVals">
+                <entry key="array-size" type="xint" value="0"/>
+            </config>
+        </config>
+        <config key="aggregationOperatorSettings"/>
+        <config key="patternAggregators"/>
+        <config key="dataTypeAggregators"/>
+        <config key="retainOrder_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_boolean"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="retainOrder" type="xboolean" value="false"/>
+        <config key="inMemory_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_boolean"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="inMemory" type="xboolean" value="false"/>
+        <config key="nodeVersion_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_integer"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="nodeVersion" type="xint" value="1"/>
+        <entry key="typeMatch" type="xbyte" value="0"/>
+    </config>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="factory" type="xstring" value="org.knime.base.node.preproc.groupby.GroupByNodeFactory"/>
+    <entry key="node-name" type="xstring" value="GroupBy"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME Base Nodes"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091056"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Base nodes"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091056"/>
+    <config key="factory_settings"/>
+    <entry key="name" type="xstring" value="GroupBy"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 105, Cols: 2"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="4bc82897-4978-4976-9213-93f68b98956d"/>
+    </config>
+</config>
