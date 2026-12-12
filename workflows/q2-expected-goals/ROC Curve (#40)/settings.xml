@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <entry key="generateImage" type="xboolean" value="false"/>
+        <entry key="imageFormat" type="xstring" value="SVG"/>
+        <entry key="width" type="xint" value="800"/>
+        <entry key="height" type="xint" value="600"/>
+    </config>
+    <config key="view">
+        <entry key="targetColumnV3" type="xstring" value="goal_label"/>
+        <entry key="positiveClassValue" type="xstring" value="1"/>
+        <config key="predictionColumnsV2">
+            <entry key="mode" type="xstring" value="MANUAL"/>
+            <config key="patternFilter">
+                <entry key="pattern" type="xstring" value=""/>
+                <entry key="isCaseSensitive" type="xboolean" value="false"/>
+                <entry key="isInverted" type="xboolean" value="false"/>
+            </config>
+            <config key="manualFilter">
+                <config key="manuallySelected">
+                    <entry key="array-size" type="xint" value="2"/>
+                    <entry key="0" type="xstring" value="xg_full"/>
+                    <entry key="1" type="xstring" value="xg_dist"/>
+                </config>
+                <config key="manuallyDeselected">
+                    <entry key="array-size" type="xint" value="89"/>
+                    <entry key="0" type="xstring" value="id"/>
+                    <entry key="1" type="xstring" value="matchId"/>
+                    <entry key="2" type="xstring" value="eventSec"/>
+                    <entry key="3" type="xstring" value="teamId"/>
+                    <entry key="4" type="xstring" value="playerId"/>
+                    <entry key="5" type="xstring" value="eventId"/>
+                    <entry key="6" type="xstring" value="subEventId"/>
+                    <entry key="7" type="xstring" value="x_start"/>
+                    <entry key="8" type="xstring" value="y_start"/>
+                    <entry key="9" type="xstring" value="x_end"/>
+                    <entry key="10" type="xstring" value="y_end"/>
+                    <entry key="11" type="xstring" value="matchId (Right)"/>
+                    <entry key="12" type="xstring" value="gameweek"/>
+                    <entry key="13" type="xstring" value="homeTeamId"/>
+                    <entry key="14" type="xstring" value="awayTeamId"/>
+                    <entry key="15" type="xstring" value="homeScore"/>
+                    <entry key="16" type="xstring" value="awayScore"/>
+                    <entry key="17" type="xstring" value="homeScoreHT"/>
+                    <entry key="18" type="xstring" value="awayScoreHT"/>
+                    <entry key="19" type="xstring" value="winner"/>
+                    <entry key="20" type="xstring" value="homeCoachId"/>
+                    <entry key="21" type="xstring" value="awayCoachId"/>
+                    <entry key="22" type="xstring" value="is_counterattack"/>
+                    <entry key="23" type="xstring" value="goal"/>
+                    <entry key="24" type="xstring" value="is_head"/>
+                    <entry key="25" type="xstring" value="is_penalty"/>
+                    <entry key="26" type="xstring" value="is_free_kick"/>
+                    <entry key="27" type="xstring" value="x_m"/>
+                    <entry key="28" type="xstring" value="y_m"/>
+                    <entry key="29" type="xstring" value="dist"/>
+                    <entry key="30" type="xstring" value="angle"/>
+                    <entry key="31" type="xstring" value="baseline_p"/>
+                    <entry key="32" type="xstring" value="actual_conversion"/>
+                    <entry key="33" type="xstring" value="Brier"/>
+                    <entry key="34" type="xstring" value="LogLoss"/>
+                    <entry key="35" type="xstring" value="shots"/>
+                    <entry key="36" type="xstring" value="playerId (Right)"/>
+                    <entry key="37" type="xstring" value="height"/>
+                    <entry key="38" type="xstring" value="weight"/>
+                    <entry key="39" type="xstring" value="P (goal_label=0)_dist"/>
+                    <entry key="40" type="xstring" value="id (#1)"/>
+                    <entry key="41" type="xstring" value="matchId (#1)"/>
+                    <entry key="42" type="xstring" value="eventSec (#1)"/>
+                    <entry key="43" type="xstring" value="teamId (#1)"/>
+                    <entry key="44" type="xstring" value="playerId (#1)"/>
+                    <entry key="45" type="xstring" value="eventId (#1)"/>
+                    <entry key="46" type="xstring" value="subEventId (#1)"/>
+                    <entry key="47" type="xstring" value="x_start (#1)"/>
+                    <entry key="48" type="xstring" value="y_start (#1)"/>
+                    <entry key="49" type="xstring" value="x_end (#1)"/>
+                    <entry key="50" type="xstring" value="y_end (#1)"/>
+                    <entry key="51" type="xstring" value="matchId (Right) (#1)"/>
+                    <entry key="52" type="xstring" value="gameweek (#1)"/>
+                    <entry key="53" type="xstring" value="homeTeamId (#1)"/>
+                    <entry key="54" type="xstring" value="awayTeamId (#1)"/>
+                    <entry key="55" type="xstring" value="homeScore (#1)"/>
+                    <entry key="56" type="xstring" value="awayScore (#1)"/>
+                    <entry key="57" type="xstring" value="homeScoreHT (#1)"/>
+                    <entry key="58" type="xstring" value="awayScoreHT (#1)"/>
+                    <entry key="59" type="xstring" value="winner (#1)"/>
+                    <entry key="60" type="xstring" value="homeCoachId (#1)"/>
+                    <entry key="61" type="xstring" value="awayCoachId (#1)"/>
+                    <entry key="62" type="xstring" value="is_counterattack (#1)"/>
+                    <entry key="63" type="xstring" value="goal (#1)"/>
+                    <entry key="64" type="xstring" value="is_head (#1)"/>
+                    <entry key="65" type="xstring" value="is_penalty (#1)"/>
+                    <entry key="66" type="xstring" value="is_free_kick (#1)"/>
+                    <entry key="67" type="xstring" value="x_m (#1)"/>
+                    <entry key="68" type="xstring" value="y_m (#1)"/>
+                    <entry key="69" type="xstring" value="dist (#1)"/>
+                    <entry key="70" type="xstring" value="angle (#1)"/>
+                    <entry key="71" type="xstring" value="baseline_p (#1)"/>
+                    <entry key="72" type="xstring" value="actual_conversion (#1)"/>
+                    <entry key="73" type="xstring" value="Brier (#1)"/>
+                    <entry key="74" type="xstring" value="LogLoss (#1)"/>
+                    <entry key="75" type="xstring" value="shots (#1)"/>
+                    <entry key="76" type="xstring" value="playerId (Right) (#1)"/>
+                    <entry key="77" type="xstring" value="height (#1)"/>
+                    <entry key="78" type="xstring" value="weight (#1)"/>
+                    <entry key="79" type="xstring" value="P (goal_label=1)_full"/>
+                    <entry key="80" type="xstring" value="P (goal_label=0)_full"/>
+                    <entry key="81" type="xstring" value="xg_const"/>
+                    <entry key="82" type="xstring" value="brier_full"/>
+                    <entry key="83" type="xstring" value="brier_dist"/>
+                    <entry key="84" type="xstring" value="brier_const"/>
+                    <entry key="85" type="xstring" value="ll_full"/>
+                    <entry key="86" type="xstring" value="ll_dist"/>
+                    <entry key="87" type="xstring" value="ll_const"/>
+                    <entry key="88" type="xstring" value="P (goal_label=1)_dist"/>
+                </config>
+                <entry key="includeUnknownColumns" type="xboolean" value="false"/>
+            </config>
+            <config key="typeFilter">
+                <config key="selectedTypes">
+                    <entry key="array-size" type="xint" value="0"/>
+                </config>
+            </config>
+        </config>
+        <entry key="maxPoints" type="xint" value="2500"/>
+        <entry key="title" type="xstring" value="ROC Curve"/>
+        <entry key="xAxisLabel" type="xstring" value="False positive rate (1 - specificity)"/>
+        <entry key="yAxisLabel" type="xstring" value="True positive rate (sensitivity)"/>
+        <entry key="lineSize" type="xint" value="2"/>
+        <entry key="legendPosition" type="xstring" value="INSIDE_PLOT"/>
+        <entry key="allowImageDownload" type="xboolean" value="true"/>
+        <entry key="enableAnimation" type="xboolean" value="true"/>
+        <entry key="enableDataZoom" type="xboolean" value="true"/>
+        <entry key="showTooltip" type="xboolean" value="true"/>
+    </config>
+    <config key="view_variables"/>
+    <config key="nodeAnnotation">
+        <entry key="text" type="xstring" value="Stage 5: ROC curve and%%00010AUC"/>
+        <entry key="contentType" type="xstring" value="text/plain"/>
+        <entry key="bgcolor" type="xint" value="16777215"/>
+        <entry key="x-coordinate" type="xint" value="0"/>
+        <entry key="y-coordinate" type="xint" value="0"/>
+        <entry key="width" type="xint" value="0"/>
+        <entry key="height" type="xint" value="0"/>
+        <entry key="alignment" type="xstring" value="CENTER"/>
+        <entry key="borderSize" type="xint" value="0"/>
+        <entry key="borderColor" type="xint" value="0"/>
+        <entry key="defFontSize" type="xint" value="-1"/>
+        <entry key="annotation-version" type="xint" value="20230412"/>
+        <config key="styles"/>
+    </config>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="factory" type="xstring" value="org.knime.base.views.node.roccurve.ROCCurveNodeFactory"/>
+    <entry key="node-name" type="xstring" value="ROC Curve"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME Views"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base.views"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.12.1.v202611091059"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Views"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.views.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.12.1.v202611091059"/>
+    <config key="factory_settings"/>
+    <config key="node_creation_config">
+        <config key="Input Table"/>
+        <config key="Output Image"/>
+    </config>
+    <entry key="name" type="xstring" value="ROC Curve"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports"/>
+    <config key="internalObjects">
+        <entry key="location" type="xstring" value="internalTables"/>
+        <config key="content">
+            <config key="object_0">
+                <entry key="index" type="xint" value="0"/>
+                <entry key="type" type="xstring" value="table"/>
+                <entry key="table_dir_location" type="xstring" value="object_0"/>
+            </config>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="b77d29f0-c5ab-4f98-bd70-a1b0d43e26b5"/>
+    </config>
+</config>
